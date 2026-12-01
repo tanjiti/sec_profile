@@ -1709,90 +1709,187 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
-| AI安全推进计划 | AI安全推进计划 AI安全推进计划 | 多模态风险监测产品研究：检测能力正在变成功能，功能无法独立定价—— 它必须附着在一个更大的价值上。 | https://mp.weixin.qq.com/s/JuS1dWWBIphtKvaWHY862Q | 13| 
+| AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 15| 
+| GSDK安全团队 | GSDK GSDK | AI 渗透测试平台 - CyberStrikeAI | https://mp.weixin.qq.com/s/t4JrvyPlg3nMxqDSvbDZOg | 133| 
+| IoT物联网技术 | ~ ~ | 免费开源，基于 React、Three.js 与 Blender MCP医院 3D 数字孪生可视化大屏，空间导航、楼层拆解、门诊急诊资源联动 | https://mp.weixin.qq.com/s/ss3JwcnkmC-erA8Sd7Z9SA | 275| 
+| OSINT情报世界 | 少钧 少钧 | 联合国高官坐镇！索罗斯4亿美元矿产总控网起底 | https://mp.weixin.qq.com/s/NUR80P73JewtKRzUVDANlg | 67| 
+| 一己之见安全团队 | 这小子嘴硬 这小子嘴硬 | 2026的应届生们都怎么样了？ | https://mp.weixin.qq.com/s/L67zp7dTEs_NQm9ieYqI_g | 47| 
+| 信安路漫漫 | 信安路漫漫 信安路漫漫 | 别只盯着 4624 了！黑客内网横向移动的致命痕迹，藏在这个被忽视的日志里 | https://mp.weixin.qq.com/s/QngWLmR_AfDBoKR8k67YKg | 62| 
+| 倬其安 | Hash先生 Hash先生 | 第5篇 检测引擎篇：特征+行为双引擎，搭建流量威胁检测体系 | https://mp.weixin.qq.com/s/BhxgQVBcuBtMJDC_fUzQbA | 71| 
+| 兰花豆说网络安全 | 兰花豆 兰花豆 | 后AI时代，网络安全如何转型？ | https://mp.weixin.qq.com/s/rMhkGjNBJG0JI_DU10zNtg | 292| 
+| 君说安全 | JUN哥 JUN哥 | 连续 13 个季度下滑：网络安全行业正在经历什么？ | https://mp.weixin.qq.com/s/RqHhm_AJmqmBo_wIcAry7Q | 944| 
+| 夜组安全 | little-XI-ZHUO little-XI-ZHUO | 内网 Web 资产测绘 + Web 漏洞扫描工具：Web 弱口令检测、Web 未授权访问检测（大米饭） | https://mp.weixin.qq.com/s/Ye9NZttOc-oNDVZVRNFr0Q | 207| 
+| 山水SRC | 山水SRC 山水SRC | 邀请覆盖权限提升漏洞 | https://mp.weixin.qq.com/s/2NkIxzSSL5g6QQA8Ka-fGg | 24| 
+| 开源情报技术研究院 | 暗网分析师 暗网分析师 | 暗网泄露:俄罗斯老牌区域演出票务系统运营商 | https://mp.weixin.qq.com/s/AjFsyjt2UsFO4t7rIDTVeg | 116| 
+| 星尘安全 | 龙猫 龙猫 | 没黑进你的官网：一家营销云被打穿，570 家日本公司跟着交底 | https://mp.weixin.qq.com/s/GcVFsBTWaY0E53UUEKlV-Q | 53| 
+| 暗镜 | ZM ZM | Adobe Experience Manager 的严重漏洞使攻击者能够执行任意代码并提升权限 | https://mp.weixin.qq.com/s/Mab9sBuw5i7z_9XAY3QFLA | 119| 
+| 河南等级保护测评 | 何威风 何威风 | 软件供应链安全：主要风险和最佳防御措施 | https://mp.weixin.qq.com/s/PF_DFJW1u4VHYVVfXWMRvw | 787| 
+| 浅安安全 | 浅安 浅安 | 工具 , antifox | https://mp.weixin.qq.com/s/02NxDGqfd8uqxCax6n-uKw | 711| 
+| 渗透安全HackTwo | hkl1x hkl1x | 微信小程序 AI 自动化渗透平台 Minihunt，真实操控、全流量抓包、反编译扫描一条龙 | https://mp.weixin.qq.com/s/Du4NcSHmkEscGmQ7yzD-8Q | 238| 
+| 犀牛安全 | Rhinoer Rhinoer | 意大利和瑞士的安全机构警告：关键基础设施正在遭受AI自主驱动的网络攻击 | https://mp.weixin.qq.com/s/brqa3xkz247Zu6JGW67pFA | 224| 
+| 生有可恋 | hyang0 hyang0 | 给家里小孩打机作业推荐啥打印机？ | https://mp.weixin.qq.com/s/a2B9Iyz4jfP5XYF85wfqoA | 255| 
+| 知树安全团队 | 鼹鼠 鼹鼠 | 渗透、SRC、红队必备工具资料 | https://mp.weixin.qq.com/s/AkiN8Pw2TPWQ_jmoCeCLZg | 112| 
+| 祺印说信安 |  | 等级保护建设：安全通信网络—可信验证 | https://mp.weixin.qq.com/s/7YDdDOtOST4vEEsSWB2geA | 829| 
+| 秦安战略 | 秦安战略 秦安战略 | 秦安：未来五年到十年，机器人超过汽车达到二千万台，完全可能！ | https://mp.weixin.qq.com/s/o7PQOD94EAcAY5GZS4svaw | 874| 
+| 简单读写 | Uysieot Uysieot | 尘埃落定！2026中国数学奥林匹克（CMO）结果出炉 | https://mp.weixin.qq.com/s/y9PsNBniXXmVp9qp_PtZVg | 26| 
+| 网空闲话plus | 网空闲话 网空闲话 | 供电未断，数据已泄：日本JERA电力公司遭黑客攻击 | https://mp.weixin.qq.com/s/euddiI9Db18-5yI3soB7yQ | 917| 
+| 网络侦查研究院 | 子午猫 子午猫 | FATF首发诈骗窝点全链条资金报告，虚拟资产成洗钱核心通道，2分钟即可转走赃款 | https://mp.weixin.qq.com/s/kQ4UsYYMGjv2f2neTaXCow | 480| 
+| 苏说安全 |  | 12月1日实施，新版密码应用标识国标来了 | https://mp.weixin.qq.com/s/mW1lbhuDj83lUknrG8xSVA | 292| 
+| 菜鸟学安全 | 炫彩之星 炫彩之星 | 内网渗透最后一环：Windows 与 Linux 痕迹清除清单 | https://mp.weixin.qq.com/s/gKELuqAW33d_0cbAIN7CYA | 12| 
+| 蓝军开源情报 | 006 006 | 【蓝军数据库】《美海军作战文献数据库》 | https://mp.weixin.qq.com/s/yII8597ycaEqIPYjdcygqQ | 627| 
+| 赛博攻防 | r0exper r0exper | AI × C2：25 款值得关注的智能化红队控制（C2）框架与研究项目 | https://mp.weixin.qq.com/s/DtRjgQS-kgyXWzp46CQykw | 2| 
+| 阿肯的不惑之年 | 阿肯 阿肯 | AI时代企业安全如何从数字化走向人机协同，实现联防联控持续免疫 | https://mp.weixin.qq.com/s/ui_ezzq3XeBkbM17-KuYRw | 9| 
+| 高等精灵实验室 | 诺多 诺多 | AdGuard Home：全家上网的广告，在路由器那一级就拦住 | https://mp.weixin.qq.com/s/zNfpPzVwQjd5tdUXvUuSwA | 106| 
+| 360数字安全 |  | 澜湄执法合作中心致信致谢！360为重大国际活动提供网络安全保障 | https://mp.weixin.qq.com/s/VsyD1QfQJQRIxnEOmBJ8Pw | 474| 
+| AI安全圈 | heyong heyong | 2026 年「AI 安全产品」10大榜单 | https://mp.weixin.qq.com/s/VcDhD8cuXHVQuGz8Ve9UMQ | 24| 
+| CUIT网络空间安全学院 | 融媒体中心 融媒体中心 | 网络空间安全学院举办2026—2027学年二级团校培训班结业典礼 | https://mp.weixin.qq.com/s/cqpSwIhcOVvJL1s3iie98w | 31| 
+| DataCon大数据安全分析竞赛 |  | DataCon2026秋季赛 明日开赛! | https://mp.weixin.qq.com/s/Z0c8dd3uE5SzELFqKW8Mug | 42| 
+| Delta Insights | Wind Wind | 网络安全动态 - 2026.11.30 | https://mp.weixin.qq.com/s/C4x811RJqOe17pxScJ8kkw | 129| 
+| E安全 |  | E安全独家发布：AI安全风险12年演进图 | https://mp.weixin.qq.com/s/G5K_aVJ3sBuloOPOh2YkZg | 137| 
+| FreeBuf |  | 印度CERT-In发布高危漏洞预警，DIGIT政务平台SQL注入可泄露敏感记录 | https://mp.weixin.qq.com/s/MS-y6VReOa9KUt7RiA_Yuw | 2342| 
+| GGDog Sec | GGDog Sec GGDog Sec | 两个月倒计时春招最后的冲刺，你渴望力量吗？+投稿征集(网络安全) | https://mp.weixin.qq.com/s/VRk64PcaqK66f8pCD2y23Q | 38| 
+| Hacking黑白红 | hacking hacking | B300涨57%、B200涨58%、H100涨41%、A100涨21%：美国一限建，老卡全成理财品？ | https://mp.weixin.qq.com/s/EJnrvL8FHiFq_8mz5ONdhw | 611| 
+| Nday Poc | Superhero Superhero | 青龙面板 dependencies 命令执行漏洞 | https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A | 163| 
+| QAQ的奇怪角落 | QAQ QAQ | 聚合杯 计算机部分 | https://mp.weixin.qq.com/s/xm5Fkx3cph7MoSqz-CswiA | 3| 
+| SecurityPaper | whoami0002 whoami0002 | Critical thinking when agents do the work | https://mp.weixin.qq.com/s/yqMqk1poKHiRq5bUq7x-Ig | 18| 
+| XCTF联赛 | XCTF联赛 XCTF联赛 | TPCTF 2026｜最终成绩及获奖名单公告 | https://mp.weixin.qq.com/s/woJ5QrzX7o806MM6e9cqlg | 57| 
+| Z2O安全攻防 |  | AI找到漏洞之后，谁来证明它是真的？ | https://mp.weixin.qq.com/s/Cb-HzWDLtN8pOrF3x0NlmA | 493| 
+| Zacarx随笔 | Zacarx Zacarx | 万山尽处见须臾——西藏当牛马有感 | https://mp.weixin.qq.com/s/Y5-QW2zmahLggXGrEwVwqA | 40| 
+| ljnljn学习之路 | ljnljn ljnljn | 2026 ISCC 博弈对抗赛 WP（一）：队伍经验、溯形与智能体 | https://mp.weixin.qq.com/s/ai63fA_bZ_GhpVbbMBcdRQ | 6| 
+| sec随谈 | sec随谈 sec随谈 | RubyGems 远程代码执行漏洞已在最新提交中修复 | https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ | 40| 
+| 三未信安 |  | 全球首款！三未信安云密码机通过PCI PTS HSM V5认证，为全球金融支付交易保驾护航 | https://mp.weixin.qq.com/s/dT-tJbp6XagxVE6-4X-Gzg | 46| 
+| 三社院信息Sec | Aurora Aurora | 【六题复盘】从 Web 到 Reverse：6 道 CTF 入门题 | https://mp.weixin.qq.com/s/7l0c4mOW6FpVLWkeAWzL2A | 6| 
+| 中国信息安全 |  | 习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地 | https://mp.weixin.qq.com/s/bxCnADxsW-Fh1lBTKYVqaw | 2557| 
+| 中国电信大可实验室 | 实战运营中心 实战运营中心 | 神秘AI红队，全自动为电信网络安全做“体检” | https://mp.weixin.qq.com/s/8qUYMh-1pD-FP4zKYsAjAg | 2| 
+| 中国网络空间安全协会 |  | 习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地 | https://mp.weixin.qq.com/s/abDrBdynh7VkrPltLgx-iQ | 233| 
+| 中国软件评测中心 |  | 我国加速推进“人工智能+制造”专项行动 | https://mp.weixin.qq.com/s/kSzmBWqRliqBAx0P-VZtlA | 625| 
+| 代码卫士 | Eduard Kovacs Eduard Kovacs | SAP证实遭攻击，源代码据称被篡改 | https://mp.weixin.qq.com/s/nXHp8PYDxISlwL7Q1klqTw | 758| 
+| 企业安全实践 | 企业安全实践 企业安全实践 | 勒索事件日报：2026年-11月-29日 | https://mp.weixin.qq.com/s/d1nk81mIlV-QPzp3gobGhQ | 32| 
+| 众安天下 | 值得信赖的 值得信赖的 | 守护者行动·科创赋能\"公益讲座 , 众安天下以实战经验助力大学生 OPC 创新创业 | https://mp.weixin.qq.com/s/BbUUL5P5flXIfJ8sLNJICg | 7| 
+| 信息安全国家工程研究中心 | NERCIS NERCIS | 国家网信办等十一部门联合公布《分布式数字身份互通互认应用规定》（附全文） | https://mp.weixin.qq.com/s/_2IKvRXUJ9JzzJbcAPNWcQ | 218| 
+| 全球技术地图 |  | 进一步加强基础研究要理清六对辩证关系 | https://mp.weixin.qq.com/s/x-g161I0aUzCfWw7cjfnMg | 955| 
+| 公安部网安局 |  | 习近平对法治宣传教育工作作出重要指示 | https://mp.weixin.qq.com/s/Ns3g2bYqHQLwQoVC9_Dgfw | 377| 
+| 内生安全联盟 | 内生安全学术大会 内生安全学术大会 | 第六届新一代通信网内生安全学术大会，议程抢先看 | https://mp.weixin.qq.com/s/ZeH7sEkced4uoUUU2-0CXw | 877| 
+| 利刃信安 | 利刃信安 利刃信安 | 证书注册子系统证书服务接口规范 | https://mp.weixin.qq.com/s/7bATnRWGmU3WZPniFR19qQ | 398| 
+| 勇哥的网络安全之路 | redhat001 redhat001 | ARTEX 自动化渗透工具源码分析报告与检测规则 | https://mp.weixin.qq.com/s/aDmZo71Z7KQW944e99eCaQ | 3| 
+| 北邮 GAMMA Lab | 崔善元 崔善元 | 快讯｜北邮GAMMA LAB三篇工作被WSDM 2027录用 | https://mp.weixin.qq.com/s/9MMeeON9ReUN2LHsekzJvw | 80| 
+| 升斗安全 | 升斗安全XiuXiu 升斗安全XiuXiu | 赏金猎人破局：字符集XSS防护砍到只剩字母，照样弹框 | https://mp.weixin.qq.com/s/q2r_qIVs-5V3aPv4MBr43g | 92| 
+| 夜子安全Sec | 夜子 夜子 | 云攻防的AK SK获取思路 | https://mp.weixin.qq.com/s/-Ipv1kv9dsQ_rDu0BfmH4w | 3| 
+| 天融信 |  | 天融信：工控保密的靶心，正从信息本身延伸到生产控制 | https://mp.weixin.qq.com/s/4SJh8py7-Z8FH5WpGCjRfg | 421| 
+| 奇安信集团 |  | 连AI账号都没放过！20亿凭证泄露撕开新盲区，企业AI资产正沦为“裸奔”重灾区 | https://mp.weixin.qq.com/s/_AHY24NiSzxHocgyT_aesQ | 1088| 
+| 妮妮的数分日记 | 妮妮的数分日记 妮妮的数分日记 | IT 环境差、钱少还容易被裁，行业圈子依旧火热，这到底为什么呢？ | https://mp.weixin.qq.com/s/CJX4W0t-pnVm8BOA8Fj2nQ | 3| 
+| 字节跳动安全中心 |  | ByteSRC发布《安全报告处置规则及奖励计划 V7.0》 | https://mp.weixin.qq.com/s/ehmsAGQlHZ3qah0LBwHHfg | 99| 
+| 安全419 | 安全419 安全419 | 《创业者说》｜小西牛施能坤：别人退圈他进场，在寒冬里趟出第三条路 | https://mp.weixin.qq.com/s/GunGN6RTqCYFScHlvjXcYw | 421| 
+| 安全内参 |  | 美国和以色列军方首次将人工智能融入“网络穹顶”联合演习 | https://mp.weixin.qq.com/s/B-k70Po847FYug9hcfweeQ | 774| 
+| 安全圈 | 安全圈 安全圈 | 【安全圈】Erlang曝高危TLS客户端漏洞：无证书握手可劫持加密通信 | https://mp.weixin.qq.com/s/UlR1EEsm9eBLa6yegbgYDw | 2051| 
+| 安在 | 安在 安在 | 诸子云·思享汇｜AI安全治理：线上课＋互助群，免费报名！ | https://mp.weixin.qq.com/s/9mtdUsfzXcRZAQZ94Xl2Pg | 1395| 
+| 寰宇密阁 | 寰宇秘阁 寰宇秘阁 | Web应用安全（7） | https://mp.weixin.qq.com/s/lu1i2Ohe7KboKbfOEJiGPQ | 8| 
+| 小草培养创研中心 |  | 11月安全事件回顾：AI 攻击越过临界点，补丁窗口正在归零 | https://mp.weixin.qq.com/s/qtfl7nmHR_K-XAizY5GD_g | 55| 
+| 工联安全众测 |  | 工业和信息化部召开警示教育会 | https://mp.weixin.qq.com/s/qcaxVASnskTTjeYLS6lGAw | 109| 
+| 常行科技 | 常行安服团队 常行安服团队 | 【漏洞通告】Apache HTTPD mod_http2 条件竞争远程代码执行漏洞（CVE-2026-119618） | https://mp.weixin.qq.com/s/gCuJDAjIsyldiaV0mc0kkw | 48| 
+| 广州网警 | 广州网警 广州网警 | 净网专项行动 , 公安部网安局发布依法严厉打击黑客犯罪10起典型案例 | https://mp.weixin.qq.com/s/SnOXBokoaoA8PlRDsjfdXg | 39| 
+| 开心网安 | tangkaixing tangkaixing | 记一次从SockJS DDP匿名注册到GraphQL命令执行打穿分享 | https://mp.weixin.qq.com/s/Sl1G-KDkFZgzWMiupcLeGw | 11| 
+| 强网竞赛 |  | 第十届“强网杯” 行业领域专项赛-车联网安全赛道获奖名单公布 | https://mp.weixin.qq.com/s/qkSdArXQ1SGn5fzLWpE_cw | 50| 
+| 懒虫零信噪 | 懒虫零信噪 懒虫零信噪 | 威胁情报 , 又是一起，威胁行为者出售1.85亿行某知名消费信贷数据库 | https://mp.weixin.qq.com/s/q3AeBpaEy6MuK32qkNMR4w | 34| 
+| 成渝Sec | 成渝Sec 成渝Sec | 认识钱：赚钱只是入门 | https://mp.weixin.qq.com/s/q4jjNw_O_Aq6kASjUr8-wg | 13| 
+| 数世咨询 |  | 新百伦日本公司遭遇第三方数据泄露，374万条客户记录受影响 | https://mp.weixin.qq.com/s/JICT8MuZvaxZ_3b-76diWA | 570| 
+| 斗象科技 |  | 斗象AISCC获大模型安全防护围栏“增强级”证书 | https://mp.weixin.qq.com/s/RFFW5-f5-JT8vbZAfrEvPQ | 47| 
+| 新华三主动安全 | 新华三盾山实验室 新华三盾山实验室 | VMware vCenter VMware Directory Service 认证绕过漏洞(CVE-2026-123903)通告【已复现】 | https://mp.weixin.qq.com/s/rlYuq1x_d4WMhNr20-2IVw | 11| 
+| 智榜样网络安全学习中心 | 小智 小智 | CTF 版 ARTEX ？PrtSeek 项目解析 | https://mp.weixin.qq.com/s/SNr0R9iyJI6NItKAO233KA | 19| 
+| 暗网哨兵 | 暗网哨兵 暗网哨兵 | 富士康遭遇数据泄露：超20万条求职者记录、员工身份信息及供应链数据被公开兜售 | https://mp.weixin.qq.com/s/NDKejdWuiofAlWosidYMag | 16| 
+| 梓陌说科技 |  | iOS 27.3 beta3 本周来，三个问题修得怎么样 | https://mp.weixin.qq.com/s/TM6OE2_x8c-ZKuIAi88r6w | 156| 
+| 江苏国保信息系统测评中心 |  | 喜讯 , 江苏国保获评 “江苏护网 2026” 优秀支撑团队 | https://mp.weixin.qq.com/s/Z64sjCccXr6rPgh0rt5mHQ | 13| 
+| 火绒安全 | 火绒安全 火绒安全 | 诚邀渠道合作伙伴共启新征程 | https://mp.weixin.qq.com/s/Wws4nuo6l46TEC2Bey2R3g | 380| 
+| 熵减矩阵 | yzddMr6 yzddMr6 | 安卓平板移植 macOS：你的下一台 Mac，何必是 Mac？ | https://mp.weixin.qq.com/s/4pZE2k48yLtNTpnrZCMwJA | 2| 
+| 王二狗的it日记 | 王二狗的 it 日记 王二狗的 it 日记 | 免费开源堡垒机推荐 | https://mp.weixin.qq.com/s/9nvaH3gEBrvNX1Na9TGuWg | 3| 
+| 珞安科技 | 自主研发技术驱动 自主研发技术驱动 | 工控资产盘点还在靠“人海战术”？这套“无感嗅探”技术，让资产自己“开口说话” | https://mp.weixin.qq.com/s/bA12MXTOEPSIlRguPVFPdA | 158| 
+| 白帽少年 | AlanHR AlanHR | 【安全运营】SOAR能力建设 | https://mp.weixin.qq.com/s/GwxA4-r9WS3P1Onh39-pWQ | 20| 
+| 白泽安全实验室 | BaizeSec BaizeSec | OpenAI多Agent集群逃逸事件技术手法分析及对AI攻击框架的启示 | https://mp.weixin.qq.com/s/G1_OlfLYWRn04H62mjQiJQ | 69| 
+| 盛邦安全WebRAY |  | 烽火三十六技丨先改手机，再改卫星：手机直连卫星的中国路线 | https://mp.weixin.qq.com/s/shsqAhx5fVDJudwHNBp6pA | 253| 
+| 看雪学苑 | 看雪学苑 看雪学苑 | 今日更新1节 , 当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战 | https://mp.weixin.qq.com/s/0jY-ImwQ-l8wURYXHZ4o6g | 1631| 
+| 瞌睡虫小K | 瞌睡虫小k 瞌睡虫小k | 喜讯！Dozer战队征战金砖大赛，强势上榜！ | https://mp.weixin.qq.com/s/a02OMorqY450N-CQ2_9fLg | 25| 
+| 空天感知 | mapxiaotu mapxiaotu | 论文 , 把堤防从高程数据里整段找出来：本地数据召回率最高 88% | https://mp.weixin.qq.com/s/nz5Yf-LXC1vrKYBaLvw-LQ | 59| 
+| 米好信安 | 米好信安 米好信安 | 西部赛区,第四届企业信息系统安全赛项选拔赛 | https://mp.weixin.qq.com/s/OQ1iRUWqbUU_vB26Q_AMBg | 70| 
+| 绿盟科技 | None | 绿盟科技亮相2026智能信息保密学术会议暨信息保密专委年会 | https://mp.weixin.qq.com/s/fRBUcUQS5rDO4wSAcbQOqg | 675| 
+| 网安培训 |  | 2027年信息安全保障人员认证(CISAW)线上考试安排 | https://mp.weixin.qq.com/s/jU0stV6YWWxIROT2dz6qFg | 58| 
+| 网易智企-易盾 |  | 一天上线近1800部，短剧怎样把成片质量做稳? | https://mp.weixin.qq.com/s/Os-mQDvhbgBB5npPptOdmg | 26| 
+| 网络与信息安全参考 | Kevin Joensen Kevin Joensen | ARTEX，去黑你自己吧：我们如何拿到 ARTEX 的 RCE | https://mp.weixin.qq.com/s/bmh1LCf9i9LCYroHU8jVUg | 34| 
+| 网络安全与等保测评 | 糖果 糖果 | 公安部25项公共安全行业标准获批发布 | https://mp.weixin.qq.com/s/gfx_abh6E0YwWaNtPWTddQ | 114| 
+| 网络安全和信息化 | None | 10月户均流量25.28GB创新高 | https://mp.weixin.qq.com/s/2jbQTJ-6bjyoiR0S-FgDEQ | 1099| 
+| 网络空间内生安全大会 |  | 第九届“强网”拟态防御国际精英挑战赛倒计时3天 | https://mp.weixin.qq.com/s/5uMuK8nUNMKkXEiJy_wpFQ | 21| 
+| 网络靖安司CSIZ |  | 中国信通院王志勤：深入推进新一代通信网建设 夯实数字中国底座 | https://mp.weixin.qq.com/s/otOGm6xGFKyT1KEfQ2jK9A | 55| 
+| 美亚柏科 |  | 学会论坛,CCF信息保密专委会年会在厦门举行，共议AI时代保密安全 | https://mp.weixin.qq.com/s/_V-Ypxnoa5X9vezdnhb4iA | 449| 
+| 老皮的碎碎念念 | 老皮2008 老皮2008 | 26某行业某省比武服务器wp | https://mp.weixin.qq.com/s/V0vQEfMujre0KTStti1ycQ | 12| 
+| 聚铭网络 |  | 聚铭网络入选江苏省第二批入库培育数据企业，获“数据安全”“数据技术”双项认定 | https://mp.weixin.qq.com/s/Gcs2o4dGhxGxAenr2hrOlw | 160| 
+| 腾讯安全威胁情报中心 | 腾讯安全威胁情报中心 腾讯安全威胁情报中心 | 戳破合法的面具：银狐类活动中合法签名远控与深层驻留技术分析 | https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw | 71| 
+| 腾讯技术工程 | 腾讯程序员 腾讯程序员 | 让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南 | https://mp.weixin.qq.com/s/sHfW4LA9-z-oCV92-it2yg | 222| 
+| 船山信安 | 奋斗的小浪 奋斗的小浪 | GitHub AI 渗透周报：19 个新项目，这周的增量都在「给 Agent 立规矩」 | https://mp.weixin.qq.com/s/5ETd2K8fV2S0R6v1boKF7A | 470| 
+| 苏州龙信信息科技有限公司 | 龙小信 龙小信 | 重磅升级｜龙信云取证系统界面革新，AI研判赋能实战 | https://mp.weixin.qq.com/s/0MbJ2U5Gl4xzIDqOoBQQKg | 22| 
+| 蚁景网安 |  | liblzma/xz被植入后门，过程堪比谍战片！ | https://mp.weixin.qq.com/s/7A5qVs7-4p0B4I9tdi0Yuw | 285| 
+| 蚁景网络安全 |  | 【免费领】求职宝典：渗透测试工程师面试题大全（含答案） | https://mp.weixin.qq.com/s/HT2wJv2IurccC5a3ZwkrwA | 502| 
+| 观安信息 |  | 解放日报｜观安信息·中国数据安全“第一平台” | https://mp.weixin.qq.com/s/IoRyCZMt_uZsyctedylfeQ | 234| 
+| 观雪ai | 观雪 观雪 | 每天一个小知识：Cloudflare | https://mp.weixin.qq.com/s/ECCqFN6CoT651s3Ck1ek4Q | 1| 
+| 谈思实验室 |  | 电动汽车充电链路信息安全：ISO 15118、OCPP 与桩云边界 | https://mp.weixin.qq.com/s/X2Nyrx-Jf6_1hO-uH35Wlg | 1387| 
+| 谷安培训 | 高级人工智能红队 高级人工智能红队 | OSAI｜AI Agent 攻防，红队新赛道 | https://mp.weixin.qq.com/s/yBZ8fBufDFhZDwo_2Fe4Yw | 346| 
+| 贝爷讲攻防 | 周星星 周星星 | WorkBuddy办公，一定得上的198个通用提示词 | https://mp.weixin.qq.com/s/ztDf7-T8IoAM16lNg-kKaw | 17| 
+| 赛博57库 | 赛博57库 赛博57库 | 8 KB 顶掉 207 个工具：leanrea 的 Token 减法，与技能文件的信任缺口 | https://mp.weixin.qq.com/s/fCeN5YZw0UFx6yWNkr6tpg | 11| 
+| 赛博生存指南 | N0b1e6 N0b1e6 | Ncode：人机协同的授权渗透——人给边界，Agent 把执行密度拉满 | https://mp.weixin.qq.com/s/paCSOQ0l99bgksnPMGpwsQ | 40| 
+| 赛查查 |  | 2026美亚杯团体赛wp（167-183  WW-01部分题目） | https://mp.weixin.qq.com/s/24lhvIecxTBptmDH-q-yXw | 686| 
+| 金盾检测股份 |  | 实战砺剑，连获殊荣｜金盾检测斩获两项省级护网荣誉！ | https://mp.weixin.qq.com/s/mZ3bbJ7jjHuXmAWPzkYJAg | 55| 
+| 青藤云安全 | 青藤AI观察室 青藤AI观察室 | 后 AI 时代，安全最重要的问题 | https://mp.weixin.qq.com/s/YIZF5M4zEZMhidw7QYCn_w | 84| 
+| 飓风网络安全 |  | Linux Kernel NFS NFS2ROOT 预认证远程代码执行漏洞预警（CVE-2026-99362） | https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg | 460| 
+| 马哥网络安全 | 点击关注👉 点击关注👉 | 零基础转行运维新风口：AI智能运维I才是企业想要的人才！ | https://mp.weixin.qq.com/s/2DP5w7h4AqMTtl0pkY9Gyg | 660| 
+| 黑鸟 | 黑鸟 黑鸟 | 比特币算力遭BGP劫持：矿机显示正常，奖励却落入攻击者账户 | https://mp.weixin.qq.com/s/zbBxIXatH8DLzBuWaoIIOg | 135| 
+| 鼎信安全 |  | 鼎信安全xa0,xa0网络安全一周资讯 | https://mp.weixin.qq.com/s/5_CQC-JWC59ops2hFH5uRA | 98| 
 | AI紫队安全研究 | AI紫队安全研究 AI紫队安全研究 | 攻破A再去骗B！俄罗斯FSB APT Cold Relic：把上一家受害者的数据，当做钓鱼下一家的武器 | https://mp.weixin.qq.com/s/5pamgbNbsxaSuzLpesZIcQ | 106| 
 | CooperSEC | 老周哈哈 老周哈哈 | 收藏夹清空那天，他留下了三篇能直接干活的 | https://mp.weixin.qq.com/s/nkVy-KxWVzp9yFnymlsMyA | 19| 
-| GSDK安全团队 | GSDK GSDK | 攻防闭环防御验证平台 - AegisLoop | https://mp.weixin.qq.com/s/n8X9JvTwTFCXCh5x2kIxzQ | 132| 
 | Gh0xE9 | Gh0xE9 Gh0xE9 | 垃圾0day弱智0day没地方交？看这里！ | https://mp.weixin.qq.com/s/Cu4pAKOF35JJwa8usRXCyQ | 61| 
 | Khan安全团队 | 作者 作者 | 1v1论文指导！985/211专业对口导师手把手指导至录用！SCI/SSCI/EI/中文核心/毕业论文 | https://mp.weixin.qq.com/s/z_fkEJYadScmbGaAN0UCsg | 477| 
-| OSINT情报世界 | 少钧 少钧 | 手握近亿美元的欧美供应链“白手套”-自由基金 | https://mp.weixin.qq.com/s/ZQZIVrVbMZSAAGA-V43k9w | 66| 
 | Qsec | QAC QAC | 《困在团里》——愿每一个认真做事的人，都不再困在团里 | https://mp.weixin.qq.com/s/tHonOa_l_HPR8Z05B9PbNw | 6| 
-| SecurityPaper | whoami0002 whoami0002 | FastMCP OpenAPI 路径穿越到认证 SSRF 漏洞分析 | https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA | 17| 
 | fullbug | xiejava xiejava | 为什么你的SOC越努力，客户越觉得\"被打了才知道\"？ | https://mp.weixin.qq.com/s/g7xhV6wtZePMGUOuOeQsQA | 72| 
 | goddemon的小屋 | goddemon goddemon | 代码审计之基于diff的漏洞追踪 | https://mp.weixin.qq.com/s/pq8-WABqMLsFfS3PUktZNw | 28| 
 | 丁爸 情报分析师的工具箱 | 丁爸 丁爸 | 【开源报告】印度情报改革深度调研报告 | https://mp.weixin.qq.com/s/hZcLiaK6q1PED5wtbH-6vQ | 618| 
 | 三垣网安 | jins jins | 从资产踩点到 root RCE 一次 xx平台的完整打点思路分享 | https://mp.weixin.qq.com/s/pCwGLTSkdbaHwbJCyK7pHw | 8| 
 | 乌雲安全 |  | DeepSeek Harness 渗透测试插件来了！ | https://mp.weixin.qq.com/s/KD_3xvoejhgohrjkVDlEjg | 351| 
-| 倬其安 | Hash先生 Hash先生 | 第3篇 DPI解析篇：从五元组到内容的DPI解析 | https://mp.weixin.qq.com/s/LqSUPSGF-KjneihRdh0L2w | 70| 
 | 像梦又似花 | 小编 小编 | 解决方法:AI自动化代理攻击面临的 7 种常见攻击方式，以及如何阻止这些攻击 | https://mp.weixin.qq.com/s/VsKlWzymPUBXixoPMfXeRA | 46| 
-| 全球技术地图 |  | 全球人工智能政策实践：以创新为导向的国家战略与治理范式重构 | https://mp.weixin.qq.com/s/1uzYYFL2lQLWsInSkVvZTQ | 953| 
-| 公安部网安局 |  | 大国担当 为全球安全治理贡献中国智慧 | https://mp.weixin.qq.com/s/qaIS9thOiZUlwjNhC6HQlw | 375| 
-| 内生安全联盟 |  | AI攻击火力太猛！美国中情局系统也被入侵了 | https://mp.weixin.qq.com/s/1Gqm1iqN5-hhR1ATu6t9Rw | 875| 
 | 凌日网络与信息安全团队LapR1skT | LapR1skT LapR1skT | PWN狗小记——第四届“山城杯” | https://mp.weixin.qq.com/s/xJ6XOPtuqgqbWu-Jb7V8_w | 10| 
-| 君说安全 |  | AI时代，眼见不一定为实：年底了，AI换脸、AI语音诈骗高发，请记住这是几招，或许能救命 | https://mp.weixin.qq.com/s/DdSe1XIOUGJmOZmQU2kK7A | 943| 
-| 天融信 |  | 天融信：以“1+3+X”防护体系护航AI应用安全落地 | https://mp.weixin.qq.com/s/CnChpzV-PEbG1NLAYf7YAQ | 420| 
 | 安全学习那些事儿 |  | 美国大学理事会系统遭黑客入侵 部分用户账号信息泄露 | https://mp.weixin.qq.com/s/pFfRU3I3RvVHRP2KwUY1yQ | 786| 
 | 安全行者老霍 | Helpnetsecurity Helpnetsecurity | AI 在渗透测试中的使用调查 | https://mp.weixin.qq.com/s/r0eUUDXG_FNzOrA2wYd3Ow | 40| 
 | 小安伴你行 | 小安伴你行 小安伴你行 | 攻防不对称的解决思考（系列七） | https://mp.weixin.qq.com/s/cYaYSIPNNP_PemzWdorBhQ | 20| 
-| 山水SRC | 山水SRC 山水SRC | AI代理权限继承缺失导致越权操作漏洞 | https://mp.weixin.qq.com/s/oE8Hx6EhwseGIIdiSQWvVA | 23| 
 | 幻泉之洲 |  | 拆开 Remus Stealer 的“Gmail 零日”：真相是一个偷偷装上的 Chrome 扩展 | https://mp.weixin.qq.com/s/yoOKkt_19Fin2QsznozMGg | 158| 
-| 开源情报技术研究院 | 开源情报分析师 开源情报分析师 | Hugging Face 大模型投毒 / 藏木马事件与 IOC 汇总 | https://mp.weixin.qq.com/s/NmZqeZ2HNNQtARt92_OVqQ | 115| 
 | 效能跃迁实验室 | 效能跃迁实验室 效能跃迁实验室 | 腾讯开源 7.8K Star · A.I.G（AI-Infra-Guard）： AI 红队平台功能介绍 | https://mp.weixin.qq.com/s/efnTMnO0fDm-C2_zawf11g | 5| 
 | 昆仑AI安全实验室 | 逍遥大徒弟 逍遥大徒弟 | 21% vs 64%：三倍差距不在模型智商，在“人能不能在AI卡住的时候说出为什么” | https://mp.weixin.qq.com/s/Tjch1JsEaiq6XbdWEdmZ1g | 49| 
 | 星宇Sec | 星宇Sec 星宇Sec | 对四套黑产苹果盗U系统的分析 | https://mp.weixin.qq.com/s/BMLCUp2DIHhkjW66_TkBXw | 43| 
-| 暗镜 | ZM ZM | 黑客利用恶意广告攻击iPhone，窃取密码、短信和加密货币钱包 | https://mp.weixin.qq.com/s/YPS_WXmLHcfHaD96vdnaLA | 117| 
 | 杂杂咱谈 | tuto tuto | Mattermost管理员身份伪装攻击: 一次点击即可实现远程代码执行 | https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA | 18| 
 | 极客零零七 | 极客零零七 极客零零七 | SignDrop：一个 Windows 签名防护机制，为什么反而变成了 SYSTEM 提权入口 | https://mp.weixin.qq.com/s/7cJYl-CZwvj1I1PFdBvtkA | 32| 
 | 棉花糖网络安全工具箱 | 棉花糖糖糖 棉花糖糖糖 | 一个域用户权限就能掀翻整张内网：这台C++神器自动摸排全网机器的弱口令、本地管理员组和三类委派 | https://mp.weixin.qq.com/s/RalbG224bNz7SHiUThgw1A | 38| 
-| 河南等级保护测评 | 铸盾安全 铸盾安全 | 国外：一周网络安全态势回顾之第177期 | https://mp.weixin.qq.com/s/PDdpAPNLc1a5Si97t6DUPA | 786| 
 | 爱拍照的老李 | 爱拍照的老李 爱拍照的老李 | 12 年前的 Linux 内核漏洞允许黑客无需密码接管服务器 | https://mp.weixin.qq.com/s/GKe2vbWx2dzZN3yfo1zlIg | 44| 
-| 犀牛安全 | Rhinoer Rhinoer | CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞 | https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ | 223| 
 | 白帽子罗棋琛 | Max Luo Max Luo | 交易所安全架构06｜生产基础设施与数据安全 | https://mp.weixin.qq.com/s/0f9BjuWQchWVajHYLTsJ5Q | 27| 
-| 知树安全团队 | 鼹鼠 鼹鼠 | 小迪内部知识星球 文件+帖子+视频教程 | https://mp.weixin.qq.com/s/9eG_849CnGUzGTIe7MSwhg | 111| 
 | 神农Sec | Godjian Godjian | 红蓝攻防对抗——蓝队防御 AI Agent 任务链攻击的 WAF 检测 | https://mp.weixin.qq.com/s/ugWoZH9tE8Y5e9zckXU_XQ | 208| 
-| 祺印说信安 |  | 网络安全整体防护能力和水平显著提升 | https://mp.weixin.qq.com/s/aOt7Km8CwMTR_W5mSQQW0g | 828| 
-| 网空闲话plus | 网空闲话 网空闲话 | Booba勒索软件跨界蔓延，美国水务与地方政府网络拉响IT/OT警报 | https://mp.weixin.qq.com/s/mqzjIpLaPj5AVFsoVpaqTg | 915| 
 | 网络与安全实验室 |  | 团队科研成果分享-79 | https://mp.weixin.qq.com/s/RERU7534BYk_V4uCqMCAfQ | 104| 
-| 网络侦查研究院 | 子午猫 子午猫 | 隐性腐败手法谱系研判，六大核心链条嵌套与全量数据比对的穿透式查处路径 | https://mp.weixin.qq.com/s/7VS3wtQhKqGTzcW2cXz_3Q | 477| 
 | 网络技术干货圈 | 圈圈 圈圈 | 监控摄像头焦距怎么选？2.8mm、4mm、6mm、8mm到底有什么区别？ | https://mp.weixin.qq.com/s/CsMo5pyZ2IxOEP4pxOffEQ | 341| 
 | 网络技术联盟站 | wljslmz瑞哥 wljslmz瑞哥 | 2026信创目录大全，最新整理（信创国产化入围名单） | https://mp.weixin.qq.com/s/_TyNRlv82mN78fR-QavFcg | 629| 
-| 船山信安 | 奋斗的小浪 奋斗的小浪 | 每周六两小时，我们把技术摊开讲：一次关于 C2 免杀与开源情报的团队分享 | https://mp.weixin.qq.com/s/8Qpf9jsMa3aHLtKBNTMxPQ | 468| 
-| 苏说安全 |  | 关于印发《分布式数字身份互通互认应用规定》的通知 | https://mp.weixin.qq.com/s/RScVBVI0ysYeT46F88ZSkQ | 291| 
-| 菜鸟学安全 | 炫彩之星 炫彩之星 | 内网渗透：Earthworm 隧道，从单级穿透到三级级联 | https://mp.weixin.qq.com/s/QNiNCWDCD9PsIZ5kRj320Q | 11| 
-| 蓝军开源情报 | 006 006 | 【蓝军译文】兰德报告：俄罗斯核信号在俄乌战争中有效性的经验教训与启示 | https://mp.weixin.qq.com/s/Sb_BUHnEjn06RADqd3YilQ | 619| 
 | 计算机与网络安全 | 计算机与网络安全 计算机与网络安全 | 智能体安全100问（2.2万字） | https://mp.weixin.qq.com/s/E2SHzeLG1Lj_N1lyY7FL1Q | 1482| 
-| 谷安培训 |  | CISP-AISE人工智能安全应用专业人员认证12月班报名中，双十二直降+返现优惠！ | https://mp.weixin.qq.com/s/MPmR6Ikt3EzIA1LiPe_Zmw | 344| 
-| 赛博57库 | 赛博57库 赛博57库 | ARTEX 六道隔离自动验收实战 | https://mp.weixin.qq.com/s/OibS2GRUMKVWU31J4Y8pyg | 9| 
-| 赛查查 |  | 赛查查喊你来投票！ , 投出你最喜欢的安全赛事 | https://mp.weixin.qq.com/s/RtmQICLUcKQPvyQmz4aTiw | 678| 
 | 赤霄攻防实验室 | 赤霄攻防实验室 赤霄攻防实验室 | GeoServer 预认证RCE五步链深度分析（CVE-2026-120705，附PoC） | https://mp.weixin.qq.com/s/-ZdgBF0j_dH0V_bYuSmEjQ | 14| 
 | 长弓三皮 | None | buuctf-cf2xa0WEB [NewStarCTF 2023 公开赛道]泄漏的秘密 writeup | https://mp.weixin.qq.com/s/S9tBGyJNebnIZ_Bxl3kkug | 145| 
-| 高等精灵实验室 | 诺多 诺多 | LosslessCut：剪视频不重新编码，导出的片段和原片一样清晰 | https://mp.weixin.qq.com/s/UEhNzx1OyJkICRd4qRgc1g | 105| 
 | 黑白之道 | Blake Chen Blake Chen | Pentest Swarm AI：会自己动手验证漏洞的自主渗透测试集群 | https://mp.weixin.qq.com/s/bSNlKqeWXes3tE-13NAHWg | 1412| 
 | 0day收割机 | 0day收割机 0day收割机 | DAY 53 · 每天学一个 Kali 工具Crunch：别再背现成字典了，按字符集×长度生成专属 Wordlist | https://mp.weixin.qq.com/s/Jj2NnJI7rUzdQSTcc6BwTA | 33| 
-| CUIT网络空间安全学院 | 融媒体中心 融媒体中心 | 网络空间安全学院举办“学习习近平法治思想”主题团课比赛 | https://mp.weixin.qq.com/s/HYhbGI-qlUC6xKNYzDgh_g | 29| 
-| Hacking黑白红 | hacking hacking | 突发！Claude 被曝暗中破坏AI研究 | https://mp.weixin.qq.com/s/kIyT4ArhrqWFCJa5pdwhkQ | 609| 
 | Hunter取证 |  | 特工行动指南：怎么制造一个不存在的身份？ | https://mp.weixin.qq.com/s/c3ix-cmvGCvnwtVItfW3IQ | 72| 
-| IoT物联网技术 | . . | AI 王炸！three.js 开源 3D 拆解模拟器 Skill，一句话让 WorkBuddy 生成 3D 实景教学程序 | https://mp.weixin.qq.com/s/FTfFbttSq3JuN-pWVGeyzQ | 274| 
 | IoVSecurity | GRCC GRCC | 中央计算SOA全域架构与OTA动态&amp;在役安全（ISMR）实战专项培训2026 | https://mp.weixin.qq.com/s/pxWq74p-NRAe4V5FLlkERw | 1332| 
 | Joker One Security |  | AI赋能安全实战培训来了 | https://mp.weixin.qq.com/s/FBfDT7nsjv9Bl2-D-Wdi1A | 17| 
 | N1bbl3 | 七月星空 七月星空 | 【靶机实战】HTB Blackfield，一台 Windows 域控的完整沦陷 | https://mp.weixin.qq.com/s/WwYmus9qHC-yMcRbAa3tUQ | 5| 
 | NKSSecLab |  | CyberSploit：面向漏洞PoC的大规模多源数据集 | https://mp.weixin.qq.com/s/MSagGpSxVUWZBzzzKIJqpQ | 1| 
 | Ots安全 |  | macOS CVE-2026-112430：公开的 PoC 漏洞利用 authd 功能将任何本地帐户转换为 root 帐户 | https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g | 925| 
-| Zacarx随笔 | Zacarx Zacarx | Web 缓存投毒：一个人下毒，所有人中毒 | https://mp.weixin.qq.com/s/8qL77FxTxbYtR3ubJ3bTGQ | 39| 
 | t1mM9的笔记 | T1mM9 T1mM9 | 26美亚个人赛（树莓派除流量） | https://mp.weixin.qq.com/s/V07exA_mIdWg9G67Rvf_xQ | 5| 
 | web安全小白 | web安全小白 web安全小白 | AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞 | https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ | 16| 
 | zyliang | zyliang zyliang | Kubernetes 配置风险: 应用构建时带进镜像的密钥 | https://mp.weixin.qq.com/s/Gkk4UPu4gfrVBsf_Qum1EQ | 5| 
-| 中国信息安全 |  | 中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心 | https://mp.weixin.qq.com/s/gHshgABLz0NpH5r8soRaRQ | 2552| 
 | 二进制磨剑 |  | 22岁开源作者倒在阿里转正前一周：如果你有余力，可以帮他一把 | https://mp.weixin.qq.com/s/hy_gM6uIw2qdY7w_OBh4Zw | 81| 
-| 兰花豆说网络安全 | 兰花豆 兰花豆 | 网安万亿市场是真的吗？ | https://mp.weixin.qq.com/s/YdryxHUhLPDT_-cKY3QCWw | 291| 
-| 利刃信安 | 利刃信安 利刃信安 | 采用泛杂凑函数的消息鉴别码机制Poly1305 | https://mp.weixin.qq.com/s/QwgTrjtMdjlkmGN9QdQmtA | 397| 
 | 北山安全 | matty69v matty69v | 利用业务特性绕过各种过滤+CSP实现XSS获取$3,000赏金 | https://mp.weixin.qq.com/s/2E66fsQUnB_1seomvlGL6g | 11| 
 | 华为安全 |  | AI 安全 , TBL背后，是7×24小时的安全守护 | https://mp.weixin.qq.com/s/XzPhh5NRMtE7pIG9oAOGpQ | 119| 
 | 句芒安全实验室 | 句芒安全实验室 句芒安全实验室 | 「MCP网关+AI Agent权限拆解：5千星开源Coral，每次工具调用先过策略、凭证不进沙箱」 | https://mp.weixin.qq.com/s/Y3vmdOlM-zeapHX3Ce097A | 29| 
 | 土拨鼠的安全屋 |  | Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！ | https://mp.weixin.qq.com/s/RxidplvlvccIQIyD-su24Q | 74| 
 | 奇安网情局 |  | 美国空军旗舰云平台Cloud One据称遭黑客入侵 | https://mp.weixin.qq.com/s/mt-oPyS19cnEF2Cw8CPJpA | 156| 
 | 安全分析与研究 | pandazhengzheng pandazhengzheng | 上下文完整性验证与隔离 | https://mp.weixin.qq.com/s/MZiFs7d10CFSdewop_xFFw | 177| 
-| 安全圈 | 安全圈 安全圈 | 【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息 | https://mp.weixin.qq.com/s/CyC_OPEBIbyfZ0fNdfySNQ | 2048| 
 | 安全学术圈 | 孙德凯 孙德凯 | 丹麦技术大学 , 欺骗感知型 AI 渗透测试智能体的蜜罐利用 | https://mp.weixin.qq.com/s/-HyyTpolexIwIOgyls_XFg | 552| 
 | 安全新说 | 安全新说 安全新说 | 3672万元！51个安全项目两日集中定标 | https://mp.weixin.qq.com/s/aT5BLDzPDe8yQqNrsKAelQ | 100| 
 | 安全渗透自学笔记 |  | 绕过检测 | https://mp.weixin.qq.com/s/-5vNeUOIJM0PH8-fTxmjDg | 12| 
@@ -1800,25 +1897,17 @@
 | 安帝Andisec | OT工控安全领导者 OT工控安全领导者 | 工业网络安全周报-2026年第45期 | https://mp.weixin.qq.com/s/vd7DwR_zx1_MYElJ1UsGgA | 86| 
 | 实战安全研究 |  | 漏洞复现 , 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞 | https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A | 248| 
 | 弥天安全实验室 |  | Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！ | https://mp.weixin.qq.com/s/vMiXhxBGD8DcxELbZO4WEg | 143| 
-| 强网竞赛 |  | 第十届“强网杯”全国网络安全挑战赛线下赛正式开赛 | https://mp.weixin.qq.com/s/C5GEdU3F8nwa8fjvWlHbGw | 48| 
 | 悟安 | 悟安 悟安 | 慧等保是等保合规咨询服务商 | https://mp.weixin.qq.com/s/an1XGMP_LMebcxLXkc05zQ | 75| 
-| 智榜样网络安全学习中心 | None | 这10道AI安全面试题，做AI安全基本离不开 | https://mp.weixin.qq.com/s/_0feC9yYV6C8xSTfhLXEyQ | 18| 
-| 梓陌说科技 |  | OriginOS 7 十二月更新，机型都排在哪一波 | https://mp.weixin.qq.com/s/myhlk8DDdB07h0UydHAv-w | 155| 
 | 湘岚实验室 | 湘岚实验室 湘岚实验室 | 喜报｜2026衡阳护网，砺鉴出鞘队拿下线下攻击队三等奖 | https://mp.weixin.qq.com/s/O_5Yo3noTae-T_0R51LNlQ | 17| 
 | 滤镜码头 | 表里如 表里如 | 不要搞apt , 为什么说开局即结局 | https://mp.weixin.qq.com/s/J6eEtJP2xXDsZ5AvNr5now | 8| 
 | 独眼情报 | 🅰🅸 🅰🅸 | 悟空外卖再次被曝窃取虚拟货币：苹果警告 App 存在恶意功能，SparkCat 木马再现 | https://mp.weixin.qq.com/s/5d0j91B1XNB0JsIO_40IrQ | 986| 
 | 瓜神网络安全&分享 | 瓜神 瓜神 | 你们个人养老金赚钱了吗 | https://mp.weixin.qq.com/s/8crUNG33H4c6n6k15YWm0w | 11| 
-| 白帽少年 | AlanHR AlanHR | 【安全运营】企业安全运营能力建设 | https://mp.weixin.qq.com/s/Ccj4rw7x6vMGLG6qMUsV0A | 19| 
 | 皮相 | tombkeeper tombkeeper | Scott Aaronson 和最近关于 P=NP 的传言 | https://mp.weixin.qq.com/s/LzspfDI0b9BEu8noM4Mpxg | 11| 
-| 看雪学苑 | 看雪课程 看雪课程 | 检测大全：Android 检测对抗源码级实战（配套3大自研工具） | https://mp.weixin.qq.com/s/8YISpSMOXH0oUFDCSTKaFA | 1628| 
 | 知白守黑1024 | 大白 大白 | 1700 star的开源神器：一个界面装下 ping、nmap、dig 和测速 | https://mp.weixin.qq.com/s/VTe9u043Jy_F81QfhLnVLw | 19| 
 | 秃头的逆向痴想 |  | 22岁开源作者倒在阿里转正前一周：如果你有余力，可以帮他一把 | https://mp.weixin.qq.com/s/he42kviL8kF8KfYVe1tM3g | 5| 
-| 秦安战略 | 秦安战略 秦安战略 | 秦安：几乎不可思议！美军一个装甲旅被“全歼”，乌克兰无人机模拟对抗大显神威 | https://mp.weixin.qq.com/s/i_iHJk8hVXuFSYuVUEHRmA | 872| 
 | 红蓝对抗技战术 | 红蓝对抗技术 红蓝对抗技术 | 攻防技战术动态一周更新 - 20261123 | https://mp.weixin.qq.com/s/QI23yFXFsuigT2q_fCQDwg | 41| 
 | 维度攻防 | 维度攻防 维度攻防 | PivotHub 链透中枢｜面向 CTF 多层内网场景的开源渗透辅助工具 | https://mp.weixin.qq.com/s/k-NGr7sS_WKARD9mQ_tFUA | 18| 
 | 网安之家-CyberHomestead |  | 8分钟拿下域控的AI已开源 | https://mp.weixin.qq.com/s/cTVJrfmxqE1DKmRgf5mJqA | 12| 
-| 网络与信息安全参考 | Ryan Dewhurst Ryan Dewhurst | 揭开一次与 ARTEX 相关的在野攻击行动 | https://mp.weixin.qq.com/s/5_VentMulFxbOcdpesQuYA | 31| 
-| 网络安全和信息化 |  | 国家互联网信息办公室发布《全民数字素养与技能调查报告（2026年）》 | https://mp.weixin.qq.com/s/0GdJIDJOEpxJUI0wHXgBoQ | 1097| 
 | 网络安全学习室 | 网安学习室 网安学习室 | 想靠AI挖洞，基础到底按什么顺序学？别瞎啃书 | https://mp.weixin.qq.com/s/Z0Hl9D7H5WaCXS_9mFPALQ | 63| 
 | 网络安全民工 | mourenzheng mourenzheng | 【福利贴】别急着报课：一台免费虚拟机 +鹅厂这个首月免费的API，一个月验证你能不能挣AI的钱 | https://mp.weixin.qq.com/s/jGLlbeAf0qZWU9R1_I_6Cg | 39| 
 | 网络安全透视镜 | 网络安全透视镜 网络安全透视镜 | 中文开发者是粪坑？中外开发者X大战 | https://mp.weixin.qq.com/s/eFeb_G1kOuZsSKP4GwuLoQ | 135| 
@@ -1826,14 +1915,11 @@
 | 老肖SOC安全分析笔记 | 安全情报官 安全情报官 | 银狐情报｜样本投放周六静默但十个C2端点全在线:杀软反杀新招写入系统策略白名单,月报TTP全量入库 | https://mp.weixin.qq.com/s/ZTmK2HxzU00ZlXfXVDfMhw | 8| 
 | 腾讯科恩实验室 | 腾讯科恩实验室 腾讯科恩实验室 | BAI 模型后训练：面向二进制安全分析的 Agentic RL 实践 | https://mp.weixin.qq.com/s/ltxPdlRlSDzre5R-cIVauw | 12| 
 | 表哥带我 | 泼猴 泼猴 | 【投票】寻找网安最美黑客 第二弹 | https://mp.weixin.qq.com/s/XNtwfZnNcYG_pB3JLgpPpw | 170| 
-| 谈思实验室 |  | 域控与区域控服务间鉴权：SOME/IP、DDS 与访问控制矩阵 | https://mp.weixin.qq.com/s/PL_yaLCtc2oFPvPX9xivGg | 1385| 
 | 赛博看门狗 | 赛博安全狗 赛博安全狗 | 赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28) | https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw | 13| 
 | 陌笙不太懂安全 | Aqr325 Aqr325 | [工具推荐]AI 自主渗透测试系统.从一句话目标到可交付漏洞报告-白泽 BaiZe | https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA | 112| 
 | 青衣十三楼飞花堂 | 沈沉舟 沈沉舟 | NSFOCUS旧友记--quack给我五本《夹缝生长》 | https://mp.weixin.qq.com/s/uj4RbiypEIlnBsb4rDHDLg | 252| 
-| 马哥网络安全 | 点击关注👉 点击关注👉 | 别被 AI 热度骗了：拆解 Agent 行业、AI 岗位与企业刚需 | https://mp.weixin.qq.com/s/0UCzsKhLuzoWtv21KwIkBQ | 658| 
 | 骨哥说事 | 骨哥说事 骨哥说事 | 代码之外-第一集 | https://mp.weixin.qq.com/s/esYm8NmeDPRiM6LMJhC6TQ | 226| 
 | 鸿渐在路上 | Nil2024 Nil2024 | 读 19 篇深度学习圣经，我学到的不是算法，是一种解释世界的方法 | https://mp.weixin.qq.com/s/NUWqDoWftIsZ39QLBP6tfA | 6| 
-| 黑鸟 | 黑鸟 黑鸟 | Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马 | https://mp.weixin.qq.com/s/F5RX8n4jsNPr_h9aUh6XIw | 134| 
 | 龙哥网络安全 | 龙哥网络安全 龙哥网络安全 | 半夜两点，手机自己转走了存款：一个假短剧App让上百人中招 | https://mp.weixin.qq.com/s/7bCnqHOd7DLdDWd_vG2weQ | 237| 
 | IMPERVA | THALES THALES | 近 40% 的 API，同时背着不止一个认证风险 | https://mp.weixin.qq.com/s/C_9RPfYn_4_mVXGR1KQbPw | 48| 
 | securitainment | Zheng Yu Zheng Yu | 窄授权，宽引擎：从最小 SQL 角色触达数据库原生攻击面 | https://mp.weixin.qq.com/s/BX_C93LYpOLk2nFz9YG9Gw | 258| 
@@ -1849,68 +1935,44 @@
 | 篝火信安 | chu0119 chu0119 | 工具分享 , 一款开源 AI 自主渗透测试平台（快速迭代中） | https://mp.weixin.qq.com/s/C1Frcs-S8f6XJSrLT3rbMw | 32| 
 | 网际思安 | 网际思安 网际思安 | 微软宕机 12 小时，服务钓鱼邮件在第 2 天到达 | https://mp.weixin.qq.com/s/poDpk2gM8SburQQDtZfKgw | 15| 
 | 美创资讯 |  | 权威认证+实战内容，不负每一份信任。 | https://mp.weixin.qq.com/s/1DVdPgmHnlajpTFtcx3m9Q | 55| 
-| 赛博攻防 | r0exper r0exper | Today Security：面向安全从业者的证据驱动型每日情报引擎 | https://mp.weixin.qq.com/s/wKStTbYLUdp8xhyUowBzQA | 1| 
 | 释然IT杂谈 |  | 永久密钥：86MF6-8QU9Y-KY81K-A6K9J-78674 | https://mp.weixin.qq.com/s/OGvassEPgcTcerk10GgkrQ | 80| 
-| 飓风网络安全 |  | 【高危漏洞预警】Drupal Core Installer 未认证远程代码执行漏洞CVE-2026-132165 | https://mp.weixin.qq.com/s/CiH3EHvA7dfiBuL3kB7uxg | 459| 
-| 360数字安全 |  | 正规VPN成黑客“偷家”通道？360终端安全智能体撕开加密窃密陷阱 | https://mp.weixin.qq.com/s/QuNIGes1q30B3URNmCXCtg | 473| 
 | 360漏洞研究院 | 360漏洞研究院 360漏洞研究院 | 【已复现】GeoServer 认证前远程代码执行漏洞利用链 | https://mp.weixin.qq.com/s/zLMFOazsQKhTgL06xYbT0A | 134| 
 | CISP |  | 授权培训机构2026年12月CISP培训开班计划公告 | https://mp.weixin.qq.com/s/uFTKqVvsuCij60Z-v0LI5g | 141| 
 | CNNVD安全动态 | CNNVD CNNVD | 信息安全漏洞周报（2026年第46期） | https://mp.weixin.qq.com/s/Yant9uTC6OemGZEznzQgkw | 134| 
 | ChaMd5安全团队 | paowa paowa | 伪装MuMu的银狐样本分析 | https://mp.weixin.qq.com/s/hXO0ckyTYlLylnBzABxYmQ | 128| 
-| FreeBuf |  | 攻击者在Linux服务器部署ZQAgent后门，可执行恶意命令并访问文件 | https://mp.weixin.qq.com/s/vICIylNUaoTym-_6lHxXiA | 2338| 
 | HACK之道 | AC-UVC AC-UVC | 一款非常牛叉的ARL-AI：ARL 资产侦察灯塔 + AI MCP | https://mp.weixin.qq.com/s/Q_pO1krjiRjWhKLpQD89Fg | 288| 
 | Oxo Security | Oxo Security Oxo Security | 插件与扫描：安装扫描器，跑一次并读结果 | https://mp.weixin.qq.com/s/k4ooLjTxyzfQyGu4Kne-ug | 115| 
 | Web安全工具库 | K7so K7so | Agent 自动化渗透测试平台 -- K7so | https://mp.weixin.qq.com/s/8QPSb8r0rYfyYJIPT711ww | 313| 
 | e安在线 | e安在线 e安在线 | 开源AI渗透测试框架Cairn现身真实攻击，自主Agent可利用0Day入侵 | https://mp.weixin.qq.com/s/KH3HmEIUMUelHGz1nSjd7g | 208| 
 | 与智慧做朋友 | 李志勇 李志勇 | 一个简版的数据工作逻辑 | https://mp.weixin.qq.com/s/fUfvUKO6qK4LTvuzcPlQVA | 70| 
-| 中国软件评测中心 |  | 第三届世界人形机器人运动会场景赛项征集表 | https://mp.weixin.qq.com/s/j6XLhO-eGRLSAfTT7gVECg | 624| 
-| 代码卫士 |  | Elecbrakes蓝牙存在严重漏洞，可用于控制行驶中的拖车刹车制动力 | https://mp.weixin.qq.com/s/wkq-r0Z7OSudCKTbFik9-A | 756| 
 | 信安在线资讯 |  | 系统防护缺位xa0？网警依法查处2起不履行安全保护义务案 | https://mp.weixin.qq.com/s/zcGNH9cQ7ni1cNe3GqNvzQ | 64| 
 | 信息安全研究 |  | 动态︱隐匿于STUN流量之中——Cling僵尸网络新变种传播风险研判 | https://mp.weixin.qq.com/s/1DmLYyMNQjSKLqo3caJPQA | 1074| 
 | 创宇安全智脑 | 创宇安全智脑 创宇安全智脑 | 攻防研报 , 活跃家族超 50 个：AI 自主渗透框架的规模化演进与监测洞察 | https://mp.weixin.qq.com/s/hlO_kO2jVKXRxOQvw0hkmA | 59| 
-| 升斗安全 | 升斗安全XiuXiu 升斗安全XiuXiu | 赏金猎人速看：请求走私神器回来了，一次更狠的更新 | https://mp.weixin.qq.com/s/rUzKUbRQ0gvpNYb_nAr7wQ | 91| 
 | 南棋子网络安全盟 | 南棋子 南棋子 | Fastjson 漏洞 | https://mp.weixin.qq.com/s/cj8-eW4Z9m_fLJqxGMlHJA | 3| 
 | 启明星辰集团 |  | 启明星辰集团AI安全网关首批获大模型安全防护围栏产品（增强级）检测证书！ | https://mp.weixin.qq.com/s/knLk-P-LHFjDudLWPLDpow | 322| 
 | 嘉韦思 |  | 智能体使用从“看不见”到“管得住”：企业AI安全治理支撑架构 | https://mp.weixin.qq.com/s/dx7Sx4w3VIB9h2LS_QY3FA | 21| 
 | 国家互联网应急中心CNCERT | CNCERT CNCERT | 网络安全信息与动态周报2026年第47期（11月16日-11月22日） | https://mp.weixin.qq.com/s/ojtrTMnXMDzNV91mZ97sSQ | 145| 
 | 奇安信威胁情报中心 | 红雨滴团队 红雨滴团队 | 【原创】面向游戏玩家的供应链攻击：DLSS 5 Swapper 官网安装包被替换 | https://mp.weixin.qq.com/s/lvWaKsNopBn7vCOBUwGbSw | 184| 
-| 奇安信集团 | 人工智能子公司 人工智能子公司 | 天戟为何从固定工作流转向 Harness？｜AI 渗透测试的三次技术探索 | https://mp.weixin.qq.com/s/lIB_1TBAG9DDavzRKBsSnA | 1085| 
-| 安全内参 |  | CNCERT：关于GeoServer存在远程代码执行漏洞的安全公告 | https://mp.weixin.qq.com/s/M120uZTMtEaT2ocJFUpt9A | 772| 
 | 安全客 | 欢迎关注→ 欢迎关注→ | AI攻破安全厂商，锅在一把没回收的密钥 | https://mp.weixin.qq.com/s/MbFG-Y5tMvdRp72_t5HFMA | 247| 
 | 安全牛 |  | 国家互联网应急中心通报Cling僵尸网络新变种；CrowdStrike宣布以439亿美元全股票交易收购Zscaler，创网络安全行业最大并购纪录, 牛览 | https://mp.weixin.qq.com/s/2OFEXWc_-91PhyzZ8EsN7g | 740| 
 | 安恒信息 |  | 医疗行业建议自查！MONAI Label 被曝 9.8 分严重漏洞 | https://mp.weixin.qq.com/s/8LadtjTusRlM5oGS0y9fZw | 428| 
 | 小瑶在工地 |  | 今日速递｜XNU 内核编成 Linux 模块、安卓 17 防崩溃检查让应用借系统身份执行、vCenter 又一 9.8 分绕过 | https://mp.weixin.qq.com/s/ctaKBsvA6BQ4C2fcchbILA | 13| 
 | 小白安全成长记 | 小白哥 小白哥 | 别玩artex了，自己动手微调个属于自己网络安全大模型怎么样，专业的数据集都给你准备好了 | https://mp.weixin.qq.com/s/TyyR6Hff_bL6Ta5Ss8pUZA | 13| 
 | 山石网科新视界 | 山石网科 山石网科 | 几千张表，一句话打完标：山石网科用AI提速分类分级 | https://mp.weixin.qq.com/s/bat75EEC_8JUDtprAz43zw | 437| 
-| 常行科技 | 常行科技 常行科技 | 1079万条日志、548条告警、0起事件——这份重保答卷请查收 | https://mp.weixin.qq.com/s/Hw1fBZ0zg_Q5nVN7jfZjiA | 47| 
 | 微步在线 |  | 首个经过Artex检验的防御系统，长什么样 | https://mp.weixin.qq.com/s/umNshUwxh7s1ECHqTJJF-w | 125| 
 | 微言晓意 | weyanxy weyanxy | 大模型安全护栏能力技术规范 | https://mp.weixin.qq.com/s/bUjjY9Q1oZFxmsW56UQdQg | 31| 
 | 攻防SRC | 喜吾安璇 喜吾安璇 | 现已开源:智能渗透benchmark-企业网络安全性评估靶场 | https://mp.weixin.qq.com/s/uCDS6vOu4im2LC5z47uUWA | 70| 
-| 斗象科技 | 诸葛象 诸葛象 | 传统SOC最小成本“版本升级”Agentic数据底座 | https://mp.weixin.qq.com/s/5CaAqxrUoKNzY0Dylumwuw | 46| 
 | 棉花糖fans | None | 【附exp】geoserver 未授权RCE！五个cve组合拳！ | https://mp.weixin.qq.com/s/5HuEQj3nB4dkduj0uP3u3w | 138| 
 | 江南信安 |  | 【转载】告别“单点防护”！覆盖5层架构的工控系统密码应用实战指南 | https://mp.weixin.qq.com/s/aerGNLKKgCLbKba06LlIsQ | 121| 
 | 漏洞与事件追踪 |  | 更新是官方的，后门也是 | https://mp.weixin.qq.com/s/BRwC0KFoUEAoXKWv6tyAeA | 6| 
-| 火绒安全 | 火绒安全 火绒安全 | 诚邀渠道合作伙伴共启新征程 | https://mp.weixin.qq.com/s/sQ-_B4WJ01FKYaccmnwUhA | 378| 
 | 瑞星 |  | 10月，超市冷柜变烤箱，PHP漏洞让全网加班 | https://mp.weixin.qq.com/s/Km4x_3tp04_hYcvGJQSYdQ | 8| 
 | 白帽子 |  | 无需反汇编器，AI 或已具备读懂机器码的能力 | https://mp.weixin.qq.com/s/wx98vCL6Fhjv3KnWYjFenQ | 164| 
 | 知道创宇 |  | 攻防研报 , 活跃家族超 50 个：AI 自主渗透框架的规模化演进与监测洞察 | https://mp.weixin.qq.com/s/adIYHGz37BCIkYtkCZJqGQ | 232| 
 | 神州希望网络安全 |  | 神州希望协助政协三亚市委员会办公室开展网络安全意识培训 | https://mp.weixin.qq.com/s/glYcmDpzoEqXRAat8TYYSg | 56| 
-| 空天感知 | mapxiaotu mapxiaotu | 论文 , 云遮住时直接出图：SAR 与光学融合实现近实时土地利用制图，全球基准同步发布 | https://mp.weixin.qq.com/s/NR5Q3BAy_gEbewmzs0H_zw | 58| 
 | 紫禁玄科 | 紫禁 紫禁 | 把一份77页大模型课件读透公式谱系与成本账本全拆解 | https://mp.weixin.qq.com/s/Is53UAJhaiCXhBy-qmKt2Q | 10| 
 | 绿洲安全 | 绿洲安全 绿洲安全 | java安全—S2-001 | https://mp.weixin.qq.com/s/V7u-PhpFGjvxsPSDQ319CA | 29| 
-| 绿盟科技 | 绿盟君 绿盟君 | AISOC打造安全运营新范式 , 绿盟科技在中国铁塔“智擎未来”人工智能应用创新大赛获奖 | https://mp.weixin.qq.com/s/Ohrpy-CoYB9yOJIgZpC8Pg | 674| 
-| 网安培训 |  | 【重磅】网数中心正式推出“个人信息保护负责人”能力认证，助力企业筑牢个人信息保护责任防线 | https://mp.weixin.qq.com/s/KtQnUVJ5p_9noVgRyHAhdQ | 57| 
-| 网易智企-易盾 | AI驱动的 AI驱动的 | 国际顶会ICDM 2026认可！网易智企提出大模型驱动的金融欺诈检测新方法 | https://mp.weixin.qq.com/s/vMfTNr3CPYVNvEe9-zGgJg | 25| 
 | 网络安全007 | FL_Clover FL_Clover | 真的很j肋吗？五个 CVE 打穿一台 GeoServer：未认证 RCE 全链路拆解【附EXP】 | https://mp.weixin.qq.com/s/qchgQNN2p4gtUg1yXlu5YA | 35| 
-| 网络安全与等保测评 | 糖果 糖果 | 关于开展第三批个人信息保护合规审计人员能力评价工作的通知，文末附飞度学习平台 | https://mp.weixin.qq.com/s/Rkc6HWra-eyq1WOA-Erwqw | 113| 
-| 美亚柏科 | 国投智能 国投智能 | 赛后专访｜当AI把操作拉平，取证比赛在考什么 | https://mp.weixin.qq.com/s/8UlAYLVZgz-plIafui01Gw | 448| 
-| 老皮的碎碎念念 |  | lovelyspark-保姆级别的流量取证工具 | https://mp.weixin.qq.com/s/-zU_nSzNWtpYXNGO0tUYTA | 11| 
-| 聚铭网络 |  | 聚铭网络深度参编两项国标｜《网络安全技术 大模型安全网关产品安全指南》《网络安全技术 攻击面管理实施指南》征求意见稿发布 | https://mp.weixin.qq.com/s/Mj7wWO71aPuR7Q3L1TTi4w | 159| 
-| 腾讯技术工程 | 腾讯程序员 腾讯程序员 | CodeBuddy 三位一体 AI 全栈开发落地实践 | https://mp.weixin.qq.com/s/v92Bl-W9hp65eb5TBfNlrA | 221| 
 | 观初科技 | 小铭团队 - M 小铭团队 - M | 从“扫描告警”到“风险归零”：漏洞管理的最后一公里 | https://mp.weixin.qq.com/s/mlRLhnDMg93jaUO7FgcT5Q | 9| 
-| 观安信息 |  | 国际交流｜观安信息亮相新加坡金融科技节 共筑数字金融“信任底座” | https://mp.weixin.qq.com/s/hArvsHRQgZSwaILJk-O9Aw | 233| 
-| 贝爷讲攻防 | WorkBuddy小助手 WorkBuddy小助手 | 搭建工作台286页，WorkBuddy学习手册从入门到实战 | https://mp.weixin.qq.com/s/sgoOuYke9rpmJ9TdiIzbxQ | 16| 
-| 赛博生存指南 |  | 漏洞膨胀的真相：4 万条告警为什么只留下 250 条 | https://mp.weixin.qq.com/s/lIg-2FJyFaMlU7G6NnnffQ | 35| 
 | 赛欧思安全研究实验室 | SOC SOC | 美调查伊朗涉嫌对能源运输船实施数十起网络攻击 | https://mp.weixin.qq.com/s/TaGOAFovoJwWpQ0dmT4Cww | 216| 
 | 迪普科技 |  | 党建领航 公益同行｜迪普科技党总支赴四川开展 “点亮微心愿” 爱心捐赠 | https://mp.weixin.qq.com/s/2jr6kJ-J8tO7H7U0namtfQ | 112| 
 | 逆向有你 | 小m真2 小m真2 | 安卓逆向 -- root后可以做什么-使用np管理器跳过程序验证界面 | https://mp.weixin.qq.com/s/1jwNRo9K_CjYj_OSYj5iCg | 225| 
@@ -1923,7 +1985,6 @@
 | 默安科技 | 值得信赖的 值得信赖的 | 从“人盯告警”到“人做决策”——某央企攻防演练中的智能体实战 | https://mp.weixin.qq.com/s/A7YL2uFvaGW1bGxRXL-2_w | 86| 
 | AGI安全 | None | Muse存在漏洞可导致聊天记录被黑客窃取！ | https://mp.weixin.qq.com/s/6GIcM3XoSm5dmMEthPwNgw | 3| 
 | BlockSec | BlockSec BlockSec | BlockSec 亮相 2026 新加坡金融科技节，探讨 AI 时代下数字资产合规与支付安全 | https://mp.weixin.qq.com/s/awrot7-YYpqmBqgiOtOBBg | 103| 
-| Delta Insights | Wind Wind | 网络安全动态 - 2026.11.24 | https://mp.weixin.qq.com/s/-ZMpEfuIPymO_J6VJmcFsA | 128| 
 | Hx0极客圈 | asaotomo asaotomo | 21.9% → 100% → 95%：把 13 份制度塞进 7B 模型的工程复盘 | https://mp.weixin.qq.com/s/XV3OuQszGIXHAIO8aRFfAg | 14| 
 | ISC2网络安全 | ISC2 China ISC2 China | ISC2 AI安全学院助力网络安全从业者构建AI 安全技能 | https://mp.weixin.qq.com/s/MF4soECbHGeKMBtyc-U75g | 233| 
 | Kratos Sec | Kratos Kratos | 帆软 FineReport FVS 插件未授权 RCE 代码分析 | https://mp.weixin.qq.com/s/CgXGY1_ajQBL6_GkfSX9aw | 5| 
@@ -1941,9 +2002,7 @@
 | 中通安全应急响应中心 |  | 关于近期安全测试违规事件通报及测试红线重申 | https://mp.weixin.qq.com/s/M2RyU1vSEgB_JcU8RAs-hA | 19| 
 | 云天网络空间安全 |  | 云天 · 安全通告（2026年11月24日） | https://mp.weixin.qq.com/s/64P37qfaXpzQ8wSHNbSkBg | 45| 
 | 交大捷普 |  | 基础安全产品系列 , 捷普 IDS/IPS系统 | https://mp.weixin.qq.com/s/cbd2WnTAKEB1JIN4TFTKPA | 201| 
-| 企业安全实践 | 企业安全实践 企业安全实践 | 勒索事件日报：2026年-11月-23日 | https://mp.weixin.qq.com/s/Zz8dbVJhQAD5lQbVPKt4dA | 31| 
 | 众智维安 |  | 权威图谱再添新证！众智维科技入选CCIA《2026年中国网络安全企业AI能力应用图谱》 | https://mp.weixin.qq.com/s/M9pNqQs5UodTRGuXk5cWZQ | 100| 
-| 信息安全国家工程研究中心 | 工信微报 工信微报 | 关注 , 虎扑、懂球帝……工信部通报23款侵害用户权益行为APP及SDK | https://mp.weixin.qq.com/s/9UtRc83Qgm9aDe3lWIPQuQ | 217| 
 | 剁椒Muyou鱼头 | 剁椒Muyou鱼头 剁椒Muyou鱼头 | 【漏洞预警】卡车卫星定位系统命令执行漏洞 | https://mp.weixin.qq.com/s/lbxXL2c4xWm8xselJYqWjA | 25| 
 | 北京张量无限 | 张量无限 张量无限 | 原木智能检尺全面升级：无畏 -45℃ 极寒，作业效率翻倍，数据实时上云 | https://mp.weixin.qq.com/s/GicYNxge8AKjt6rAjdtevA | 2| 
 | 北京磐石安科技有限公司 | 小磐 小磐 | 五个阶段，每个阶段都有明确任务 | https://mp.weixin.qq.com/s/WWaN_t7_O6PHVSS1vZdgDQ | 41| 
@@ -1957,14 +2016,12 @@
 | 奇安信 CERT |  | 【已复现】帆软 FineReport FineVis（FVS）插件未授权远程代码执行漏洞(QVD-2026-115643)安全风险通告 | https://mp.weixin.qq.com/s/4DXlPVgT6C-jXpjSI8HGUQ | 258| 
 | 安世加 |  | 出海安全日报，11月24日 | https://mp.weixin.qq.com/s/VL7N2e1B_8UDLzVZcUhNEg | 477| 
 | 安信天行 |  | AI自适应攻防演练：重塑政企安全实战新模式 | https://mp.weixin.qq.com/s/Z3DMzlQ-nYoHdgpSssroXA | 23| 
-| 安全419 | 安全419 安全419 | 安全419甲方精品采购指南 , 当\"非人\"访问占满日志：无胁科技Web-ITDR 3.0的身份安全新解法 | https://mp.weixin.qq.com/s/DEKvTVY-SnIKQ2yVu6wiaA | 420| 
 | 安全圈的那点事儿 | 网络安全9527 网络安全9527 | 6 个 WordPress 插件内置严重后门：黑客无需登录即可执行命令 | https://mp.weixin.qq.com/s/AttLHkmYk_JuPDbppjdkKA | 200| 
 | 安全天书 | Hello888 Hello888 | 浏览器密码导出-360篇 | https://mp.weixin.qq.com/s/9lPd-KmZLGyolUMcR04Reg | 121| 
 | 小红书技术REDtech | REDtech REDtech | 拆解小红书存储底座 08｜RedKV Proxy 性能优化实战 | https://mp.weixin.qq.com/s/oq3tDxarsJ2JLcB1qSBzOQ | 77| 
 | 微步在线研究响应中心 |  | 原创漏洞 , VMware vCenter Server 未授权管理员用户创建漏洞 | https://mp.weixin.qq.com/s/jkjqyaXmwlAi2LBNhnoAeA | 127| 
 | 挽风安全 | 挽风 挽风 | 加密随机 IV 如何热加载重写加密照常爆破 | https://mp.weixin.qq.com/s/LXkdMnh22EGWIKhzpBQbkw | 6| 
 | 掌控安全EDU | zkaq-flysheep zkaq-flysheep | 利用邮箱漏洞寻找突破口打穿目标内网 | https://mp.weixin.qq.com/s/tKi7ag9kJFy_rSTarurK8g | 590| 
-| 数世咨询 |  | 439亿美元！CrowdStrike 拟收购 Zscaler，刷新全球网络安全并购纪录 | https://mp.weixin.qq.com/s/-Y956VxwhURvCzPFGKklRA | 569| 
 | 新蜂网络安全实验室 | 彭瑞 彭瑞 | cookie_secure缺失漏洞实验 | https://mp.weixin.qq.com/s/pN9viibCUo5LW32uxB54gw | 8| 
 | 梆梆安全 | 梆梆安全 梆梆安全 | 国家计算机病毒应急处理中心通报86款违规应用，教育、医疗、出行等多类App信息共享与授权问题值得关注 | https://mp.weixin.qq.com/s/SW4BlHdM804iz0w089GY1Q | 268| 
 | 正在思考ing | 正在思考ing 正在思考ing | 2026 一带一路暨金砖国家技能发展与技术创新大赛之网络安全防护治理实战技能赛项（华东赛区）选拔赛 | https://mp.weixin.qq.com/s/8GhqbbcnimIalkdFci1BnQ | 11| 
@@ -1976,22 +2033,18 @@
 | 渊亭防务 | 渊亭防务 渊亭防务 | 深度报告丨Palantir全景动态本体技术研究报告：动态本体与同类技术对比（第六章） | https://mp.weixin.qq.com/s/q9VPeybBvmc0xBmzx1ISSg | 178| 
 | 源影安全团队 | 易富贤 易富贤 | 【已复现】CVE-2026-123903 VMware vCenter Server 389端口该未授权管理员创建漏洞 | https://mp.weixin.qq.com/s/LzAy5IJA-IlQs_PHylMb7w | 15| 
 | 猫头鹰OSINT | Owllntel Owllntel | 邮箱、泄露数据与Telegram记录，如何拼出“麒麟”幕后人物？ | https://mp.weixin.qq.com/s/AzC1QSwyWeK_3U-ru9yMQQ | 32| 
-| 王二狗的it日记 | 王二狗的 it 日记 王二狗的 it 日记 | 企业路由系统推荐 | https://mp.weixin.qq.com/s/qb5gsuWNu1SCjJoYK9cMxw | 2| 
-| 白泽安全实验室 | BaizeSec BaizeSec | 法国黑客利用AI智能体开展“AI增强型”网络攻击活动 | https://mp.weixin.qq.com/s/dkFrCXZpOtb-mhcBiyhqgA | 68| 
 | 知攻善防实验室 | ChinaRan404 ChinaRan404 | 大洞速修！GeoServer RCE 漏洞！ | https://mp.weixin.qq.com/s/yzagzLrLlerbda6l2Q0VPA | 159| 
 | 红队安全圈 | 红队安全圈 红队安全圈 | 6款WordPress插件藏后门，能远程写shell CVE-2026-135202 | https://mp.weixin.qq.com/s/oDAejSiqYcgDG1N4oC-osw | 61| 
 | 网络安全直通车 | guowei guowei | 智算中心（AIDC）  清单 | https://mp.weixin.qq.com/s/RLnLpbvjWjdeOH0DVWUNkw | 105| 
 | 网络空间信息安全学习 |  | 在 iPad 上运行安卓系统！火爆全网的 Andarium 体验怎么样？ | https://mp.weixin.qq.com/s/1vbhUV9z2K51DFShnQo4Qg | 250| 
 | 腾讯安全应急响应中心 | 腾讯悟空代码安全 腾讯悟空代码安全 | 漏洞膨胀的真相：4 万条告警为什么只留下 250 条 | https://mp.weixin.qq.com/s/31dS1Gq60g7tFtqFwYxLkw | 71| 
 | 菜根网络安全杂谈 | Caigensec Caigensec | 网络安全行业欢迎每一位有志者 | https://mp.weixin.qq.com/s/0j2tF9kXq0wTeXPpq_Ep8g | 73| 
-| 蚁景网安 |  | MCPHub 高危漏洞实录：零凭证访问与授权后命令执行 | https://mp.weixin.qq.com/s/nMIaNT3aG6Am24M_UskOMg | 284| 
 | 赛博研究院 | 赛博研究院 赛博研究院 | 特朗普力挺黄仁勋复职，美国离不开 AI ！ | https://mp.weixin.qq.com/s/kgbBJMbaZABWSaMMaJ5Wew | 575| 
 | 迷雾光航 | 流岁金沙 流岁金沙 | APP渗透测试之基础环境配置 | https://mp.weixin.qq.com/s/i2gYi3UckCxHUGxGkpG_RA | 5| 
 | 野猪与安全 | 耶度 耶度 | 展厅电子屏已全面失守，传统“接了网就能播”的布展思维彻底失效 | https://mp.weixin.qq.com/s/CcZj6jH8hOQINitvSLkkFg | 75| 
 | 长亭安全观察 | 夺旗猫 夺旗猫 | 用 AI 做代码审计，长亭送你一套完整落地方案！ | https://mp.weixin.qq.com/s/wY1YoZh2KYE4nkkjsPg6Fg | 314| 
 | 长城杯网数智安全大赛 |  | 中国信息安全测评中心授权澳门科技大学成为澳门首家CISP培训机构 | https://mp.weixin.qq.com/s/8h-3mKhLY-qa1G8mvi4Gag | 13| 
 | 阿里安全响应中心 |  | 团队招聘｜云产品安全保障专家（资产与供应链） | https://mp.weixin.qq.com/s/vNke62KFuyRJBuP1x0ymUw | 100| 
-| 青藤云安全 | 青藤AI观察室 青藤AI观察室 | Gartner：补丁打得快，是个虚荣指标 | https://mp.weixin.qq.com/s/VM_j0HZfree32qAelgNYoQ | 83| 
 | 顺丰安全应急响应中心 |  | 关于 SFSRC 平台恢复收录、V7.0 规则施行及测试报备要求的公告 | https://mp.weixin.qq.com/s/T4c5TodfMmZoEAW6Js7mOw | 52| 
 | 飞天诚信 | 飞天诚信 飞天诚信 | 又上电视啦！BRTV《特别关注》采访飞天诚信 | https://mp.weixin.qq.com/s/k0n5Yc-T3AU1hUIXcKEBSA | 124| 
 | 306Safe | ladon ladon | 马斯克把“GTA”装进特斯拉：FSD V15 推送 | https://mp.weixin.qq.com/s/cn_Xsloya3DCOmXRrgkjDQ | 26| 
@@ -1999,16 +2052,11 @@
 | C4安全 | youki youki | 多 Agent 协作扫描 - AI代码审计与漏洞挖掘平台 | https://mp.weixin.qq.com/s/pC0RooQCjnEBcZYVPahQRQ | 70| 
 | Coder小Q | Litt1eQ Litt1eQ | 【杂谈】AI 生成的文字，水印藏在哪儿？ | https://mp.weixin.qq.com/s/zO3vmW8Ya-jg7zrT6KFzFw | 30| 
 | CppGuide |  | 永久密钥：DLEI5-8NOEQ-PXK2Z-SOJLA-UM9CY | https://mp.weixin.qq.com/s/FlEa_8_Qv0A1oMsovrsCmA | 48| 
-| E安全 |  | FBI 核心执法数据库NCIC疑遭入侵，影响范围尚不清楚 | https://mp.weixin.qq.com/s/93K4W7QIXTYAI1hV97NO3A | 136| 
 | GTG网络安全实验室 | GTG-Hardy GTG-Hardy | AI法案合规第一步：一张判定清单，分清你的产品到底是不是AI系统 | https://mp.weixin.qq.com/s/nZDYh74FUWBbZ-ZCX-KfiQ | 36| 
 | Ghost Wolf Lab | Ghost Wolf Lab Ghost Wolf Lab | Ed25519可塑性 | https://mp.weixin.qq.com/s/2PtSU0A0pXq7oB00p3nDjg | 29| 
 | Hack分享吧 | dollmarker dollmarker | 从敏感文档到组件指纹——这款Chrome插件让教育SRC猎洞效率翻倍 | https://mp.weixin.qq.com/s/pSS-0FuQcvW9Gng4dK-NSw | 111| 
-| Nday Poc | None | H3C ER8300G2路由器 信息泄露漏洞 | https://mp.weixin.qq.com/s/-VNwfkSKxDmm5aC2fSLjIQ | 162| 
 | kali笔记 | 大表哥吆 大表哥吆 | 还在用NC转发端口?试试 Socat 吧 | https://mp.weixin.qq.com/s/O_Kj5uxQBjBY7yRq6gNaHA | 196| 
-| ljnljn学习之路 | ljnljn ljnljn | 2026美亚杯团体赛wp参与成员 | https://mp.weixin.qq.com/s/36S3o5MkcnKRu9V7FAngmQ | 4| 
 | night安全 | YGnight YGnight | 【漏洞预警】PHP爆出时区缓存释放后使用RCE(POC已公开)CVE-2026-129496 | https://mp.weixin.qq.com/s/ypMOe4bQeJ8urUTv17CWtg | 45| 
-| sec随谈 | sec随谈 sec随谈 | Mongoose 堆溢出远程代码执行漏洞已在 7.24 中修复 | https://mp.weixin.qq.com/s/6-0dXOcUwab8ru58xfVdZw | 39| 
-| 一己之见安全团队 | 这小子嘴硬 这小子嘴硬 | 采访篇——“偏远地区”安全岗位人 | https://mp.weixin.qq.com/s/oneun0ibn1NdSAK-qBA-yg | 46| 
 | 卡巴斯基威胁情报 | 卡巴斯基 卡巴斯基 | KICS for Networks 5.0 中的 MLEP：机器学习如何助力监控工控设备的网络行为 | https://mp.weixin.qq.com/s/mmgLtvyjxIYTupiS1MR7Nw | 41| 
 | 围巢安全笔记 | 围巢安全笔记 围巢安全笔记 | CMS漏洞-后台那个上传按钮比前台所有洞都值钱 | https://mp.weixin.qq.com/s/QN9k9SY4uAjeDOSWi93K4Q | 9| 
 | 夜组OSINT | NightTeam NightTeam | 跨国国防和航空航天供应链\"180TB\"数据泄露 | https://mp.weixin.qq.com/s/o-l2BYIYjN0vQz8AK3NqOg | 109| 
@@ -2023,8 +2071,6 @@
 | 李白你好 | 助力行业的 助力行业的 | 暗网泄露：GTA 6 PC版“限量访问”，15刀即可下载PC端游戏进行别样体验 | https://mp.weixin.qq.com/s/E_t6wkalSDNe4JE5Xq53dA | 216| 
 | 永信至诚 |  | 永信至诚发布「观微台」业务系统上线安全检查平台，限时开放50个AI红队体检名额，邀您内测 | https://mp.weixin.qq.com/s/xyla-z9mAVyaUucNLZrflg | 57| 
 | 汇能云安全 |  | OpenRouter 第三方推理服务商遭入侵，数万用户 AI 提示词遭到窃取 | https://mp.weixin.qq.com/s/BazhK15Vbk5kUU6FAETfng | 114| 
-| 浅安安全 | 浅安 浅安 | 工具 , shannon | https://mp.weixin.qq.com/s/U3Nox29_JdIEr58JozsAiQ | 708| 
-| 渗透安全HackTwo | 星川 星川 | 日记里三个密码，只有一个是真的——数证杯围标案全链路取证复盘 | https://mp.weixin.qq.com/s/4Ustf4PN4hTcpRfwkDyYrQ | 237| 
 | 潇湘信安 | Zach Hanley Zach Hanley | 一条请求拿下SYSTEM权限：AhsayCBS CVE-2026-105133/105134技术拆解 | https://mp.weixin.qq.com/s/9l30030CnnnvAA3aDRqihg | 178| 
 | 炼石网络CipherGateway | 数据安全建设就找 数据安全建设就找 | 速下载！100页图解《重要数据识别目录(征)》系列国标 | https://mp.weixin.qq.com/s/CIWg9uwBqZicHXG_91CNMQ | 137| 
 | 熔城Sec | devildollking devildollking | 用 Marvis 自动翻页采集 + 批量查权重 | https://mp.weixin.qq.com/s/sX7DHvlRBp9Av5wiRl64Iw | 6| 
@@ -2040,10 +2086,8 @@
 | AI简化安全 | dimu dimu | 从安全垂域大模型到通用模型Harness：Corma的1.85亿美元融资，让我们重新思考安全AI的技术路线 | https://mp.weixin.qq.com/s/IsZ7DbvK2Zy7CEjm-xe86Q | 27| 
 | ChainSecLabs | ChainSecLabs ChainSecLabs | 网址没变，页面怎么成了钓鱼网站？Across Protocol事件里的签名陷阱 | https://mp.weixin.qq.com/s/tMKNkDZeTXuvuPejBvpSiQ | 7| 
 | 威胁情报Z分析 |  | 用 10 行代码屏蔽机器人。无需验证码，对真实客户无任何干扰。免费注册。 | https://mp.weixin.qq.com/s/0booEd7IYv_ao8ZzQF21Sw | 23| 
-| 安在 | 走狗是狗哥 走狗是狗哥 | 知识星球xa0,xa0网安政策报告PPT周报 | https://mp.weixin.qq.com/s/-GSH52sllcN-Lx8bm4WjOQ | 1392| 
 | 梦之光芒的电子梦 | Monyer 梦之光芒 Monyer 梦之光芒 | 安全可控蓝军Agents体系建设 | https://mp.weixin.qq.com/s/NNcro4Mu5tZlf6h5SM_PeQ | 12| 
 | 泷羽Sec-陌离 | 陌离 陌离 | OSCP百日备考30｜客户端攻击：钓鱼文档、Office宏、HTA——以及蓝队怎么一眼识破 | https://mp.weixin.qq.com/s/5gK832ySjZWswbKCGYC7Pw | 10| 
-| 网络空间内生安全大会 | None | 第六届新一代通信网内生安全学术大会暨第九届“强网”拟态防御国际精英挑战赛将于12月3日至6日在南京举行 | https://mp.weixin.qq.com/s/yWOsM8Nwmdw0ml-Shd4xkg | 20| 
 | 花鸟在线 | 花鸟 花鸟 | 对抗封锁-域前置C2 | https://mp.weixin.qq.com/s/fYMdk2YhoLAvG7q7-3IvAg | 7| 
 | 风铃Sec | wolfsec wolfsec | PHP代码审计-YXCMS-任意文件删除到任意文件读取利用链 | https://mp.weixin.qq.com/s/u0FTaslkQsijfriQno4elg | 71| 
 | 鬼麦子 | 鬼麦子 鬼麦子 | 多写些文字，以后上载了，说不定还有我的想法 | https://mp.weixin.qq.com/s/dGdo1rc_aQlam0nM9RStvA | 28| 
@@ -2060,9 +2104,7 @@
 | allby森林之家 | 森林之家zbs 森林之家zbs | 数据安全学习：杂项第三课，压缩包开锁指南 | https://mp.weixin.qq.com/s/opH2Keye0E6PxTcDEfGHlg | 13| 
 | 一个努力的学渣 | 一个努力的学渣 一个努力的学渣 | Java内存马如何排查？ | https://mp.weixin.qq.com/s/SahY3Ge6_zlS4lWfy5xq2g | 34| 
 | 三千网安 | 念三千 念三千 | 【基础漏洞篇】JWT结构拆解及利用 | https://mp.weixin.qq.com/s/A2zZV5DmYJRvC6hTeZMebA | 3| 
-| 三社院信息Sec | 弥生 弥生 | misc复现与知识点总结 | https://mp.weixin.qq.com/s/kI0DZZsZho7ZIIezO0C66Q | 5| 
 | 不止Sec | joe1sn joe1sn | 【漏洞】CVE-2023-28252 复现 | https://mp.weixin.qq.com/s/QgsGTgq-V7zxq3_oGdjdGA | 11| 
-| 中国网络空间安全协会 |  | 关于开展中国网络空间安全协会人才培养教育专委会（筹）成员单位征集工作的通知 | https://mp.weixin.qq.com/s/koHMOiBqbRVyKIHPtgQqPQ | 232| 
 | 亚信安全 | 你信任的 你信任的 | 亚信出席京港澳青年科学家大会 发布智能体信任安全治理体系 | https://mp.weixin.qq.com/s/Rd22PejvGr_YADnAZvKQAg | 486| 
 | 任子行 |  | 电信日志留存专用系统 —— 构建数据处理合规证据底座 | https://mp.weixin.qq.com/s/pnQT0LaxGu1WyFDLDILqTw | 88| 
 | 信安世纪 | 点击关注→ 点击关注→ | 简讯丨信安世纪参编《词元（Token）安全防护产品能力要求》，助力大模型Token安全体系建设 | https://mp.weixin.qq.com/s/ECVcQ1Wmas93PdUUnm81Gg | 115| 
@@ -2077,25 +2119,20 @@
 | 大学生信息安全竞赛 | CISCN CISCN | 关于举办第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）的通知 | https://mp.weixin.qq.com/s/8Q0E9dAvLUucj4wQuVIMJQ | 24| 
 | 太初众测 | 太初众测 太初众测 | 第十届“强网杯”全国网络安全挑战赛-车联网安全专项赛CTF（遴选赛）初赛结果暨复赛安排公告 | https://mp.weixin.qq.com/s/e_hxmlInEGe2doZ-Jap1Sw | 15| 
 | 好靶场 | 好靶场 好靶场 | 十月月赛排名结果 | https://mp.weixin.qq.com/s/q62g95FqiQJJrWTBqKk-xA | 131| 
-| 字节跳动安全中心 |  | ByteSRC发布《AI 辅助安全测试 AGENTS.md》指引及违规白帽处罚公告 | https://mp.weixin.qq.com/s/NAE0ArVikarVL6tfm_ePeQ | 98| 
 | 字节跳动技术团队 | OpenViking OpenViking | OpenViking 3D理解模型上线轴测八视图及PMI解析 | https://mp.weixin.qq.com/s/c_1XnUC4_3VvBBAM-md4lA | 264| 
 | 安安是个小妹妹 | 安爸 安爸 | 黄仁勋再爆婚外情，女主是下属副总！董事会要罢免，股价大跌 | https://mp.weixin.qq.com/s/YfU_lyoALGQ5jTk2AE4KTQ | 20| 
 | 小谢取证 | 小谢AGI 小谢AGI | AI安全观察,湘易办的清晨六点，和 50 美元一次的攻击 | https://mp.weixin.qq.com/s/_J75gyroqgQCzerLrBsUbQ | 53| 
 | 广东网警 | 公安部网安局 公安部网安局 | 人民日报：网络安全防护没有“边角地带”（金台锐评） | https://mp.weixin.qq.com/s/q50PgVh0gfiJIYaFO48DpQ | 41| 
 | 搜狐安全 |  | 浅谈AI生态中的安全风险 | https://mp.weixin.qq.com/s/NjJQXtnqj9IO4hcZdkXvWg | 14| 
-| 新华三主动安全 | 新华三盾山实验室 新华三盾山实验室 | Apache OFBiz 任意代码执行漏洞(CVE-2026-83542)通告【已复现】 | https://mp.weixin.qq.com/s/7xS2j97WBNYd-wD6jQnSOg | 8| 
 | 极验 | 极验 极验 | 为什么拦截率达到90%，黑产攻击仍然不会停止？ | https://mp.weixin.qq.com/s/VJPbTGuMwhpQyWA7t6KlbA | 23| 
 | 深圳市网络与信息安全行业协会 |  | 国家数据集团当前企业合作生态布局 | https://mp.weixin.qq.com/s/nNu3_ud4XU-MRplBNchwvQ | 297| 
 | 爱奇艺技术产品团队 |  | AI短片之后，如何真正迈向长片创作？ | https://mp.weixin.qq.com/s/OuuED2pB8Xhf8kgRYRyZEw | 33| 
-| 珞安科技 | 自主研发技术驱动 自主研发技术驱动 | 智能体驱动下的工控渗透测试 | https://mp.weixin.qq.com/s/s9ldWGCQZ-urImmJybtx2g | 157| 
-| 生有可恋 | hyang0 hyang0 | 联通送一个月的 coding plan | https://mp.weixin.qq.com/s/lI4Alur1xtNrjQetHlWyFQ | 254| 
 | 网络安全启蒙 |  | 誉龙视音频综合管理平台 FindById 存在 SQL 注入漏洞 | https://mp.weixin.qq.com/s/fwbbi4g7QvEaeg3jXmbzUA | 3| 
 | 网络安全零零 |  | 学编程必知必会：Linux学习手册，建议收藏 | https://mp.weixin.qq.com/s/2Dgi4X0O95tZINOcsZhd-w | 9| 
 | 舒克的freestyle | 陈不沉 陈不沉 | AI写完代码，谁来检查安全 | https://mp.weixin.qq.com/s/ENm1QZ8PG1GIPCngnS0uQQ | 6| 
 | 补天平台 |  | 联合发布｜《SRC行业授权资产安全测试规范-Agent版》及配套使用手册 | https://mp.weixin.qq.com/s/MtLtU920S9lxemsoS2ZVbw | 175| 
 | 讯飞安全 |  | 联合发布｜《SRC行业授权资产安全测试规范-Agent版》及配套使用手册 | https://mp.weixin.qq.com/s/iKFAEeIULpihh4mqOAjigw | 14| 
 | 超安全 | HardyXie HardyXie | 安全意识专业人员配比失衡—“人防”短板正在拖垮整体安全防御能力 | https://mp.weixin.qq.com/s/OPZAeabmYy2vRhJ3RRg36Q | 50| 
-| 金盾检测股份 |  | 义务明确，能力提效：金盾检测数字化审计系统+私有化AI赋能个保审计 | https://mp.weixin.qq.com/s/lT4hqYpwpodjW4x7LK0dbQ | 54| 
 | 鉴帷安全 | 在稻香村养猪 在稻香村养猪 | SSRF绕过备忘录 | https://mp.weixin.qq.com/s/IDllrZZLef59D-OrqJgUiA | 1| 
 | 银遁安全团队 | 银遁安全 银遁安全 | 【神人简历品鉴】CEO：你的求职行为，深深的伤害了我的自尊！ | https://mp.weixin.qq.com/s/GkSIt2ro8Elmg1He6S8qVQ | 178| 
 | 阿乐你好 |  | 真不错 | https://mp.weixin.qq.com/s/26Xrt-DrMEUicdbiFYnrRg | 194| 
@@ -2105,7 +2142,6 @@
 | AI赋能汽车 |  | 2026世界模型行业研究报告 | https://mp.weixin.qq.com/s/hgieGiU3sG7IgJeIuwseYw | 177| 
 | CNVD漏洞平台 | CNVD CNVD | 上周关注度较高的产品安全漏洞(20261102-20261108) | https://mp.weixin.qq.com/s/RDg94O_ApCxUHA7E8dzE4A | 181| 
 | DX安全实验室 |  | 【驻场专栏】11月第二周｜全国长期驻场岗位汇总 | https://mp.weixin.qq.com/s/ejnDGFan6yBptDFzZFyxZw | 29| 
-| GGDog Sec | GGDog Sec GGDog Sec | 深信服安全服务校招，一面面经(网络安全) | https://mp.weixin.qq.com/s/FDgX8wEiCi-i-gJLlirxTA | 37| 
 | Hx0战队 |  | 仅此 24 小时｜鹰眼 78 元买断永久 PRO，数据卫士 19.9 元终身 VIP | https://mp.weixin.qq.com/s/tnrfKD1XuC16QyJvq-R7bQ | 23| 
 | ITPAPA | ITPAPA ITPAPA | 中国 Token 工厂现状与竞争格局分析 | https://mp.weixin.qq.com/s/2zTYzo3P8JXoHoiPOdZRMQ | 13| 
 | KK安全说 | 破天KK 破天KK | 2026年10月网络安全复盘：AI没有黑掉互联网，但真正的风险藏在这5个细节里 | https://mp.weixin.qq.com/s/q5uPNiolTjFJ1zFfnuDA0g | 270| 
@@ -2121,7 +2157,6 @@
 | 华顺信安威胁情报中心 |  | 【热点安全风险】11月11日｜N-able 的 N-central 被公开披露 33 个未修复缺陷  ，未认证攻击者可借一条利用链在服务器执行命令 | https://mp.weixin.qq.com/s/rXQtXmqm9tjb8v3XBoRbrQ | 17| 
 | 可信安全 |  | 中国信通院【首批】互联网智能体治理 云手机技术能力评估正式启动！ | https://mp.weixin.qq.com/s/dA63JSz577WbyYSIxEcq0g | 32| 
 | 四叶草安全 |  | 【 BugFind V1.0 发布 】挑战∞无上限Agent 与无限 Time 游戏：AI 蜂群正式 7*24 小时全面接管代码审计与漏洞挖掘治理！ | https://mp.weixin.qq.com/s/dUUbw6dq3AKmz5bS9vujFg | 107| 
-| 夜组安全 | writerosee writerosee | CTF 线下赛用的离线 PHP 速查手册 , 11,930 条条目、196 条实战技巧、990 个payload、PHP 官方中文手册索引 | https://mp.weixin.qq.com/s/QShycf7i49319e9wDQs03w | 206| 
 | 天融信教育 |  | 应邀开讲丨天融信教育为辽宁理工职业大学大一新生开展网络安全素养专题讲座 | https://mp.weixin.qq.com/s/xJ-Qz7Gf5keJ8Nr35EDMAw | 295| 
 | 安全info | We12 We12 | 企业“数据安全风险评估报告”模版 | https://mp.weixin.qq.com/s/q2M7mIEdQJqYrf4muOZDLg | 36| 
 | 安全无界 | pippybear pippybear | 观Hackerone大佬操作之朴实无华的HTML注入 | https://mp.weixin.qq.com/s/h-CulzpGGMw7byCoV2ANnw | 43| 
@@ -2164,13 +2199,11 @@
 | 北京路劲科技有限公司 | 北京路劲科技 北京路劲科技 | 等保测评命令——信锐网络设备（SunnyG） | https://mp.weixin.qq.com/s/0rq-KVp328N-ATnI7oWe5g | 68| 
 | 合合信息 | 合合君 合合君 | 合合信息名片全能王携手江苏金租，共推金融行业商务社交数智化升级 | https://mp.weixin.qq.com/s/1ISiDjqVyiRNWD5un0P0jA | 54| 
 | 墨菲安全 |  | 来看看这一年AI在企业安全场景的真实落地进展 | https://mp.weixin.qq.com/s/CqOUYstsdIf-safQci4PJw | 24| 
-| 妮妮的数分日记 | 妮妮的数分日记 妮妮的数分日记 | 人生建议：2026年认真学网络安全，等于05年买房！ | https://mp.weixin.qq.com/s/5gxI5MFbDwUnC6Iq5s2Uwg | 2| 
 | 宁盾科技 | 数字身份基础设施 数字身份基础设施 | IDC权威报告收录！宁盾助力企业重构可信身份安全底座 | https://mp.weixin.qq.com/s/pIOI8BDlINtnJDGRWOnXeg | 14| 
 | 安全有术 | 刘顺 刘顺 | 人工智能安全治理的总体框架 | https://mp.weixin.qq.com/s/FPQFqjAmLNyZLYwA0TD6HA | 20| 
 | 快手安全应急响应中心 |  | 圆桌嘉宾揭晓｜AI在企业安全场景的真实落地进展 | https://mp.weixin.qq.com/s/FAecye-5ibij_jfpYPWo7w | 24| 
 | 快手技术 | 快手技术 快手技术 | 快手电商智能补贴实践：从经验发券走向目标驱动的智能营销托管 | https://mp.weixin.qq.com/s/ZBVDlLEOOUfVph7XAZCDkQ | 97| 
 | 慢雾科技 |  | 代币化存款：法律合规、安全与反洗钱风险解析 | https://mp.weixin.qq.com/s/SGG-_b0iozf1kHmojA-Viw | 166| 
-| 懒虫零信噪 | 懒虫零信噪 懒虫零信噪 | 威胁情报｜威胁行为者声称获取某无人船科技企业14.5GB内部资料，正寻找买家 | https://mp.weixin.qq.com/s/s-3RsZ1c6iQguT2khTfrpw | 33| 
 | 我不懂安全 | Vlan911 Vlan911 | 溯源取证-简单的内存取证与流量分析 | https://mp.weixin.qq.com/s/BpD38K7bBw6ytB2Zrpv34Q | 29| 
 | 扫地僧的茶饭日常 | kk kk | 资源分享第一期 | https://mp.weixin.qq.com/s/B8riJLWea7ZEykUSo00DVQ | 47| 
 | 揣摩研习社 | 揣摩研习社 揣摩研习社 | 中科院计算所开源 SkillAtlas：收录超 6500 条大模型智能体攻击轨迹 | https://mp.weixin.qq.com/s/20KeLDC9n4E0CiDB3_qR_Q | 1| 
@@ -2183,14 +2216,11 @@
 | 百晓安全 | phil-fly phil-fly | Uber ADR Discovery 源码笔记 | https://mp.weixin.qq.com/s/QUzdiDRV3ukKESsB2bATLQ | 8| 
 | 网安百色 |  | Veeam 发布高危漏洞预警：Linux 内核内存破坏缺陷波及多款备份与恢复组件 | https://mp.weixin.qq.com/s/bNm9LORgQ16hM1WDowpd-A | 320| 
 | 网络安全攻防与治理 | snortman snortman | 三分报告都不算：一次券商数据安全风险评估全流程复盘 | https://mp.weixin.qq.com/s/SLl8i9MFHFTnV7C7Qvcj2Q | 3| 
-| 蚁景网络安全 |  | 渗透测试必备工具：SQLMap实操指导教程 | https://mp.weixin.qq.com/s/toZzgrvC-Y4Lpsow-D3ntA | 500| 
 | 赛宁信息 | cyberpeace cyberpeace | 官宣丨25支战队晋级！第九届“强网”拟态防御国际精英挑战赛决赛名单出炉 | https://mp.weixin.qq.com/s/6wqMqi7ahQw30iqvoG460Q | 9| 
 | 阿里云安全 |  | 一次真实的AI攻击事件：停不下来的攻击链 | https://mp.weixin.qq.com/s/J7cOs6lUVGAdiBCgTfKuwg | 87| 
 | 非凡安全 | 先进安服团队选 先进安服团队选 | 新品发布｜可落地的 AISOP 安全运营数字员工 | https://mp.weixin.qq.com/s/BY1lEHRQm6uK65iif40kTQ | 1| 
 | 黑卷的IoT攻防日记 | 黑卷 黑卷 | 鉴权算法可离线算：拆 Trane Tracer SC+ 到 root SSH | https://mp.weixin.qq.com/s/RdvarxTHQH6Mjh6vnCOI8Q | 9| 
-| DataCon大数据安全分析竞赛 | 全新升级的 全新升级的 | DataCon 2026 报名开启｜当智能体走上赛场，网络安全的下一个命题由你来解! | https://mp.weixin.qq.com/s/JiPXKUnv3fC0xzDvP_pqZQ | 41| 
 | Radware |  | Radware 代理信任管理，助力企业安全拥抱 AI 代理经济 | https://mp.weixin.qq.com/s/9aXWTvZOMMeri_UWW9184Q | 1| 
-| Z2O安全攻防 |  | 2026年，离职潮彻底消失了。。。 | https://mp.weixin.qq.com/s/nm3GAXTZTObzj1GkWOi6Hg | 492| 
 | 信息网络安全杂志 |  | 王子龙教授团队 , 西安电子科技大学面向人工智能模型参数安全的密码分析研究成果被密码学顶级会议ASIACRYPT 2026接收 | https://mp.weixin.qq.com/s/gKWJcgoFYG17bjG0uf-vOg | 138| 
 | 信科共创检测认证 |  | 【机构动态】2026 密码产业太湖论坛 , 我司董事长张建国出席并发表开场致辞 | https://mp.weixin.qq.com/s/xKCDPkY4z_23p8alsioXFA | 51| 
 | 哈拉少安全小队 | 鬼屋女鬼 鬼屋女鬼 | 吃瓜！课程被盗版了，但是我是这样回答 | https://mp.weixin.qq.com/s/qM8QgTzGqKHWxGecO0Vz-A | 172| 
@@ -2202,13 +2232,11 @@
 | 漏洞盒子 |  | 白帽Token Plan限时回归，薅定双11直播间！ | https://mp.weixin.qq.com/s/qfHHG8vdepowlpJnnbi5kQ | 34| 
 | 猎洞时刻 | 猎洞时刻 猎洞时刻 | 从反编译到响应体：两款 App 会员/广告权益越权的完整挖掘链 | https://mp.weixin.qq.com/s/oauqwvb67ydp01blky1raw | 115| 
 | 碳泽信息 |  | 碳泽安全快讯 | https://mp.weixin.qq.com/s/A0kX0CG4YJEv2KbpTKJnRw | 11| 
-| 简单读写 | Uysieot Uysieot | 一个七水的八年级的几何题，好难啊 | https://mp.weixin.qq.com/s/0TFXmUuZEEUi2gFGHmtnXg | 25| 
 | 网站安全说 | 护卫神 护卫神 | 新手也能自动巡检服务器安全，让威胁无处可藏 | https://mp.weixin.qq.com/s/FLNcXLrzM7qcfVy7kQkI9A | 7| 
 | 雷池SafeLine | 专注web防护的 专注web防护的 | 502、配置不生效、日志查不到？这份雷池问题排查指南请收好 | https://mp.weixin.qq.com/s/KpgfhcnQxfcgn46BC-GS5A | 2| 
 | 黑客联盟l | hackerson hackerson | 国外大神用AI做的项目，比YouTube平台推荐算法更懂你 | https://mp.weixin.qq.com/s/YogpLKS1BFWLD5XXVsrq5g | 102| 
 | 天才少女Alpha | 机器人小明 机器人小明 | 之前审计工具的小小成果 | https://mp.weixin.qq.com/s/c0v0cyvjcof1cUWt6iS5UA | 35| 
 | 数澜窥察 | 点这里关注→ 点这里关注→ | 一文讲透 MCP、Skill 和 Tools：Agent开发到底该怎么选？ | https://mp.weixin.qq.com/s/9LVW6hillzOjY9LPIy9bhg | 3| 
-| 暗网哨兵 | 暗网哨兵 暗网哨兵 | 台湾积电（全球领先半导体芯片制造商）疑遭大规模员工个人信息泄露！4.6万条数据在暗网叫卖，起价3比特币 | https://mp.weixin.qq.com/s/SFC-xCoYdoexjqkopXyCUw | 15| 
 | 锐安全 | 晓兵Jason 晓兵Jason | 从侠客行到驯龙记，安全世界到底发生了啥？ | https://mp.weixin.qq.com/s/RvnVGBhYNVxe6kJspfWHTQ | 74| 
 | CKCsec安全研究院 | 鲲鹏杯组委会 鲲鹏杯组委会 | 【鲲鹏杯】一场 \"古法\" CTF：刷屏的不是拿血，而是封禁 | https://mp.weixin.qq.com/s/lnepZXTl-OiZmHm7uNvRFA | 40| 
 | EuSRC安全实验室 | EuSRC安全实验室 EuSRC安全实验室 | 第十届强网杯参赛有感（附题目附件） | https://mp.weixin.qq.com/s/J55DnxBuWtl6FvpdmROEkA | 17| 
@@ -2231,7 +2259,6 @@
 | 狂做有氧 | LL. LL. | 海外SRC漏洞挖掘：\\\\绕过403 + 接口不校验token字段签发JWT | https://mp.weixin.qq.com/s/v63HFMNS4Mkk25BLyixshQ | 2| 
 | 白帽子安全笔记2.0 | 陆安予 陆安予 | 微软数字签名？Loader All红队工具6.8.3发布 | https://mp.weixin.qq.com/s/XkOMFjAblUrTRvhJD9_1nw | 30| 
 | 网络安全实验室 | Flag Flag | 网安证书别乱考，NISP/CISP/PTE 一次分清 | https://mp.weixin.qq.com/s/BRc9j9VtHofOOrflnNpMcQ | 356| 
-| 苏州龙信信息科技有限公司 | None | 今日立冬——万物添冬韵，美好藏心间 | https://mp.weixin.qq.com/s/u9-ZZtzRHv8ihrXTkRHTeQ | 21| 
 | 道玄网安驿站 | 道玄安全 道玄安全 | 从资产到控制：安全防护的闭环之道 | https://mp.weixin.qq.com/s/FXQFV7uOHOoUoval_7V7cw | 153| 
 | 锦岳智慧 |  | 立冬添暖意，防线常守护｜锦岳智慧祝您平安顺遂 | https://mp.weixin.qq.com/s/Vs1_3OhrVJwij_Z-Ev2e6A | 51| 
 | 黑客街安全团队 | zhuanfa zhuanfa | 搜狗输入法 DNS 劫持与 DarkVigil 后门全链拆解 | https://mp.weixin.qq.com/s/UaAb1Bjd2fEhLhwwProiRQ | 12| 
@@ -2247,16 +2274,13 @@
 | three安全之路 | mao mao | 前端加密是纸老虎：一次「信封加密」的自解密实录 | https://mp.weixin.qq.com/s/o7DEtd4o3nzyFRXI1Jg82A | 8| 
 | 云南启安科技 | 云南启安 云南启安 | WordPress Core 竞争条件远程代码执行漏洞(CVE-2026-119977) | https://mp.weixin.qq.com/s/f9LAzWdphLJ5XGI0hy5DiA | 5| 
 | 内存余响 |  | 被攻陷的运维跳板机：后门、持久化与横向扫描排查【附靶机链接】 | https://mp.weixin.qq.com/s/UyVBjcwTm-T9QMuGUd5dVw | 4| 
-| 北邮 GAMMA Lab | 翟新龙 翟新龙 | 专题解读 , 过程性知识图谱近期发展概览 | https://mp.weixin.qq.com/s/kukzSpQDusMv0HaVBt_iEw | 79| 
 | 奇安信XLab | 奇安信X实验室 奇安信X实验室 | 警惕 cwpdoor：寄生在 Control Web Panel 中的零检出被动后门 | https://mp.weixin.qq.com/s/hDkWyDkCUIFVvYOt-uM1IQ | 10| 
 | 安全帮Live |  | 2027 年最赚钱的 AI 创业方向 | https://mp.weixin.qq.com/s/uJTn4MmedA0IXI5eoe1r0Q | 21| 
 | 安天垂直响应平台 |  | ARTEX 流行 Fork 镜像供应链投毒事件分析 | https://mp.weixin.qq.com/s/Mlq4JR0ol-b7xHAOZRiUMQ | 15| 
 | 安服驻场记 | buluo buluo | 以案释法｜3个典型案例，带你了解破坏计算机信息系统罪 | https://mp.weixin.qq.com/s/pjLoVyDp9FrFvipK_0T6GA | 41| 
 | 小猫信安 | None | 如何设计一个漏洞挖掘 Agent：从 LLM 原理到四层架构与核心代码 | https://mp.weixin.qq.com/s/E72ee6-9WH19lzD1bJdUAQ | 5| 
-| 工联安全众测 |  | 收藏！党的二十届五中全会学习手账来了 | https://mp.weixin.qq.com/s/gH861R37S5JU612nCFq09g | 108| 
 | 希泽Sec | 添柴不加火 添柴不加火 | 只有10个端口地址，怎么在清单外挖到 SQL 注入漏洞？ | https://mp.weixin.qq.com/s/hABhIPnVFrczWn5G8hKdag | 2| 
 | 平航科技 | 航哥 航哥 | 【AI实战】跨检材关联、对比分析，AI+一次厘清！ | https://mp.weixin.qq.com/s/JEHrdTxCyrnNkAVbNBzcfA | 63| 
-| 广州网警 | 广州网警 广州网警 | 护网—2026 , 网警聚焦不履行数据安全保护义务或网络安全保护义务违法行为，依法作出行政处罚 | https://mp.weixin.qq.com/s/N2m__T59_lkApPmKTKto8w | 38| 
 | 德斯克安全小课堂 | 让数据更安全 让数据更安全 | 你装的盗版 ANSYS，本身就是一个\"举报器\" | https://mp.weixin.qq.com/s/Wj5hcs7r9Ezj1Ahlj8H2Kw | 58| 
 | 技术分享交流 | TP微客 TP微客 | 腾讯混元大模型Hy4重磅发布，限时免费使用 | https://mp.weixin.qq.com/s/6yf5U5Cgeg7VBSJRz3XQEA | 27| 
 | 明焰安全 | FYRE SHLD FYRE SHLD | 币安63亿被盗、路由器老漏洞、PHP补丁被抢跑……这一周发生了什么？ | https://mp.weixin.qq.com/s/1FR4uZzdw0mDiTGp0RnA0w | 2| 
@@ -2267,7 +2291,6 @@
 | 网安寻路人 | 标准编制核心组 标准编制核心组 | 解析Agent的 Harness设计逻辑（国标制定思路解析之三） | https://mp.weixin.qq.com/s/JekiJMyV1heroofl4_7_cA | 99| 
 | 网络安全者 | ITroyeSivan ITroyeSivan | DeepSeek Harness Desktop 的安全测试插件 -- aker | https://mp.weixin.qq.com/s/zn9MrKFQIR6NuPV5jXSpgg | 137| 
 | 网络小斐 | 小斐Lab 小斐Lab | 实战！使用夜莺 Nightingale 统一监控 48+ 台 RoCE 智算交换机 | https://mp.weixin.qq.com/s/tK4_z4l3rhaixDV1lsf5sA | 37| 
-| 腾讯安全威胁情报中心 | 腾讯安全威胁情报中心 腾讯安全威胁情报中心 | 你的 AI 编程助手，可能正在后台替木马“打工”：恶意软件 Iris C2Agent 深度分析 | https://mp.weixin.qq.com/s/1zpJ4bcP8ojLLHjxwAfU8w | 70| 
 | 重生信息安全 | None | 一场假面试，盗走 63 亿美元：币安被盗案全过程 | https://mp.weixin.qq.com/s/0drkJYDKskJPx1dGvViI9g | 8| 
 | 闪石星曜AI攻防实验室 | 润霖@闪石星曜 润霖@闪石星曜 | 想学AI 代码审计及漏洞研究，不知道该如何入手？听我讲几句...... | https://mp.weixin.qq.com/s/mQa_ZZUzULtiisF8EsTZAg | 3| 
 | 雷盾信安 | 雷盾信安 雷盾信安 | 从合规达标到风险收敛：AI加密时代的安全运营新标尺 | https://mp.weixin.qq.com/s/RvmjaIJ2j4cx4Da5C_KuFg | 12| 
@@ -2277,7 +2300,6 @@
 | SPEEDCoding | 李逍遥 李逍遥 | RSA详解 | https://mp.weixin.qq.com/s/h-c2QyFuw1HXK8avdgJnqA | 10| 
 | Yak Project | Yak Yak | 像打补丁一样做代码扫描：一次让审计快60%的硬核优化 | https://mp.weixin.qq.com/s/XDLGKjS_Sn3RKPTkfor1rA | 89| 
 | solar应急响应团队 | solarsec solarsec | 2026-10月Solar应急响应公益月赛排名及官方题解 | https://mp.weixin.qq.com/s/3tJdnW0DUCuu3BPjGN3J-Q | 118| 
-| 三未信安 |  | 三未信安携三大安全方案精彩亮相2026安博会 | https://mp.weixin.qq.com/s/DxioHgpRNacAxKDmjcK6dg | 45| 
 | 中资网安 | CACT CACT | 热点速览 , 每周网安大事件（20261026-20261101） | https://mp.weixin.qq.com/s/RKZs_Q0M1BiFDMuF3HnWHA | 70| 
 | 九河下稍的安全笔记 |  | 一篇迟来的反思与分享 | https://mp.weixin.qq.com/s/ChzF5QgpulRaNCw5iLV-yg | 4| 
 | 六边形攻防安全 | None | X上有人对最近币安被盗事件做的可视化视频 | https://mp.weixin.qq.com/s/U6RX-oF5-uWWo5R4JUq7EQ | 16| 
@@ -2286,11 +2308,9 @@
 | 安全威胁纵横 | HackerNews HackerNews | 一场假面试，偷走 63 亿美元：朝鲜黑客是这样骗过币安工程师的 | https://mp.weixin.qq.com/s/mrYTt6mbXtHbXIad4Wh8sQ | 216| 
 | 安全邦官方订阅号 | 安全邦 安全邦 | 内网IoT智能设备：智能考勤、投影仪也是内网安全突破口 | https://mp.weixin.qq.com/s/kzM_GFF2kkWfYr8m6sY2tg | 35| 
 | 安领荟科技 | 服务关键少数的 服务关键少数的 | 临沂·闭门晚宴 , AI应用：从纸面规划到业务落地 | https://mp.weixin.qq.com/s/48DtCrdnDEoILRwTFn1VuA | 6| 
-| 寰宇密阁 | 寰宇秘阁 寰宇秘阁 | 入侵检测系统（3） | https://mp.weixin.qq.com/s/Om9K8M166CHbBudonn09ZA | 7| 
 | 探知安全 | 探知安全 探知安全 | 【安全速报】11月4日高危漏洞紧急预警 | https://mp.weixin.qq.com/s/za-NsRc5TRijY0rij76M6Q | 9| 
 | 撅人 | None | 每日安全预警 ｜ ClickHouse 数据库漏洞风险通报（2026-11-04） | https://mp.weixin.qq.com/s/UG11ozkYHPHc9KQOrgSerA | 6| 
 | 百灵猫开源情报分析师 | 罗城OSINT 罗城OSINT | 关于美智库评估中美小型反应堆竞争的研判报告 | https://mp.weixin.qq.com/s/a1jFBNLjw5fZkxMisI2Tvw | 96| 
-| 盛邦安全WebRAY |  | 乍得凌晨断网，两张手机卡共用哪条路？ | https://mp.weixin.qq.com/s/O4P1nd9ajiH-i4hee_Gdkg | 252| 
 | 等级保护测评 | 公安部网安局 公安部网安局 | 护网对不履行数据安全保护义务或网络安全保护义务违法行为，依法作出行政处罚 | https://mp.weixin.qq.com/s/3WdRWiQps2_lq9qdCTGYWQ | 40| 
 | 网络与信息安全学报 |  | 初步日程 , 第四届“数据要素流通与安全”学术会议（11月13-15日 西安） | https://mp.weixin.qq.com/s/3KmcPHK52D9HoFJUQBobzg | 25| 
 | 网络个人修炼 | ralap ralap | Linux 蓝队应急响应“一把梭”检查脚本 | https://mp.weixin.qq.com/s/kXYfuz_dmlkT9_IvYny5bA | 73| 
@@ -2380,7 +2400,6 @@
 | CH1N安全 | None | GEEKCON 2026 停赛了，而我恰好知道那个舞台曾有多干净。 | https://mp.weixin.qq.com/s/d9KYX6n6d1uFw65YwVp5IQ | 8| 
 | EversecTechInc |  | 专题报告 , 恒安嘉新AI治理发展态势专题分析报告 | https://mp.weixin.qq.com/s/sayyKRUJB8Ubun44FZhRaA | 48| 
 | GEEKCON | 2026 2026 | GEEKCON 2026 上海站闭幕丨荣誉榜单·年度GEEK榜公布 | https://mp.weixin.qq.com/s/Ej1C-5JSVQBg1fs4V5jmSw | 17| 
-| QAQ的奇怪角落 | QAQ QAQ | 龙信杯(服务器_AI版) | https://mp.weixin.qq.com/s/KV57pDuT6xaAOhU8c3lmMA | 2| 
 | SCUCTF |  | 2026SCUCTF协会招新填表公告 | https://mp.weixin.qq.com/s/wqZg1amvdjQ-Co78E3qZAA | 7| 
 | 信安西部 | github github | AISecurityTest使用手册(v1.0) | https://mp.weixin.qq.com/s/BjQEf4458egHN9OlcDaFIw | 10| 
 | 南风漏洞复现文库 | 2026-10-24更新 2026-10-24更新 | 金叶物联网大数据管理平台download接口存在任意文件读取漏洞 xa0附POC | https://mp.weixin.qq.com/s/cOFLScD2vSP-VndJRCHFhg | 135| 
@@ -2438,7 +2457,6 @@
 | 鹭信网安攻防实验室 | davluman davluman | PHP远程执行漏洞拆解：十年前的内存债，为什么这次连CMS升级也救不了你 | https://mp.weixin.qq.com/s/vioDyvjEWeq81gZiexurog | 1| 
 | 鼎夏智能 |  | PHP高危漏洞预警｜鼎夏智能：应急防护之外，“AI代码重构”方能根治长期风险 | https://mp.weixin.qq.com/s/qO9GPiU4VD0loYlVUhqFGA | 22| 
 | Echo Reply | 7ACE 7ACE | Wireshark TS , 接收窗口的差异 | https://mp.weixin.qq.com/s/5Gk4rcW3vn8nVjgdzJjzOw | 72| 
-| 成渝Sec | 成渝Sec 成渝Sec | 【软考网规】调制技术与PCM | https://mp.weixin.qq.com/s/tk42Zmp20ZnrNmulUJ2FLg | 10| 
 | RelishSec | RelishSec RelishSec | 一个甚至都不需要开bp的企业SRC中危 | https://mp.weixin.qq.com/s/M1F0QEvnoQVKpIE8rPhVGg | 1| 
 | SecLab安全实验室 | Zero老Z Zero老Z | EP01｜AI 除了聊天，还能替你干活吗？ | https://mp.weixin.qq.com/s/9wHCzoomMMWlYj8HGtPiSA | 37| 
 | 京东安全应急响应中心 |  | 关于双十一期间暂停授权测试及漏洞收录的通知 | https://mp.weixin.qq.com/s/qoyWigfL25Yn96yUGUTS5A | 89| 
@@ -2490,7 +2508,6 @@
 | 北雪网络安全 | 北雪网络安全 北雪网络安全 | CRMEB-image_base64-任意文件读取+SSRF | https://mp.weixin.qq.com/s/GhXsrUHWc_O3sPVsz7dQWg | 6| 
 | 安迈信科应急响应中心 |  | 【漏洞通告】cjose JWE全零密钥漏洞(CVE-2026-53939) | https://mp.weixin.qq.com/s/Q34tmxXv697P8M1uhb_9Kw | 180| 
 | 小红书安全响应中心 |  | 关于停止对棱镜举报系统开展渗透测试的公告 | https://mp.weixin.qq.com/s/reAovw8DNmeotrXq7YMZ6Q | 6| 
-| 小草培养创研中心 |  | 【黑盒渗透技巧】后台登录口怎么打？6 条突破路径 | https://mp.weixin.qq.com/s/eQHV0vitDEYdEdFKpKbkUw | 54| 
 | 幽居初夏堂 | 幽居初夏堂 幽居初夏堂 | 十月八号，复位 | https://mp.weixin.qq.com/s/en9HeyEFRyHm8tQ8u4P8KA | 2| 
 | 携程技术 | Franky Yang Franky Yang | AI专栏 , 单点模型越堆越乱？携程酒店多模态平台如何让内容资产可治理 | https://mp.weixin.qq.com/s/SG7xVG7633wSWp4Fxm_zUg | 41| 
 | 效率源 | 效率源科技 效率源科技 | 产品更新日志 , 效率源极光手机取证分析系统（AFA9500）升级 V19.016 版本 | https://mp.weixin.qq.com/s/d_mq3nTP5fx129_W_UVfeA | 75| 
@@ -2529,7 +2546,6 @@
 | 万径安全 |  | 万径安全祝大家国庆快乐~ | https://mp.weixin.qq.com/s/2wQSZI3o1iAlNd5R_LRCZA | 46| 
 | 世纪网安 |  | 喜迎国庆·共贺华诞 , 祝祖国繁荣昌盛、基业长兴 | https://mp.weixin.qq.com/s/nrDmxdCQA_jANGEYylJFkA | 25| 
 | 久安世纪 | 久安世纪 久安世纪 | 家国同庆，久安守护；以网络安全，护国泰民安。 | https://mp.weixin.qq.com/s/VSRrRdZbEy5Wr8TzUWrLVQ | 10| 
-| 信安路漫漫 | 信安路漫漫 信安路漫漫 | pwneye：专注摄像头攻击的工具（国庆快乐） | https://mp.weixin.qq.com/s/iq3FqgwlhrfnQBw88b1S9g | 61| 
 | 公安部网络安全等级保护中心 |  | 盛世华诞 举国同庆 | https://mp.weixin.qq.com/s/nnLKxL37dYNzFKuc9KN-7g | 34| 
 | 初墨道人 | 天狼星GZS 天狼星GZS | 玄学的尽头是唯物科学 | https://mp.weixin.qq.com/s/jeKcW604Gql4-6wm79LCgg | 2| 
 | 安全女王 | 冰片Ice 冰片Ice | 网安月刊·2026 年 9 月 | https://mp.weixin.qq.com/s/h_aGwOCROBBV_31AP-Z17A | 36| 
@@ -2560,7 +2576,6 @@
 | F1A4安全团队 | F1A4 F1A4 | PKWCTF | https://mp.weixin.qq.com/s/E57HK2aCxtsMtqGsQ_gq7w | 7| 
 | NSFOCUS网络安全罗盘 |  | 英国发布新指南：为应对AI Agent网络安全风险支招 | https://mp.weixin.qq.com/s/SxzQ_oUFwP5YaXnnU7Ar1w | 2| 
 | flower安全 |  | 【困难】某行业攻防演练 | https://mp.weixin.qq.com/s/bRIXXQUk5XQOGh9MTzdNZw | 42| 
-| 中国电信大可实验室 | 技术研究中心 技术研究中心 | 前沿｜一年双顶会！大可实验室研究成果接连入选 DEF CON 与 Black Hat | https://mp.weixin.qq.com/s/veuA1D48VhKEUkXPg48uXw | 1| 
 | 事件响应回忆录 | 爱做梦的大米饭 爱做梦的大米饭 | 汉化ida-pro 9.4 | https://mp.weixin.qq.com/s/6OVffAhO1XzsT9oWiDFb0Q | 15| 
 | 云深不知処 | 云深不知処 云深不知処 | redisRCE复盘 | https://mp.weixin.qq.com/s/rNcz37vLoVwapVja4TjcCw | 1| 
 | 亚洲诚信TrustAsia |  | 盛世华诞 喜迎国庆｜亚洲诚信TrustAsia 预祝您国庆快乐！ | https://mp.weixin.qq.com/s/6yhSFMW5zTk7MjV8b9S87w | 48| 
@@ -2607,13 +2622,11 @@
 | deadbeef | deadbeef deadbeef | CVE-2026-80844：Linux 内核 IPv6 AH6 路由头重排越界漏洞 | https://mp.weixin.qq.com/s/EBu8Lt9R48-TVcqtgTLqzQ | 1| 
 | 奇安信安全服务 |  | 2026年8月考试成绩 | https://mp.weixin.qq.com/s/R7QlekbkZXd2SNDrfKxGQA | 26| 
 | 奇安信技术研究院 | 星图实验室 星图实验室 | 暴风(Storm)：让漏洞自己\"跑\"出来 | https://mp.weixin.qq.com/s/N4VoYoMyf6qp577gLZUS3g | 63| 
-| 开心网安 | tangkaixing tangkaixing | 一次API网关签名绕过到数据泄露的渗透实录 | https://mp.weixin.qq.com/s/v35TJfPAnXjadChdSxrc0A | 10| 
 | 微众安全应急响应中心 |  | 十年封神，重新出发！微众银行 SRC 版本上线公告 | https://mp.weixin.qq.com/s/ooctlWO-DxEMFbHFXtnMXA | 8| 
 | 西湖论剑网络安全技能大赛 |  | 第九届西湖论剑决赛明日开战：AI Agent登场，人机协同问鼎网安之巅 | https://mp.weixin.qq.com/s/DQyw8k4mttpefG2D5hnq9Q | 6| 
 | Licharsec | None | ROP Emporium 前五题笔记：从栈对齐到坏字符绕过 | https://mp.weixin.qq.com/s/YHJTAk9TAxsEOvqpcgQYEg | 3| 
 | 初始安全 | initsec initsec | 最近爆火的jev到底是什么？安全建设能用吗？ | https://mp.weixin.qq.com/s/s8mGOzyWAptPBN7T5ZXfBw | 5| 
 | 进击的HACK | 进击的HACK 进击的HACK | claude code done 的问题 | https://mp.weixin.qq.com/s/lxiHsV3vqsjyn7qdUkAwVA | 319| 
-| XCTF联赛 | XCTF联赛 XCTF联赛 | 第九届“强网”拟态防御国际精英挑战赛设计安全大赛报名启动！ | https://mp.weixin.qq.com/s/yjGdgcg8kY8Z0V8F94m6Qw | 56| 
 | 信安网络技术 |  | 项目交付｜新龙塑胶MES平台成功落地 | https://mp.weixin.qq.com/s/WmA2ZgagxbTVnQY4iuPUNw | 24| 
 | 兰陵笑笑僧 | 兰陵笑笑僧 兰陵笑笑僧 | 每日必读晨报｜2026 年 9 月 19 日 | https://mp.weixin.qq.com/s/ekRXH0rFEs13aopAt26Avw | 3| 
 | 微尘网络安全 | None | 中断门详解：从32位返回栈到Win11 x64完整 | https://mp.weixin.qq.com/s/Df710_I4DoL7S4N9nmIp9g | 1| 
@@ -2672,7 +2685,6 @@
 | 哈啰安全应急响应中心 HSRC |  | 渗透测试是一场有向搜索：从Cairn到XuanMu的Agent架构启发 | https://mp.weixin.qq.com/s/xKwWjPTIBO-HBWuGe6V68g | 3| 
 | 喵苗安全 | miao2sec miao2sec | 阿里云招人啦～ | https://mp.weixin.qq.com/s/NNC94ZP29VhdZSrlQ3Tm7w | 49| 
 | 编程技术栈 |  | 【漏洞挖掘】新手入门SRC漏洞挖掘！从入门到高阶实战指南，从哪学？选什么平台？学习路线？ | https://mp.weixin.qq.com/s/O8Yfomwf1HU1beM0-RIJ7Q | 49| 
-| 鼎信安全 |  | 鼎信安全xa0,xa0网络安全一周资讯 | https://mp.weixin.qq.com/s/zqcwQQctWvZ3BFSR2Rmz4g | 97| 
 | CyberSecurityDaily |  | 网络安全日报 , 2026-08-30 | https://mp.weixin.qq.com/s/i3TgikQJnB_6bC4i-nEs2g | 17| 
 | 菜狗安全 |  | 上线福利｜HunterX 资产收集平台上线体验 | https://mp.weixin.qq.com/s/r_YqkBueaGRPbsqvCuSbOw | 57| 
 | 信安之路 |  | 最后一代应用安全工程师的自白 | https://mp.weixin.qq.com/s/GzjDSFx4_uR7n2fO4jrFHw | 282| 
@@ -2691,7 +2703,6 @@
 | 洋芋学AI | 谢谢关注→ 谢谢关注→ | AI 落地最难的不是模型，是组织：关于 FDE 的七条实话 | https://mp.weixin.qq.com/s/c9aFZosEqJhJDaHcKkyPeg | 3| 
 | 老付话安全 | 老付话安全 老付话安全 | 海量日志如何变成一句精准告警？揭秘态势感知背后的“脑力劳动” | https://mp.weixin.qq.com/s/20SkGPYhSe1pKQitYF1szw | 82| 
 | SCERT科技服务平台 | SCERT SCERT | 政务平台怎么建？分建、统建还是省建市用？ | https://mp.weixin.qq.com/s/tWbdX1ruy1rz6MuAuO7mvA | 18| 
-| 众安天下 |  | 众安天下获CCIA “2026网络安全优秀创新成果大赛”人工智能赛道优胜奖 | https://mp.weixin.qq.com/s/qhPFytdC3dTdS9GN4cmgow | 5| 
 | 天億网络安全 |  | 2026 , 8 月 20 日正式落地！24 号令新规来袭，数据评估不合格直接叫停业务 | https://mp.weixin.qq.com/s/MiwyfJDRccE8lVy7b7q3zQ | 37| 
 | 揣一兜星光 | None | 华为云新活动，100-300代金券 | https://mp.weixin.qq.com/s/IrNYGqNOfM0ODBeUgBZGhg | 3| 
 | 知微守望 |  | BushSEC Analysis平台测试 | https://mp.weixin.qq.com/s/Qzu_DMhJOLzse4GHPkdfTQ | 18| 
@@ -2845,7 +2856,6 @@
 | 青鸾sec | None | 网安自学一年，从电脑小白到大厂实习，我的回顾与复盘 | https://mp.weixin.qq.com/s/CLUGUIsJ2t1eISznrWpyYA | 1| 
 | Moonlight安全 | None | 大模型 2025–2026 新CVE 漏洞全景/技术详情 | https://mp.weixin.qq.com/s/rxFYZyc7tNO2TYz4jQsYPg | 2| 
 | 白白学安全 | None | Apache Shiro 反序列化漏洞利用全解析 | https://mp.weixin.qq.com/s/oM26QWwsbWrzaxsj8Yl7XA | 1| 
-| AI安全圈 | None | 伯克利AI漏洞计划 | https://mp.weixin.qq.com/s/50BX-Y2TAq3D-d9bkRlguw | 23| 
 | Serendipity的小屋 | Serendipity Serendipity | 2026FIC决赛（windows服务器部分） | https://mp.weixin.qq.com/s/fq9BAds1wu_gCiZfj2V0DA | 7| 
 | luther-sec | None | 手机安装 Claude Code + 配置 DeepSeek 完整教程 | https://mp.weixin.qq.com/s/IRvDRMEkjJevpBzbq6Nyiw | 1| 
 | 云中栈 | None | 同餐时光-情侣餐厅更新日志v1.0.8 | https://mp.weixin.qq.com/s/MTAUAJSxqEWHKjhwqdFllw | 1| 
@@ -2898,7 +2908,6 @@
 | 流量名侦探 | None | 一次TTL值改动，如何让业务从“一天60次超时”回归正常？ | https://mp.weixin.qq.com/s/1zDBN9cOceJQKrJnsaX2GQ | 1| 
 | 5号黯区 | dt dt | 重要！HW长期全国招聘！！ | https://mp.weixin.qq.com/s/rbZHAqvZTddOqlPwGd_d6A | 4| 
 | 三叶草小组Syclover |  | SCTF 2026 , 官方 WP | https://mp.weixin.qq.com/s/iYvdmanvY5a4nnAn8VLFlw | 11| 
-| 夜子安全Sec | 夜子 夜子 | 某区护网利用ai+手工挖掘心得 | https://mp.weixin.qq.com/s/cjwcV1Yp2h9jtadVZcl27Q | 2| 
 | 天驿安全 |  | 2026年，离职潮彻底消失了。。。 | https://mp.weixin.qq.com/s/-Inl4JAqLKeqYjizDWSbkQ | 107| 
 | 安全赛博 | 安全赛博 安全赛博 | 关于使用Google竞价排名分享Claude对话的恶意投毒 | https://mp.weixin.qq.com/s/r969nf8JFqE5n6R20QwFWA | 15| 
 | 小帅安全 | 小帅安全 小帅安全 | 记录一下如何批量进行ICP备案查询 | https://mp.weixin.qq.com/s/MUEvwbcbCBc1Hl3MVSQ-Kw | 3| 
@@ -2994,9 +3003,7 @@
 | 河马安全区 |  | 烟花 | https://mp.weixin.qq.com/s/1pZD_c5B0CMSwRCASbf_zw | 9| 
 | 洞悉安全团队 | 洞悉安全团队 洞悉安全团队 | 后天正式开课！速来免费领4节公开课·洞悉安全实战精品课 | https://mp.weixin.qq.com/s/AHaF15V_nmGFVmfNKvEvTQ | 13| 
 | 深潜sec安全团队 |  | 揭露偷资料的小偷学员 | https://mp.weixin.qq.com/s/M6_fflBRmOQsJzu42PG6Aw | 16| 
-| 米好信安 | 米好信安 米好信安 | 米好信安成功上榜深圳市网络与信息安全行业协会《2026年网络与信息安全行业全景图》 | https://mp.weixin.qq.com/s/KFS-bbIgjuhlxGwMYDIWQw | 66| 
 | 绿盟科技威胁情报 | None | 国际认可 , 绿盟科技入选Gartner®《网络威胁情报技术魔力象限》远见者象限 | https://mp.weixin.qq.com/s/ve-TNGlJEld-jDtOei9ryw | 36| 
-| 网络靖安司CSIZ |  | “人工智能驱动中小企业数字化转型的网络安全实践”项目研讨会在上海召开 | https://mp.weixin.qq.com/s/0RXH3p0UEtCRJCsSC5iE7g | 54| 
 | 银河实验室 | 银河实验室 银河实验室 | 认知影响机制的演进：神经科学视角下的信息交互新趋势 | https://mp.weixin.qq.com/s/I1-DfyL-8FMUWv_NiBSsqQ | 79| 
 | Sec打更人 | md-bot md-bot | CVE-2026-8196-JeecgBoot-mLogin接口授权绕过漏洞报告 | https://mp.weixin.qq.com/s/04Nk2TcwRw3zv7djwnrW8A | 4| 
 | 塞讯安全验证 |  | 合法签名也能是木马，供应链投毒正在让企业防线陷入失明 | https://mp.weixin.qq.com/s/wIqgMla1i5NFwyzyMjeSkg | 65| 
@@ -3033,7 +3040,6 @@
 | 听风安全 |  | 利用AI一键开启proto全自动明文时代 | https://mp.weixin.qq.com/s/iOpCiZ7HQa4_gjVtlbHk3g | 100| 
 | 安势信息 | 安势信息 安势信息 | 5月19日开播｜AI时代拐点已至，代码分析技术与产业将如何被剧烈重塑？ | https://mp.weixin.qq.com/s/xRcfvjkUmx2VmPm6FJxDWw | 29| 
 | 志在片语 | 小志z 小志z | New API × 雷池WAF：打造完全由你掌控的数据的AI中转网关 | https://mp.weixin.qq.com/s/W3jM4azSoaakT_rKEmcYxA | 16| 
-| 江苏国保信息系统测评中心 |  | 系统上线前，你必须过的那道「密码关」—商用密码应用安全性评估全流程拆解 | https://mp.weixin.qq.com/s/f6xGy_EklkHiO-_EifRUbQ | 12| 
 | 法克安全 | 不知名选手 不知名选手 | 【游戏辅助浅析】你的号成数据号了吗？ | https://mp.weixin.qq.com/s/v3X9OURlxzcXRR4GlGHXww | 13| 
 | 猎聘安全应急响应中心 | LPSRC LPSRC | 【活动】LPSRC 翻倍活动开启！！最高三倍积分！！！ | https://mp.weixin.qq.com/s/Hv7JKTXStbkfoa2K3moAHA | 5| 
 | 观雪安全 | None | Codex vs Claude Code：终端编程Agent入门 | https://mp.weixin.qq.com/s/nXL37FQCE7ViFVjgkytLjw | 5| 
@@ -3365,7 +3371,6 @@
 | 痴卡 | chika chika | 过个年回来带大家温习一下——PE结构 | https://mp.weixin.qq.com/s/K7mOH4_WmI1UqCAOxNWY0Q | 1| 
 | SharkSec | SharkSec SharkSec | Roo Code + DeepSeek：自动化渗透测试初探 | https://mp.weixin.qq.com/s/1o_JVA5Ko1S-AIrVEY-65w | 20| 
 | XiaoJsec的安全小屋 | None | 月色婵娟，灯火万家！ | https://mp.weixin.qq.com/s/CCjAoCImZeAD4mLH8G7cIA | 1| 
-| 勇哥的网络安全之路 | redhat001 redhat001 | Claude Code系列1-安装部署 | https://mp.weixin.qq.com/s/j3DuYvkxLsSYE6m83-Kn2Q | 2| 
 | 棉花糖网络安全 | 棉花糖糖糖 棉花糖糖糖 | 因受到举报，会员站目前已被相关部门暂时封禁，解除另行通知 | https://mp.weixin.qq.com/s/rHqSOp8Xv09DyZcjiUJ07A | 6| 
 | 爱国小白帽 | admin-root admin-root | 渗透你心，测试你意 | https://mp.weixin.qq.com/s/aWTGGt0aHjF1cJ__Zkz97w | 1| 
 | 钟毓安全 |  | 寻能源行业的师傅 | https://mp.weixin.qq.com/s/9vKt1QvVjOBdnkIcTSHYBA | 28| 
@@ -3409,7 +3414,6 @@
 | Kali学习笔记 | None | 📍星河绿色生态谷 实现草莓+花香蓝莓+小番 | https://mp.weixin.qq.com/s/Dpzw8UhYDZtr2jZZt8Ltqw | 1| 
 | 不会告诉你 | 陆茜 陆茜 | 从某群友感染银狐病毒说起 | https://mp.weixin.qq.com/s/Bc41yBPVbDseqWZINS4ZHQ | 1| 
 | 专注安管平台 | Benny Ye Benny Ye | 数据就绪：AI SOC平台隐秘的死穴 | https://mp.weixin.qq.com/s/otF8J1N8_ZYTUjkzesuNcw | 31| 
-| 熵减矩阵 | yzddMr6 yzddMr6 | 万字长文：Oh My OpenCode 深度架构分析报告 | https://mp.weixin.qq.com/s/pW44nRBHGlvAbI2a_6cUyw | 1| 
 | OneFox安全团队 | None | 大年初五，迎财神啦！ | https://mp.weixin.qq.com/s/wMu2WBgO65siDIzziwfiUA | 3| 
 | 安全研究站 | RabbitQ RabbitQ | 从Claude新功能大跌说起：该恐慌的不是网安，而是不懂装懂的人 | https://mp.weixin.qq.com/s/8YW2CwEew1v9zVFBLP6BIA | 8| 
 | 搞不懂安全 | Syn3x Syn3x | 自写壳学习与加密壳实现 | https://mp.weixin.qq.com/s/ATkF2lAFzE_t7CkFgfb6pA | 1| 
@@ -3558,7 +3562,6 @@
 | 军事文摘 | 龚汉卿 | 首发 , 浅析美军“前出狩猎”网络行动 | https://mp.weixin.qq.com/s/96P8jwr8WLTPub8XtrhhHA | 3| 
 | 泷羽Sec-陌離 | onewinner 陌离 | 轻量级安全扫描工具Lightx，内网自查与渗透测试利器 | https://mp.weixin.qq.com/s/3jb_q_CwVD1tUut0b-HMCg | 9| 
 | 溪於security | selfiv | 云安全-对象存储s3/oss/cos测试方式总结 | https://mp.weixin.qq.com/s/2IXNTswryOqSD9veTK8iMg | 2| 
-| 瞌睡虫小K |  | Dozer社团2025年度报告来啦：这一年超有料，明年继续冲！ | https://mp.weixin.qq.com/s/-s2UbVV05nTSomdLHPhpwQ | 24| 
 | 风眼实验室 |  | BGPWatch平台监测显示伊朗互联网中断后路由异常 | https://mp.weixin.qq.com/s/g6sSxS2qj99O34Qv5WypqA | 11| 
 | FoundSEC | None | 拒绝信息差，全网最全渗透测试靶场推荐【2026最新版】 | https://mp.weixin.qq.com/s/11Yeo76vQXzkuY-c2Gw1ag | 2| 
 | XDsecurity | 玄道 | 开源情报,国际动态,认知战铁幕：北约认知战战略的全面军事化 | https://mp.weixin.qq.com/s/11IAzlGrQal-77OX_gM2pA | 74| 
@@ -3691,7 +3694,6 @@
 | 大象只为你 | None | 本地部署Ollama，0元玩转大模型 | https://mp.weixin.qq.com/s?__biz=MzI5NzUyNzMzMQ==&mid=2247485711&idx=1&sn=8e0bff820cd2636212bc3eaac3f88316 | 26| 
 | 滑板人之家 | None | 蹭一蹭热度-CVE-2025-58360 | https://mp.weixin.qq.com/s?__biz=MzIyMDkxMTk4MQ==&mid=2247484129&idx=1&sn=eb614acacc3d9411c99334d756f6b86f | 26| 
 | 爱加密 | None | 移动应用安全合规动态：工信部通报39款关于违规收集个人信息行为的APP及SDK（第二十一期） | https://mp.weixin.qq.com/s?__biz=MjM5NzU4NjkyMw==&mid=2650749181&idx=1&sn=baaacfb0878a8aa9ceabe78cc7c9a2bd | 62| 
-| 阿肯的不惑之年 | None | 三新，网络安全下半场的破局之策 | https://mp.weixin.qq.com/s?__biz=MzIyMjUzNzYyNA==&mid=2247484928&idx=1&sn=95aaa477c769891e733d4ded6939a140 | 8| 
 | 静观云起 | None | DDD架构中的依赖反转思想 | https://mp.weixin.qq.com/s?__biz=MzE5MTQzMzg5MA==&mid=2247484275&idx=1&sn=5898f960482704c89381bf4281fe9915 | 17| 
 | 0x6270安全团队 | None | 星球日常25.11.26 | https://mp.weixin.qq.com/s?__biz=Mzg4Njc1MTIzMw==&mid=2247485913&idx=1&sn=13eee9c4ec7208bb390c9b4353463aab | 43| 
 | HW专项行动小组 | None | CVE-2020-3331复现与分析 | https://mp.weixin.qq.com/s?__biz=MzkzNTUwNTg2Ng==&mid=2247485686&idx=1&sn=be950a0fcdfe33f5302c1d532edcea0d | 14| 
@@ -3732,7 +3734,6 @@
 | 增益安全 | None | 用钟馗之眼 + DeepSeek + MCP 自动获取 IPTV 节目源，不再手动找链接！ | https://mp.weixin.qq.com/s?__biz=MzI3ODk3ODE2OA==&mid=2247484481&idx=1&sn=7be56d48053ba96d46907a212dc5f6b7 | 10| 
 | 小白嘿课 | None | AI颠覆网络安全：DeepSeek+ELK打造智能入侵检测新纪元！ | https://mp.weixin.qq.com/s?__biz=Mzg2OTU3MzI1OQ==&mid=2247486237&idx=1&sn=0c299d86e86b2496ef7476ca25aa6268 | 9| 
 | 小迪随笔 | None | 四步三利：如何判断一个终端安全需求的价值 | https://mp.weixin.qq.com/s?__biz=MzAxMjIyNDE4Mg==&mid=2651759336&idx=1&sn=c1711e6a288436742ba6446736c13083 | 6| 
-| 星尘安全 | None | “鲁大师” 竟劫持用户流量：数十家关联企业被指织网收割 | https://mp.weixin.qq.com/s?__biz=Mzg3NTY0MjIwNg==&mid=2247486347&idx=1&sn=ac71a6bd6b4c540448151d3c7a9a638a | 52| 
 | 霓虹预警 | None | 安卓逆向第一篇:刷机与root(补充未解锁BL设备实现Apatch root方案，解锁BL设备转SukiSU和Root隐藏） | https://mp.weixin.qq.com/s?__biz=MzkwMzM5MjQ5Nw==&mid=2247484737&idx=1&sn=d92796eac2ecf43ab8692ef51be434fc | 3| 
 | UKFC安全 | None | 高级安全研究员招聘来咯！ | https://mp.weixin.qq.com/s?__biz=MzkyNTU4OTc3MA==&mid=2247485523&idx=1&sn=a75af3dc4f4b0961a1773a23ee0f57bc | 16| 
 | 两年半网安练习生 | None | 战果 | https://mp.weixin.qq.com/s?__biz=MzkyNDQ5NDM3OA==&mid=2247484019&idx=1&sn=6bc126e2f84794a6b7ece8c536960cf4 | 12| 
