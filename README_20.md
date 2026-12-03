@@ -79,6 +79,11 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
+| 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
+| 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
+| 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
+| 2026-12-01 08:47:05 | English | Claude Playbook for Non-Tech Professionals | unknown | https://www.wowebook.org/claude-playbook-for-non-tech-professionals/ | unknown| 
 | 2026-11-28 15:04:01 | English | Learn Claude AI by Building 9 Projects | unknown | https://www.wowebook.org/learn-claude-ai-by-building-9-projects/ | unknown| 
 | 2026-11-28 14:32:42 | English | Practical Brain-Computer Interfaces with AI | unknown | https://www.wowebook.org/practical-brain-computer-interfaces-with-ai/ | unknown| 
 | 2026-11-28 14:12:02 | English | AI for Engineering Leaders | unknown | https://www.wowebook.org/ai-for-engineering-leaders/ | unknown| 
@@ -1714,6 +1719,7 @@
 | IoT物联网技术 | ~ ~ | 免费开源，基于 React、Three.js 与 Blender MCP医院 3D 数字孪生可视化大屏，空间导航、楼层拆解、门诊急诊资源联动 | https://mp.weixin.qq.com/s/ss3JwcnkmC-erA8Sd7Z9SA | 275| 
 | OSINT情报世界 | 少钧 少钧 | 联合国高官坐镇！索罗斯4亿美元矿产总控网起底 | https://mp.weixin.qq.com/s/NUR80P73JewtKRzUVDANlg | 67| 
 | 一己之见安全团队 | 这小子嘴硬 这小子嘴硬 | 2026的应届生们都怎么样了？ | https://mp.weixin.qq.com/s/L67zp7dTEs_NQm9ieYqI_g | 47| 
+| 专注安管平台 | Benny Ye Benny Ye | Gartner：2026年SIEM（安全信息与事态管理）市场分析 | https://mp.weixin.qq.com/s/EZBfiNVm5D4glYAHie_ODw | 32| 
 | 信安路漫漫 | 信安路漫漫 信安路漫漫 | 别只盯着 4624 了！黑客内网横向移动的致命痕迹，藏在这个被忽视的日志里 | https://mp.weixin.qq.com/s/QngWLmR_AfDBoKR8k67YKg | 62| 
 | 倬其安 | Hash先生 Hash先生 | 第5篇 检测引擎篇：特征+行为双引擎，搭建流量威胁检测体系 | https://mp.weixin.qq.com/s/BhxgQVBcuBtMJDC_fUzQbA | 71| 
 | 兰花豆说网络安全 | 兰花豆 兰花豆 | 后AI时代，网络安全如何转型？ | https://mp.weixin.qq.com/s/rMhkGjNBJG0JI_DU10zNtg | 292| 
@@ -1740,6 +1746,7 @@
 | 赛博攻防 | r0exper r0exper | AI × C2：25 款值得关注的智能化红队控制（C2）框架与研究项目 | https://mp.weixin.qq.com/s/DtRjgQS-kgyXWzp46CQykw | 2| 
 | 阿肯的不惑之年 | 阿肯 阿肯 | AI时代企业安全如何从数字化走向人机协同，实现联防联控持续免疫 | https://mp.weixin.qq.com/s/ui_ezzq3XeBkbM17-KuYRw | 9| 
 | 高等精灵实验室 | 诺多 诺多 | AdGuard Home：全家上网的广告，在路由器那一级就拦住 | https://mp.weixin.qq.com/s/zNfpPzVwQjd5tdUXvUuSwA | 106| 
+| 黑鸟 | 黑鸟 黑鸟 | Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马 | https://mp.weixin.qq.com/s/F5RX8n4jsNPr_h9aUh6XIw | 135| 
 | 360数字安全 |  | 澜湄执法合作中心致信致谢！360为重大国际活动提供网络安全保障 | https://mp.weixin.qq.com/s/VsyD1QfQJQRIxnEOmBJ8Pw | 474| 
 | AI安全圈 | heyong heyong | 2026 年「AI 安全产品」10大榜单 | https://mp.weixin.qq.com/s/VcDhD8cuXHVQuGz8Ve9UMQ | 24| 
 | CUIT网络空间安全学院 | 融媒体中心 融媒体中心 | 网络空间安全学院举办2026—2027学年二级团校培训班结业典礼 | https://mp.weixin.qq.com/s/cqpSwIhcOVvJL1s3iie98w | 31| 
@@ -1839,7 +1846,6 @@
 | 青藤云安全 | 青藤AI观察室 青藤AI观察室 | 后 AI 时代，安全最重要的问题 | https://mp.weixin.qq.com/s/YIZF5M4zEZMhidw7QYCn_w | 84| 
 | 飓风网络安全 |  | Linux Kernel NFS NFS2ROOT 预认证远程代码执行漏洞预警（CVE-2026-99362） | https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg | 460| 
 | 马哥网络安全 | 点击关注👉 点击关注👉 | 零基础转行运维新风口：AI智能运维I才是企业想要的人才！ | https://mp.weixin.qq.com/s/2DP5w7h4AqMTtl0pkY9Gyg | 660| 
-| 黑鸟 | 黑鸟 黑鸟 | 比特币算力遭BGP劫持：矿机显示正常，奖励却落入攻击者账户 | https://mp.weixin.qq.com/s/zbBxIXatH8DLzBuWaoIIOg | 135| 
 | 鼎信安全 |  | 鼎信安全xa0,xa0网络安全一周资讯 | https://mp.weixin.qq.com/s/5_CQC-JWC59ops2hFH5uRA | 98| 
 | AI紫队安全研究 | AI紫队安全研究 AI紫队安全研究 | 攻破A再去骗B！俄罗斯FSB APT Cold Relic：把上一家受害者的数据，当做钓鱼下一家的武器 | https://mp.weixin.qq.com/s/5pamgbNbsxaSuzLpesZIcQ | 106| 
 | CooperSEC | 老周哈哈 老周哈哈 | 收藏夹清空那天，他留下了三篇能直接干活的 | https://mp.weixin.qq.com/s/nkVy-KxWVzp9yFnymlsMyA | 19| 
@@ -3413,7 +3419,6 @@
 | 0xSecDebug | 0xSecDebug 0xSecDebug | 千问提示词注入生成性感照片 | https://mp.weixin.qq.com/s/gTDrXDwMhtJkorcuh4_Fiw | 59| 
 | Kali学习笔记 | None | 📍星河绿色生态谷 实现草莓+花香蓝莓+小番 | https://mp.weixin.qq.com/s/Dpzw8UhYDZtr2jZZt8Ltqw | 1| 
 | 不会告诉你 | 陆茜 陆茜 | 从某群友感染银狐病毒说起 | https://mp.weixin.qq.com/s/Bc41yBPVbDseqWZINS4ZHQ | 1| 
-| 专注安管平台 | Benny Ye Benny Ye | 数据就绪：AI SOC平台隐秘的死穴 | https://mp.weixin.qq.com/s/otF8J1N8_ZYTUjkzesuNcw | 31| 
 | OneFox安全团队 | None | 大年初五，迎财神啦！ | https://mp.weixin.qq.com/s/wMu2WBgO65siDIzziwfiUA | 3| 
 | 安全研究站 | RabbitQ RabbitQ | 从Claude新功能大跌说起：该恐慌的不是网安，而是不懂装懂的人 | https://mp.weixin.qq.com/s/8YW2CwEew1v9zVFBLP6BIA | 8| 
 | 搞不懂安全 | Syn3x Syn3x | 自写壳学习与加密壳实现 | https://mp.weixin.qq.com/s/ATkF2lAFzE_t7CkFgfb6pA | 1| 

@@ -11,6 +11,16 @@
 
 ![202612-最喜欢语言占比](data/img/language/202612-最喜欢语言占比.png)
 
+# 网络安全书籍 推荐
+| date_added | language | title | author | link | size| 
+| --- | --- | --- | --- | --- | ---| 
+| 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
+| 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
+| 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
+| 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
+| 2026-12-01 08:47:05 | English | Claude Playbook for Non-Tech Professionals | unknown | https://www.wowebook.org/claude-playbook-for-non-tech-professionals/ | unknown| 
+
+
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
@@ -20,6 +30,7 @@
 | OSINT情报世界 | 少钧 少钧 | 联合国高官坐镇！索罗斯4亿美元矿产总控网起底 | https://mp.weixin.qq.com/s/NUR80P73JewtKRzUVDANlg | 1| 
 | ljnljn学习之路 | ljnljn ljnljn | 2026PCTF Misc WP（1）自己出的题 | https://mp.weixin.qq.com/s/NsHtg5kf0pSh2qC2NAFBpQ | 1| 
 | 一己之见安全团队 | 这小子嘴硬 这小子嘴硬 | 2026的应届生们都怎么样了？ | https://mp.weixin.qq.com/s/L67zp7dTEs_NQm9ieYqI_g | 1| 
+| 专注安管平台 | Benny Ye Benny Ye | Gartner：2026年SIEM（安全信息与事态管理）市场分析 | https://mp.weixin.qq.com/s/EZBfiNVm5D4glYAHie_ODw | 1| 
 | 信安路漫漫 | 信安路漫漫 信安路漫漫 | 别只盯着 4624 了！黑客内网横向移动的致命痕迹，藏在这个被忽视的日志里 | https://mp.weixin.qq.com/s/QngWLmR_AfDBoKR8k67YKg | 1| 
 | 倬其安 | Hash先生 Hash先生 | 第5篇 检测引擎篇：特征+行为双引擎，搭建流量威胁检测体系 | https://mp.weixin.qq.com/s/BhxgQVBcuBtMJDC_fUzQbA | 1| 
 | 公安部网安局 |  | 净网专项行动 , 公安网安部门打掉4个提供非法支付结算的犯罪团伙,抓获犯罪嫌疑人43名 | https://mp.weixin.qq.com/s/awLUAKU_zsrapWSYH6Rlog | 1| 
@@ -52,6 +63,7 @@
 | 赛博生存指南 | Kevin Joensen Kevin Joensen | ARTEX，去黑你自己：我们如何在 ARTEX 里拿到 RCE | https://mp.weixin.qq.com/s/zQ8eylOsY62CjroLYzW5cg | 1| 
 | 阿肯的不惑之年 | 阿肯 阿肯 | AI时代企业安全如何从数字化走向人机协同，实现联防联控持续免疫 | https://mp.weixin.qq.com/s/ui_ezzq3XeBkbM17-KuYRw | 1| 
 | 高等精灵实验室 | 诺多 诺多 | AdGuard Home：全家上网的广告，在路由器那一级就拦住 | https://mp.weixin.qq.com/s/zNfpPzVwQjd5tdUXvUuSwA | 1| 
+| 黑鸟 | 黑鸟 黑鸟 | Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马 | https://mp.weixin.qq.com/s/F5RX8n4jsNPr_h9aUh6XIw | 1| 
 
 
 
