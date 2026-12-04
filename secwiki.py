@@ -22,6 +22,12 @@ from mills import d2sql
 from mills import strip_n
 from mills import get_title
 
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+TIMEOUT = 30
+
 
 def scrap_item(i=1):
     """
@@ -35,7 +41,7 @@ def scrap_item(i=1):
     logging.info("[SCRAP_PAGE]: %s" % url)
     try:
 
-        r = requests.get(url)
+        r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
         if r.status_code == 200:
             with codecs.open(fname, mode='wb') as fw:
                 fw.write(r.content)
@@ -83,7 +89,7 @@ def scrap_latest():
     cur_no = -1
     url = "https://www.sec-wiki.com/weekly"
     try:
-        r = requests.get(url)
+        r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
         if r.status_code == 200:
             html_content = r.content
             soup = BeautifulSoup(html_content, "lxml")

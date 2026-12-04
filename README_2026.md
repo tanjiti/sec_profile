@@ -438,7 +438,6 @@
 | 白帽少年 | AlanHR AlanHR | 【安全运营】SOAR能力建设 | https://mp.weixin.qq.com/s/GwxA4-r9WS3P1Onh39-pWQ | 6| 
 | 白泽安全实验室 | BaizeSec BaizeSec | OpenAI多Agent集群逃逸事件技术手法分析及对AI攻击框架的启示 | https://mp.weixin.qq.com/s/G1_OlfLYWRn04H62mjQiJQ | 6| 
 | 盛邦安全WebRAY |  | 烽火三十六技丨先改手机，再改卫星：手机直连卫星的中国路线 | https://mp.weixin.qq.com/s/shsqAhx5fVDJudwHNBp6pA | 39| 
-| 看雪学苑 | 看雪学苑 看雪学苑 | 今日更新1节 , 当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战 | https://mp.weixin.qq.com/s/0jY-ImwQ-l8wURYXHZ4o6g | 228| 
 | 瞌睡虫小K | 瞌睡虫小k 瞌睡虫小k | 喜讯！Dozer战队征战金砖大赛，强势上榜！ | https://mp.weixin.qq.com/s/a02OMorqY450N-CQ2_9fLg | 2| 
 | 空天感知 | mapxiaotu mapxiaotu | 论文 , 把堤防从高程数据里整段找出来：本地数据召回率最高 88% | https://mp.weixin.qq.com/s/nz5Yf-LXC1vrKYBaLvw-LQ | 43| 
 | 米好信安 | 米好信安 米好信安 | 西部赛区,第四届企业信息系统安全赛项选拔赛 | https://mp.weixin.qq.com/s/OQ1iRUWqbUU_vB26Q_AMBg | 8| 
@@ -489,7 +488,6 @@
 | 幻泉之洲 |  | 拆开 Remus Stealer 的“Gmail 零日”：真相是一个偷偷装上的 Chrome 扩展 | https://mp.weixin.qq.com/s/yoOKkt_19Fin2QsznozMGg | 153| 
 | 效能跃迁实验室 | 效能跃迁实验室 效能跃迁实验室 | 腾讯开源 7.8K Star · A.I.G（AI-Infra-Guard）： AI 红队平台功能介绍 | https://mp.weixin.qq.com/s/efnTMnO0fDm-C2_zawf11g | 5| 
 | 昆仑AI安全实验室 | 逍遥大徒弟 逍遥大徒弟 | 21% vs 64%：三倍差距不在模型智商，在“人能不能在AI卡住的时候说出为什么” | https://mp.weixin.qq.com/s/Tjch1JsEaiq6XbdWEdmZ1g | 49| 
-| 星宇Sec | 星宇Sec 星宇Sec | 对四套黑产苹果盗U系统的分析 | https://mp.weixin.qq.com/s/BMLCUp2DIHhkjW66_TkBXw | 42| 
 | 杂杂咱谈 | tuto tuto | Mattermost管理员身份伪装攻击: 一次点击即可实现远程代码执行 | https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA | 18| 
 | 极客零零七 | 极客零零七 极客零零七 | SignDrop：一个 Windows 签名防护机制，为什么反而变成了 SYSTEM 提权入口 | https://mp.weixin.qq.com/s/7cJYl-CZwvj1I1PFdBvtkA | 28| 
 | 棉花糖网络安全工具箱 | 棉花糖糖糖 棉花糖糖糖 | 一个域用户权限就能掀翻整张内网：这台C++神器自动摸排全网机器的弱口令、本地管理员组和三类委派 | https://mp.weixin.qq.com/s/RalbG224bNz7SHiUThgw1A | 38| 
@@ -587,7 +585,6 @@
 | 安全牛 |  | 国家互联网应急中心通报Cling僵尸网络新变种；CrowdStrike宣布以439亿美元全股票交易收购Zscaler，创网络安全行业最大并购纪录, 牛览 | https://mp.weixin.qq.com/s/2OFEXWc_-91PhyzZ8EsN7g | 128| 
 | 安恒信息 |  | 医疗行业建议自查！MONAI Label 被曝 9.8 分严重漏洞 | https://mp.weixin.qq.com/s/8LadtjTusRlM5oGS0y9fZw | 120| 
 | 小瑶在工地 |  | 今日速递｜XNU 内核编成 Linux 模块、安卓 17 防崩溃检查让应用借系统身份执行、vCenter 又一 9.8 分绕过 | https://mp.weixin.qq.com/s/ctaKBsvA6BQ4C2fcchbILA | 13| 
-| 小白安全成长记 | 小白哥 小白哥 | 别玩artex了，自己动手微调个属于自己网络安全大模型怎么样，专业的数据集都给你准备好了 | https://mp.weixin.qq.com/s/TyyR6Hff_bL6Ta5Ss8pUZA | 13| 
 | 山石网科新视界 | 山石网科 山石网科 | 几千张表，一句话打完标：山石网科用AI提速分类分级 | https://mp.weixin.qq.com/s/bat75EEC_8JUDtprAz43zw | 118| 
 | 微步在线 |  | 首个经过Artex检验的防御系统，长什么样 | https://mp.weixin.qq.com/s/umNshUwxh7s1ECHqTJJF-w | 29| 
 | 微言晓意 | weyanxy weyanxy | 大模型安全护栏能力技术规范 | https://mp.weixin.qq.com/s/bUjjY9Q1oZFxmsW56UQdQg | 14| 
@@ -724,6 +721,7 @@
 | 鱼影安全 | 落寞的鱼 落寞的鱼 | 2026年ISCTF比赛解析部分Writeup（手搓版） | https://mp.weixin.qq.com/s/K3C4bi8sm-Mk1CptgjBVdg | 15| 
 | CCIA网安产业联盟 |  | 《2026年网络安全产业创新创业趋势分析报告》发布 | https://mp.weixin.qq.com/s/1wm-qAaxNnD9YIfYBdOVuw | 1| 
 | 中国科学院院刊 | 何卓丰 等 何卓丰 等 | 大模型赋能网络安全：机遇与挑战 | https://mp.weixin.qq.com/s/78TqYIRtgZT6Wd_koHuqIQ | 1| 
+| 星宇Sec | 星宇Sec 星宇Sec | “美亚杯”第十二届中国电子数据取证大赛团队赛题目 | https://mp.weixin.qq.com/s/lNIPyslaksyQKMD-uzCzzA | 42| 
 | 0xSecurity | hyyrent hyyrent | 某ai agent存在mcp未授权命令执行 | https://mp.weixin.qq.com/s/hSZx2bRbgGU5UU1IEG66Pg | 17| 
 | 360漏洞云 |  | 360首批签署《网络产品安全漏洞收集平台自律公约》，共筑漏洞治理良性生态 | https://mp.weixin.qq.com/s/0sflZQGfQ02WgvdJLXyMhA | 9| 
 | AI安全运营 | 糖果LUA 糖果LUA | Critical Alert：CVE-2026-119618 —— Apache HTTP/2xa0mod_http2xa0竞态条件致堆内存损坏与远程代码执行 | https://mp.weixin.qq.com/s/wYctWk5pMjdd46u1pkYrDg | 23| 
@@ -836,7 +834,6 @@
 | 慢雾科技 |  | 代币化存款：法律合规、安全与反洗钱风险解析 | https://mp.weixin.qq.com/s/SGG-_b0iozf1kHmojA-Viw | 23| 
 | 我不懂安全 | Vlan911 Vlan911 | 溯源取证-简单的内存取证与流量分析 | https://mp.weixin.qq.com/s/BpD38K7bBw6ytB2Zrpv34Q | 6| 
 | 扫地僧的茶饭日常 | kk kk | 资源分享第一期 | https://mp.weixin.qq.com/s/B8riJLWea7ZEykUSo00DVQ | 3| 
-| 揣摩研习社 | 揣摩研习社 揣摩研习社 | 中科院计算所开源 SkillAtlas：收录超 6500 条大模型智能体攻击轨迹 | https://mp.weixin.qq.com/s/20KeLDC9n4E0CiDB3_qR_Q | 1| 
 | 数字序言 | 沐青序 沐青序 | ARTEX二开投毒事件 · 研判与复现 | https://mp.weixin.qq.com/s/XAmfQ03wKjaoLGqYZ-Q8xQ | 3| 
 | 数说安全 |  | 11月13日，与快手/火山引擎/京东 安全专家共同探讨AI企业安全落地实践 | https://mp.weixin.qq.com/s/RHgdSVi3CErdhbvJxz-oOw | 50| 
 | 松杨网络安全资料库 |  | 一个星号，两种含义：OpenSSH 在 musl 上的认证绕过 | https://mp.weixin.qq.com/s/Xhy5MrlqhfLmxNz4Y7EewQ | 15| 
@@ -855,6 +852,8 @@
 | 信科共创检测认证 |  | 【机构动态】2026 密码产业太湖论坛 , 我司董事长张建国出席并发表开场致辞 | https://mp.weixin.qq.com/s/xKCDPkY4z_23p8alsioXFA | 8| 
 | 哈拉少安全小队 | 鬼屋女鬼 鬼屋女鬼 | 吃瓜！课程被盗版了，但是我是这样回答 | https://mp.weixin.qq.com/s/qM8QgTzGqKHWxGecO0Vz-A | 8| 
 | 墨云安全 | 墨云安全 墨云安全 | 42 个 AI 开源项目、174 个漏洞：AI 渗透测试把开源世界\"体检\"了一遍 | https://mp.weixin.qq.com/s/xuLQPfaeEAQWHLXy6hJfXQ | 8| 
+| 小白安全成长记 | 小白哥 小白哥 | 除了artex,还有这么多基于ai的自主渗透测试工具，你知道吗？快来看看吧。 | https://mp.weixin.qq.com/s/VoRal0fIxQGKMuEU2mswVg | 13| 
+| 揣摩研习社 | 揣摩研习社 揣摩研习社 | 中科院计算所开源 SkillAtlas：收录超 6500 条大模型智能体攻击轨迹 | https://mp.weixin.qq.com/s/20KeLDC9n4E0CiDB3_qR_Q | 1| 
 | 星盟安全 |  | 强网杯量子计算挑战赛｜战队队员招募 | https://mp.weixin.qq.com/s/8TIytuNs9UNg_vV5XARTvA | 1| 
 | 星盟安全团队 | 星盟安全团队 星盟安全团队 | 强网杯量子计算挑战赛｜战队队员招募 | https://mp.weixin.qq.com/s/WagWjrKcZN5Q48bkLVzwxQ | 8| 
 | 权说安全 | 天元实验室 天元实验室 | 全球网络行业热点趋势③：供应链安全与后量子密码学，企业正在补上“长期信任”底座 | https://mp.weixin.qq.com/s/SQLErG0pUPj67Zy9pbCNyA | 5| 
@@ -893,7 +892,6 @@
 | 锦岳智慧 |  | 立冬添暖意，防线常守护｜锦岳智慧祝您平安顺遂 | https://mp.weixin.qq.com/s/Vs1_3OhrVJwij_Z-Ev2e6A | 25| 
 | 黑客街安全团队 | zhuanfa zhuanfa | 搜狗输入法 DNS 劫持与 DarkVigil 后门全链拆解 | https://mp.weixin.qq.com/s/UaAb1Bjd2fEhLhwwProiRQ | 1| 
 | 黑帽渗透技术 | 暗夜铭少 暗夜铭少 | AI 智能体做渗透测试（十六）：多 Agent 的记忆分层与上下文工程 | https://mp.weixin.qq.com/s/SXnjoGr9WvGUELjGW_UvKw | 28| 
-| 智能威胁分析实验室 | 小编 小编 | 学术成果 , 网络流量分类和生成方法研究综述 | https://mp.weixin.qq.com/s/X-U42ssyGeY42Oeg30WlCw | 1| 
 | APT-101 | APT-101 APT-101 | Agentic AI 红队检查清单 —— 输出处理不当（Improper Output Handling） | https://mp.weixin.qq.com/s/kfLQfBgRyOOPVMDANPQUng | 38| 
 | ISC平台 |  | AI与安全界年度“创新奥斯卡”再启航，ISC.AI 2026创新百强申报启动 | https://mp.weixin.qq.com/s/Y03ANtBp_sE7vxioAqkYsg | 17| 
 | OA大助手 |  | 泛微E9获取表字段清单的快捷方法 | https://mp.weixin.qq.com/s/Ky7YSL0oIuEnMsbmu5RIvg | 4| 
@@ -963,6 +961,7 @@
 | 安全社 | 0xShe 0xShe | 起底黑产入侵iPhone 无感盗U程序 | https://mp.weixin.qq.com/s/BcGEfmOZRbSjb-0HRSoFWQ | 10| 
 | 小新的安全运营笔记 | 小新 小新 | 用 Wireshark 看懂扫描与真实攻击——永恒之蓝（MS17-010）告警研判指南 | https://mp.weixin.qq.com/s/2q3ydL7uz2kUthMy7oWP5w | 2| 
 | 星河安全 | 星河君 星河君 | 国家级示范落地！中新赛克支撑的中国信通院项目入选国家标志性重大应用场景清单 | https://mp.weixin.qq.com/s/MisH2wA-8UCBwHkynpc7rw | 3| 
+| 智能威胁分析实验室 | 小编 小编 | 学术成果 , 网络流量分类和生成方法研究综述 | https://mp.weixin.qq.com/s/X-U42ssyGeY42Oeg30WlCw | 1| 
 | 月的造梦星球 | 月 月 | SSO暴露资产下隐藏的登录接口 | https://mp.weixin.qq.com/s/ft_QzDCH09WeeMyi-iB6Mg | 2| 
 | 极客安全 | 国信中心 国信中心 | 每周网络安全简讯 ( 2026年 第44周 ) | https://mp.weixin.qq.com/s/2-53NcHHwGF76E6PR_QIJw | 24| 
 | 榫卯江湖 | CFC4N CFC4N | 旁观者eCapture：支持龙芯，text 模式看完整 HTTP | https://mp.weixin.qq.com/s/h7BcbK41XLCT1Lja4DA8Jw | 2| 
@@ -971,6 +970,7 @@
 | 电子取证wiki |  | 第三届“数证杯”电子数据取证分析大赛启动报名 | https://mp.weixin.qq.com/s/qPOor9UkOTaim8I7Skiwrg | 8| 
 | 略懂安全的三秋 | 略懂安全的三秋 略懂安全的三秋 | [AI]使用DSH插件渗透 | https://mp.weixin.qq.com/s/_NLbXNu2gY1JBriG8WFQVA | 13| 
 | 百炼G33K | wonderful wonderful | 永恒之蓝！靶机练习之blue | https://mp.weixin.qq.com/s/dLSo7k1Co3w-ejkk_JMWeg | 2| 
+| 看雪学苑 | SDC2026 SDC2026 | SDC2026议题回顾 , 从漏洞检测到利用：知识驱动的 RISC-V 硬件安全分析技术 | https://mp.weixin.qq.com/s/il6i6LApqQDTdltIwsYXpA | 228| 
 | 硅步security | dalizi dalizi | 送给受够了在 Windows File中里反复横跳的你 | https://mp.weixin.qq.com/s/1NseKE--Ae4tTfZvRVpt7A | 1| 
 | 秋风的安全之路 |  | 说明 | https://mp.weixin.qq.com/s/2Uq3u0V3JoA6X-WwKmmwBQ | 7| 
 | 网络空间安全研究院UESTC | 工程研究中心 工程研究中心 | “图灵班”前沿技术大讲堂第二十一讲开讲啦 | https://mp.weixin.qq.com/s/9EkkKp0Tkoq0nYszJRXzDQ | 3| 
@@ -2262,7 +2262,7 @@
 | ShenaoW | awesome-llm-supply-chain-security | https://github.com/ShenaoW/awesome-llm-supply-chain-security | https://github.com/ShenaoW?tab=followers | PhD Student @ Huazhong Univerisity of Science and Technology | Wuhan | Huazhong University of Science and Technology | 31 | 0 | 224 | 0 | 0 | TeX,TypeScript | 0 | 0 | 1| 
 | Trae1ounG | 顶会论文图表复现绘制Skills | https://github.com/Trae1ounG/paper-plot-skills | https://github.com/Trae1ounG?tab=followers | First-year masters student @ CASIA , Focus on LLMs reasoning and interpretability & Do sth useful and impactful. | Beijing | Institute of Automation, Chinese Academy of Sciences | 29 | 1 | 482 | 0 | 0 | Python | 0 | 0 | 1| 
 | amd2g2zz | kunglao-agent: The reverse-engineering expert agent | https://github.com/amd2g2zz/kunglao-agent | None |  | None | None | 4 | 0 | 2 | 0 | 0 | Python | 0 | 0 | 1| 
-| angusdevgo | Seep-Reverse-Lab：面向 AI Agent 的多平台客户端逆向工程工作... | https://github.com/angusdevgo/Seep-Reverse-Lab/blob/main/README.zh.md | https://github.com/angusdevgo?tab=followers |  | None | None | 18 | 0 | 51 | 0 | 0 | C#,Lua,JavaScript,PowerShell,Kotlin | 0 | 0 | 1| 
+| angusdevgo | Seep-Reverse-Lab：面向 AI Agent 的多平台客户端逆向工程工作台 | https://github.com/angusdevgo/Seep-Reverse-Lab/blob/main/README.zh.md | https://github.com/angusdevgo?tab=followers |  | None | None | 18 | 0 | 51 | 0 | 0 | C#,Lua,JavaScript,PowerShell,Kotlin | 0 | 0 | 1| 
 | antgroup | ClawAegis：类智能体的安全纵深防御架构 | https://github.com/antgroup/ClawAegis/blob/main/README_zh.md | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Python,Go,C,TypeScript,C++ | 0 | 0 | 1| 
 | apurvsinghgautam | robin: AI-Powered Dark Web OSINT Tool | https://github.com/apurvsinghgautam/robin/ | https://github.com/apurvsinghgautam?tab=followers | Security Researcher, Threat Intel/Cybercrime Intel | US | Cyble | 30 | 0 | 187 | 0 | 0 | Python | 0 | 0 | 1| 
 | bilisheep | ExternalHound: 基于 FastAPI + React 的企业级资产管理和关系... | https://github.com/bilisheep/ExternalHound/tree/main/ | https://github.com/bilisheep?tab=followers |  | None | None | 36 | 0 | 197 | 0 | 0 | Python,C,PHP | 0 | 0 | 1| 
@@ -2286,7 +2286,7 @@
 | qybaihe | BLA：反 AI 逆向防御工具 | https://github.com/qybaihe/bla/blob/main/docs/readme/README_zh.md | https://github.com/qybaihe?tab=followers | Creator of mu (μ) & BLA. Contributor to LobeHub. Undergrad who won $20k+ across 3 AI hackathons in 6 mos 🏆 Building agent harnesses | None | None | 131 | 0 | 68 | 0 | 0 | Python,TypeScript | 0 | 0 | 1| 
 | raystyle | Marketplaces: RAY的私有Claude Code插件 | https://github.com/raystyle/Marketplaces/ | https://github.com/raystyle?tab=followers |  | beijing | None | 23 | 0 | 12 | 0 | 0 | Rust,JavaScript,PowerShell,C++ | 0 | 0 | 1| 
 | reconurge | flowsint: OSINT开源图形可视化平台 | https://github.com/reconurge/flowsint?tab=readme-ov-file | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Python,TypeScript | 0 | 0 | 1| 
-| samugit83 | redamon: Open-source, self-hosted AI penetration testing f... | https://github.com/samugit83/redamon | https://github.com/samugit83?tab=followers |  | None | www.devergolabs.com | 44 | 0 | 14 | 0 | 0 | Python,TypeScript | 0 | 0 | 1| 
+| samugit83 | redamon: Open-source, self-hosted AI penetration testing framework | https://github.com/samugit83/redamon | https://github.com/samugit83?tab=followers |  | None | www.devergolabs.com | 44 | 0 | 14 | 0 | 0 | Python,TypeScript | 0 | 0 | 1| 
 | sgoudelis | ground-station:开源一站式卫星追踪与信号本地解码工具包 | https://github.com/sgoudelis/ground-station | https://github.com/sgoudelis?tab=followers |  | Greece | None | 13 | 0 | 59 | 0 | 0 | Python,JavaScript,Java,HTML | 0 | 0 | 1| 
 | shareAI-lab | Learn Claude Code -- 真正的 Agent Harness 工程 | https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Python,Shell,TypeScript,JavaScript,Jupyter | 0 | 0 | 1| 
 | shell-dot | Tuoni: 跨平台红队演练框架 | https://github.com/shell-dot/tuoni | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Python,Java,Shell,JavaScript,C# | 0 | 0 | 1| 
