@@ -30,8 +30,8 @@ def scraw(proxy=None):
     print("scraw book")
     g = GetNewBook()
     g.scaw(proxy=proxy)
-    print("scraw doonsec")
-    doonsec_scraw(so, proxy=None, delta=10)
+    #print("scraw doonsec")
+    #doonsec_scraw(so, proxy=None, delta=10)
 
 
 
