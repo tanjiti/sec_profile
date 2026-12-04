@@ -79,11 +79,13 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-03 20:23:33 | English | Building Agentic AI Systems | unknown | https://www.wowebook.org/building-agentic-ai-systems-apress/ | unknown| 
+| 2026-12-03 19:58:41 | English | Mastering Quantitative Finance with Python and QuantLib | unknown | https://www.wowebook.org/mastering-quantitative-finance-with-python-and-quantlib/ | unknown| 
 | 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
 | 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
 | 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
-| 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
 | 2026-12-01 08:47:05 | English | Claude Playbook for Non-Tech Professionals | unknown | https://www.wowebook.org/claude-playbook-for-non-tech-professionals/ | unknown| 
+| 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
 | 2026-11-28 15:04:01 | English | Learn Claude AI by Building 9 Projects | unknown | https://www.wowebook.org/learn-claude-ai-by-building-9-projects/ | unknown| 
 | 2026-11-28 14:32:42 | English | Practical Brain-Computer Interfaces with AI | unknown | https://www.wowebook.org/practical-brain-computer-interfaces-with-ai/ | unknown| 
 | 2026-11-28 14:12:02 | English | AI for Engineering Leaders | unknown | https://www.wowebook.org/ai-for-engineering-leaders/ | unknown| 
@@ -1714,6 +1716,7 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| 安全行者老霍 | GTIG GTIG | Google Threat Intelligence：AI威胁态势更新报告 | https://mp.weixin.qq.com/s/J0uGvlOGJ-aaK6dSESKjoQ | 41| 
 | AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 15| 
 | GSDK安全团队 | GSDK GSDK | AI 渗透测试平台 - CyberStrikeAI | https://mp.weixin.qq.com/s/t4JrvyPlg3nMxqDSvbDZOg | 133| 
 | IoT物联网技术 | ~ ~ | 免费开源，基于 React、Three.js 与 Blender MCP医院 3D 数字孪生可视化大屏，空间导航、楼层拆解、门诊急诊资源联动 | https://mp.weixin.qq.com/s/ss3JwcnkmC-erA8Sd7Z9SA | 275| 
@@ -1860,7 +1863,6 @@
 | 像梦又似花 | 小编 小编 | 解决方法:AI自动化代理攻击面临的 7 种常见攻击方式，以及如何阻止这些攻击 | https://mp.weixin.qq.com/s/VsKlWzymPUBXixoPMfXeRA | 46| 
 | 凌日网络与信息安全团队LapR1skT | LapR1skT LapR1skT | PWN狗小记——第四届“山城杯” | https://mp.weixin.qq.com/s/xJ6XOPtuqgqbWu-Jb7V8_w | 10| 
 | 安全学习那些事儿 |  | 美国大学理事会系统遭黑客入侵 部分用户账号信息泄露 | https://mp.weixin.qq.com/s/pFfRU3I3RvVHRP2KwUY1yQ | 786| 
-| 安全行者老霍 | Helpnetsecurity Helpnetsecurity | AI 在渗透测试中的使用调查 | https://mp.weixin.qq.com/s/r0eUUDXG_FNzOrA2wYd3Ow | 40| 
 | 小安伴你行 | 小安伴你行 小安伴你行 | 攻防不对称的解决思考（系列七） | https://mp.weixin.qq.com/s/cYaYSIPNNP_PemzWdorBhQ | 20| 
 | 幻泉之洲 |  | 拆开 Remus Stealer 的“Gmail 零日”：真相是一个偷偷装上的 Chrome 扩展 | https://mp.weixin.qq.com/s/yoOKkt_19Fin2QsznozMGg | 158| 
 | 效能跃迁实验室 | 效能跃迁实验室 效能跃迁实验室 | 腾讯开源 7.8K Star · A.I.G（AI-Infra-Guard）： AI 红队平台功能介绍 | https://mp.weixin.qq.com/s/efnTMnO0fDm-C2_zawf11g | 5| 

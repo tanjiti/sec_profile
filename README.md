@@ -14,16 +14,19 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-03 20:23:33 | English | Building Agentic AI Systems | unknown | https://www.wowebook.org/building-agentic-ai-systems-apress/ | unknown| 
+| 2026-12-03 19:58:41 | English | Mastering Quantitative Finance with Python and QuantLib | unknown | https://www.wowebook.org/mastering-quantitative-finance-with-python-and-quantlib/ | unknown| 
 | 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
 | 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
 | 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
-| 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
 | 2026-12-01 08:47:05 | English | Claude Playbook for Non-Tech Professionals | unknown | https://www.wowebook.org/claude-playbook-for-non-tech-professionals/ | unknown| 
+| 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
 
 
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| 安全行者老霍 | GTIG GTIG | Google Threat Intelligence：AI威胁态势更新报告 | https://mp.weixin.qq.com/s/J0uGvlOGJ-aaK6dSESKjoQ | 1| 
 | AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 2| 
 | GSDK安全团队 | GSDK GSDK | AI 渗透测试平台 - CyberStrikeAI | https://mp.weixin.qq.com/s/t4JrvyPlg3nMxqDSvbDZOg | 1| 
 | IoT物联网技术 | ~ ~ | 免费开源，基于 React、Three.js 与 Blender MCP医院 3D 数字孪生可视化大屏，空间导航、楼层拆解、门诊急诊资源联动 | https://mp.weixin.qq.com/s/ss3JwcnkmC-erA8Sd7Z9SA | 1| 
