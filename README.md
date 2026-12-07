@@ -14,11 +14,14 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
-| 2026-12-03 20:23:33 | English | Building Agentic AI Systems | unknown | https://www.wowebook.org/building-agentic-ai-systems-apress/ | unknown| 
-| 2026-12-03 19:58:41 | English | Mastering Quantitative Finance with Python and QuantLib | unknown | https://www.wowebook.org/mastering-quantitative-finance-with-python-and-quantlib/ | unknown| 
+| 2026-12-06 18:24:42 | English | Open Lakehouses for BI to AI with Apache Hudi | unknown | https://www.wowebook.org/open-lakehouses-for-bi-to-ai-with-apache-hudi/ | unknown| 
+| 2026-12-06 18:06:32 | English | Monitoring and Maintaining GenAI Systems | unknown | https://www.wowebook.org/monitoring-and-maintaining-genai-systems/ | unknown| 
+| 2026-12-06 00:47:31 | English | Semantic Reliability Engineering for the Agentic Enterprise | unknown | https://www.wowebook.org/semantic-reliability-engineering-for-the-agentic-enterprise/ | unknown| 
 | 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
 | 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
 | 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
+| 2026-12-03 20:23:33 | English | Building Agentic AI Systems | unknown | https://www.wowebook.org/building-agentic-ai-systems-apress/ | unknown| 
+| 2026-12-03 19:58:41 | English | Mastering Quantitative Finance with Python and QuantLib | unknown | https://www.wowebook.org/mastering-quantitative-finance-with-python-and-quantlib/ | unknown| 
 | 2026-12-01 08:47:05 | English | Claude Playbook for Non-Tech Professionals | unknown | https://www.wowebook.org/claude-playbook-for-non-tech-professionals/ | unknown| 
 | 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
 
@@ -26,6 +29,7 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| OnePanda-Sec | onepanda onepanda | 第十届强网杯网络安全大赛 WriteUp | https://mp.weixin.qq.com/s/mBugvetDOK4UPNaATsN05A | 1| 
 | 安全行者老霍 | GTIG GTIG | Google Threat Intelligence：AI威胁态势更新报告 | https://mp.weixin.qq.com/s/J0uGvlOGJ-aaK6dSESKjoQ | 1| 
 | AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 2| 
 | GSDK安全团队 | GSDK GSDK | AI 渗透测试平台 - CyberStrikeAI | https://mp.weixin.qq.com/s/t4JrvyPlg3nMxqDSvbDZOg | 1| 
@@ -67,6 +71,12 @@
 | 阿肯的不惑之年 | 阿肯 阿肯 | AI时代企业安全如何从数字化走向人机协同，实现联防联控持续免疫 | https://mp.weixin.qq.com/s/ui_ezzq3XeBkbM17-KuYRw | 1| 
 | 高等精灵实验室 | 诺多 诺多 | AdGuard Home：全家上网的广告，在路由器那一级就拦住 | https://mp.weixin.qq.com/s/zNfpPzVwQjd5tdUXvUuSwA | 1| 
 | 黑鸟 | 黑鸟 黑鸟 | Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马 | https://mp.weixin.qq.com/s/F5RX8n4jsNPr_h9aUh6XIw | 1| 
+
+
+# 私人github账号 推荐
+| github_id | title | url | p_url | p_profile | p_loc | p_company | p_repositories | p_projects | p_stars | p_followers | p_following | repo_lang | repo_star | repo_forks | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| 
+| knot07 | AegisOps: AI 安全运营工作台 | https://github.com/knot07/AegisOps | https://github.com/knot07?tab=followers |  | None | None | 1 | 0 | 1 | 0 | 0 | Python | 0 | 0 | 1| 
 
 
 

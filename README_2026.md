@@ -22,17 +22,19 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
-| 2026-12-03 20:23:33 | English | Building Agentic AI Systems | unknown | https://www.wowebook.org/building-agentic-ai-systems-apress/ | unknown| 
-| 2026-12-03 19:58:41 | English | Mastering Quantitative Finance with Python and QuantLib | unknown | https://www.wowebook.org/mastering-quantitative-finance-with-python-and-quantlib/ | unknown| 
+| 2026-12-06 18:24:42 | English | Open Lakehouses for BI to AI with Apache Hudi | unknown | https://www.wowebook.org/open-lakehouses-for-bi-to-ai-with-apache-hudi/ | unknown| 
+| 2026-12-06 18:06:32 | English | Monitoring and Maintaining GenAI Systems | unknown | https://www.wowebook.org/monitoring-and-maintaining-genai-systems/ | unknown| 
+| 2026-12-06 00:47:31 | English | Semantic Reliability Engineering for the Agentic Enterprise | unknown | https://www.wowebook.org/semantic-reliability-engineering-for-the-agentic-enterprise/ | unknown| 
 | 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
 | 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
 | 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
+| 2026-12-03 20:23:33 | English | Building Agentic AI Systems | unknown | https://www.wowebook.org/building-agentic-ai-systems-apress/ | unknown| 
+| 2026-12-03 19:58:41 | English | Mastering Quantitative Finance with Python and QuantLib | unknown | https://www.wowebook.org/mastering-quantitative-finance-with-python-and-quantlib/ | unknown| 
 | 2026-12-01 08:47:05 | English | Claude Playbook for Non-Tech Professionals | unknown | https://www.wowebook.org/claude-playbook-for-non-tech-professionals/ | unknown| 
 | 2026-12-01 20:06:40 | English | Hacking AI | unknown | https://www.wowebook.org/hacking-ai/ | unknown| 
 | 2026-11-28 15:04:01 | English | Learn Claude AI by Building 9 Projects | unknown | https://www.wowebook.org/learn-claude-ai-by-building-9-projects/ | unknown| 
 | 2026-11-28 14:32:42 | English | Practical Brain-Computer Interfaces with AI | unknown | https://www.wowebook.org/practical-brain-computer-interfaces-with-ai/ | unknown| 
 | 2026-11-28 14:12:02 | English | AI for Engineering Leaders | unknown | https://www.wowebook.org/ai-for-engineering-leaders/ | unknown| 
-| 2026-11-28 13:47:31 | English | Semantic Reliability Engineering for the Agentic Enterprise | unknown | https://www.wowebook.org/semantic-reliability-engineering-for-the-agentic-enterprise/ | unknown| 
 | 2026-11-28 13:32:18 | English | Practical LLMs for Healthcare | unknown | https://www.wowebook.org/practical-llms-for-healthcare/ | unknown| 
 | 2026-11-28 12:25:28 | English | Build Event Driven Systems with Microsoft AI | unknown | https://www.wowebook.org/build-event-driven-systems-with-microsoft-ai/ | unknown| 
 | 2026-11-26 08:15:45 | English | Forward Deployed AI Engineering | unknown | https://www.wowebook.org/forward-deployed-ai-engineering/ | unknown| 
@@ -338,6 +340,7 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| OnePanda-Sec | onepanda onepanda | 第十届强网杯网络安全大赛 WriteUp | https://mp.weixin.qq.com/s/mBugvetDOK4UPNaATsN05A | 21| 
 | 安全行者老霍 | GTIG GTIG | Google Threat Intelligence：AI威胁态势更新报告 | https://mp.weixin.qq.com/s/J0uGvlOGJ-aaK6dSESKjoQ | 18| 
 | AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 15| 
 | GSDK安全团队 | GSDK GSDK | AI 渗透测试平台 - CyberStrikeAI | https://mp.weixin.qq.com/s/t4JrvyPlg3nMxqDSvbDZOg | 21| 
@@ -773,7 +776,6 @@
 | Hx0战队 |  | 仅此 24 小时｜鹰眼 78 元买断永久 PRO，数据卫士 19.9 元终身 VIP | https://mp.weixin.qq.com/s/tnrfKD1XuC16QyJvq-R7bQ | 12| 
 | ITPAPA | ITPAPA ITPAPA | 中国 Token 工厂现状与竞争格局分析 | https://mp.weixin.qq.com/s/2zTYzo3P8JXoHoiPOdZRMQ | 13| 
 | KK安全说 | 破天KK 破天KK | 2026年10月网络安全复盘：AI没有黑掉互联网，但真正的风险藏在这5个细节里 | https://mp.weixin.qq.com/s/q5uPNiolTjFJ1zFfnuDA0g | 24| 
-| OnePanda-Sec | 人生导师 人生导师 | 阿里 sgmian 签名命令分析 70102 之 VMP 分析 | https://mp.weixin.qq.com/s/9o8l5VGbUE4MlolLsimNtQ | 20| 
 | VEDA卫达信息 | 动态防御先行者 动态防御先行者 | 欧洲冷链事件警示：守住工控安全防线 | https://mp.weixin.qq.com/s/jb-jshv08UfxkP29w0v-Pg | 12| 
 | 不秃头的安全 |  | AgenticPenTest v1.0 正式开放：Agent 协作渗透测试工作台 | https://mp.weixin.qq.com/s/kXPi-tqhCqkBjfFLmwZ1QQ | 14| 
 | 中泊研安全应急响应中心 | 中泊研团队 中泊研团队 | AI 提效有红线：如何平衡效率与商业秘密保护 | https://mp.weixin.qq.com/s/RRRIeM1WB4vL4Oyv4HdKCw | 6| 
@@ -2274,6 +2276,7 @@
 | jacobdjwilson | Annual Security Reports 年度安全报告 | https://github.com/jacobdjwilson/awesome-annual-security-reports/tree/main/Annual%20Security%20Reports | https://github.com/jacobdjwilson?tab=followers |  | Motor City Michigan | None | 12 | 0 | 20 | 0 | 0 | Shell,PHP | 0 | 0 | 1| 
 | jar-analyzer | Jar Analyzer - 一个 JAR 包 GUI 分析工具 | https://github.com/jar-analyzer/jar-analyzer | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Java | 0 | 0 | 1| 
 | jd-opensource | JoySafety: 大模型安全框架 | https://github.com/jd-opensource/JoySafety | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Python,Vue,Java,CSS,C++ | 0 | 0 | 1| 
+| knot07 | AegisOps: AI 安全运营工作台 | https://github.com/knot07/AegisOps | https://github.com/knot07?tab=followers |  | None | None | 1 | 0 | 1 | 0 | 0 | Python | 0 | 0 | 1| 
 | likaia | nginxpulse: 轻量级 Nginx 访问日志分析与可视化面板 | https://github.com/likaia/nginxpulse | https://github.com/likaia?tab=followers | A front-end development engineer WeChat: Baymax-kt | Guang Zhou | need a job | 69 | 0 | 223 | 0 | 0 | TypeScript,Go,Vue | 0 | 0 | 1| 
 | lkimuk | ReArk：移动应用的桌面逆向与 AI 辅助分析工具 | https://github.com/lkimuk/ReArk/blob/main/README.zh-CN.md | https://github.com/lkimuk?tab=followers | C++ developer, reverse engineer, author of C++ Generative Metaprogramming and creator of CppMore. | None | CppMore | 38 | 0 | 6 | 0 | 0 | C++ | 0 | 0 | 1| 
 | lupingQAQ | JGD：面向 Java 反序列化 Gadget Chain 的自主挖掘 Agent | https://github.com/lupingQAQ/JGD/blob/main/README.zh-CN.md | https://github.com/lupingQAQ?tab=followers | Giant Monster | 別の世界 | 真実の不均衡株式会社 | 8 | 0 | 4000 | 0 | 0 | Python,C# | 0 | 0 | 1| 
