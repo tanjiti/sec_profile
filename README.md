@@ -29,6 +29,8 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| AI安全社 | AI安全社 AI安全社 | 解读CyberGym、ExploitGym、CyberGym-E2E、CyberBinGym等7种网络安全测评框架 | https://mp.weixin.qq.com/s/e8XB1HQkUYOnds39fk7DJw | 1| 
+| 星宇Sec | 星宇Sec 星宇Sec | 2026黑灰产技术检测与反制总决赛-通信网络黑灰产治理与检测赛道WriteUp | https://mp.weixin.qq.com/s/xnhAPgvHzs676Cc7rtNP2Q | 1| 
 | OnePanda-Sec | onepanda onepanda | 第十届强网杯网络安全大赛 WriteUp | https://mp.weixin.qq.com/s/mBugvetDOK4UPNaATsN05A | 1| 
 | 安全行者老霍 | GTIG GTIG | Google Threat Intelligence：AI威胁态势更新报告 | https://mp.weixin.qq.com/s/J0uGvlOGJ-aaK6dSESKjoQ | 1| 
 | AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 2| 
@@ -76,6 +78,7 @@
 # 私人github账号 推荐
 | github_id | title | url | p_url | p_profile | p_loc | p_company | p_repositories | p_projects | p_stars | p_followers | p_following | repo_lang | repo_star | repo_forks | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| 
+| ThreatDefence | agentic-attack-detections: Detection rules and IOCs for AI... | https://github.com/ThreatDefence/agentic-attack-detections | None | None | None | None | 0 | 0 | 0 | 0 | 0 | None | 0 | 0 | 1| 
 | knot07 | AegisOps: AI 安全运营工作台 | https://github.com/knot07/AegisOps | https://github.com/knot07?tab=followers |  | None | None | 1 | 0 | 1 | 0 | 0 | Python | 0 | 0 | 1| 
 
 

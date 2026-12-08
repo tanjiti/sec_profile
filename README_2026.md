@@ -340,6 +340,8 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| AI安全社 | AI安全社 AI安全社 | 解读CyberGym、ExploitGym、CyberGym-E2E、CyberBinGym等7种网络安全测评框架 | https://mp.weixin.qq.com/s/e8XB1HQkUYOnds39fk7DJw | 2| 
+| 星宇Sec | 星宇Sec 星宇Sec | 2026黑灰产技术检测与反制总决赛-通信网络黑灰产治理与检测赛道WriteUp | https://mp.weixin.qq.com/s/xnhAPgvHzs676Cc7rtNP2Q | 43| 
 | OnePanda-Sec | onepanda onepanda | 第十届强网杯网络安全大赛 WriteUp | https://mp.weixin.qq.com/s/mBugvetDOK4UPNaATsN05A | 21| 
 | 安全行者老霍 | GTIG GTIG | Google Threat Intelligence：AI威胁态势更新报告 | https://mp.weixin.qq.com/s/J0uGvlOGJ-aaK6dSESKjoQ | 18| 
 | AI安全推进计划 | None | 典型产品3： MCP 安全网关，协议、工具与授权 | https://mp.weixin.qq.com/s/COjc3JsOcNh5qr7Juhct3g | 15| 
@@ -724,7 +726,6 @@
 | 鱼影安全 | 落寞的鱼 落寞的鱼 | 2026年ISCTF比赛解析部分Writeup（手搓版） | https://mp.weixin.qq.com/s/K3C4bi8sm-Mk1CptgjBVdg | 15| 
 | CCIA网安产业联盟 |  | 《2026年网络安全产业创新创业趋势分析报告》发布 | https://mp.weixin.qq.com/s/1wm-qAaxNnD9YIfYBdOVuw | 1| 
 | 中国科学院院刊 | 何卓丰 等 何卓丰 等 | 大模型赋能网络安全：机遇与挑战 | https://mp.weixin.qq.com/s/78TqYIRtgZT6Wd_koHuqIQ | 1| 
-| 星宇Sec | 星宇Sec 星宇Sec | “美亚杯”第十二届中国电子数据取证大赛团队赛题目 | https://mp.weixin.qq.com/s/lNIPyslaksyQKMD-uzCzzA | 42| 
 | 0xSecurity | hyyrent hyyrent | 某ai agent存在mcp未授权命令执行 | https://mp.weixin.qq.com/s/hSZx2bRbgGU5UU1IEG66Pg | 17| 
 | 360漏洞云 |  | 360首批签署《网络产品安全漏洞收集平台自律公约》，共筑漏洞治理良性生态 | https://mp.weixin.qq.com/s/0sflZQGfQ02WgvdJLXyMhA | 9| 
 | AI安全运营 | 糖果LUA 糖果LUA | Critical Alert：CVE-2026-119618 —— Apache HTTP/2xa0mod_http2xa0竞态条件致堆内存损坏与远程代码执行 | https://mp.weixin.qq.com/s/wYctWk5pMjdd46u1pkYrDg | 23| 
@@ -1569,7 +1570,6 @@
 | 白帽黑客训练营 | None | 八方网域网安课怎么样 | https://mp.weixin.qq.com/s/HXhGboLoGRJUu9EKmhcKpQ | 3| 
 | 人民网研究院 | 工信微报 工信微报 | 工信部印发《“人工智能+信息通信”创新发展实施意见（2026—2028年）》 | https://mp.weixin.qq.com/s/Uf2TZS3JTphJbnOIRTLrcw | 1| 
 | 联合参考动态 | 拎壶冲 拎壶冲 | 美国防高级研究计划局DARPA 2025年 265项在研项目梳理 | https://mp.weixin.qq.com/s/nqRe8DMVU-1OV0c4ascLLA | 1| 
-| AI安全社 | 极客凡 极客凡 | 美国发布人工智能安全战略，Anthropic扩大Glasswing防守计划 | https://mp.weixin.qq.com/s/6UMOlUAlCPCTtTf6pLa72Q | 1| 
 | SwimSec | 划水摸鱼 划水摸鱼 | AI时代安全运营交互新范式: BrowserSecOps / CliSecOps / ChatSecOps | https://mp.weixin.qq.com/s/Qi1irnNeEXfRkYpBc8RYNQ | 3| 
 | 模安局 | 面向未来AI治理的 面向未来AI治理的 | 从 EDR 到 ADR：Agent 安全正在进入检测响应时代 | https://mp.weixin.qq.com/s/rxTahSBenD_jjF3RJ4Pn3g | 1| 
 | 小贝说安全 | 韦韬 韦韬 | 蚂蚁韦韬：维度战争与NbSP零越范式 | https://mp.weixin.qq.com/s/KV5p4K6zDsyHuwLrdeeYdQ | 5| 
@@ -2262,6 +2262,7 @@
 | SanMuzZzZz | LuaN1aoAgent：基于大模型的自主渗透测试智能体 | https://github.com/SanMuzZzZz/LuaN1aoAgent/blob/main/README_zh.md | https://github.com/SanMuzZzZz?tab=followers |  | None | GZHU | 45 | 0 | 206 | 0 | 0 | Python | 0 | 0 | 1| 
 | SeaOf0 | dsh-redteam-model: 基于dsh web实现的安全研究平台 | https://github.com/SeaOf0/dsh-redteam-model/ | https://github.com/SeaOf0?tab=followers | Red Team · Security Tooling · AI-Agent Engineering(终于想起来还有这个号了) | China | 360 | 5 | 0 | 2 | 0 | 0 | Python,Rust | 0 | 0 | 1| 
 | ShenaoW | awesome-llm-supply-chain-security | https://github.com/ShenaoW/awesome-llm-supply-chain-security | https://github.com/ShenaoW?tab=followers | PhD Student @ Huazhong Univerisity of Science and Technology | Wuhan | Huazhong University of Science and Technology | 31 | 0 | 224 | 0 | 0 | TeX,TypeScript | 0 | 0 | 1| 
+| ThreatDefence | agentic-attack-detections: Detection rules and IOCs for AI... | https://github.com/ThreatDefence/agentic-attack-detections | None | None | None | None | 0 | 0 | 0 | 0 | 0 | None | 0 | 0 | 1| 
 | Trae1ounG | 顶会论文图表复现绘制Skills | https://github.com/Trae1ounG/paper-plot-skills | https://github.com/Trae1ounG?tab=followers | First-year masters student @ CASIA , Focus on LLMs reasoning and interpretability & Do sth useful and impactful. | Beijing | Institute of Automation, Chinese Academy of Sciences | 29 | 1 | 482 | 0 | 0 | Python | 0 | 0 | 1| 
 | amd2g2zz | kunglao-agent: The reverse-engineering expert agent | https://github.com/amd2g2zz/kunglao-agent | None |  | None | None | 4 | 0 | 2 | 0 | 0 | Python | 0 | 0 | 1| 
 | angusdevgo | Seep-Reverse-Lab：面向 AI Agent 的多平台客户端逆向工程工作台 | https://github.com/angusdevgo/Seep-Reverse-Lab/blob/main/README.zh.md | https://github.com/angusdevgo?tab=followers |  | None | None | 18 | 0 | 51 | 0 | 0 | C#,Lua,JavaScript,PowerShell,Kotlin | 0 | 0 | 1| 
