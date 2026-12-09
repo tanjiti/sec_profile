@@ -78,7 +78,8 @@
 # 私人github账号 推荐
 | github_id | title | url | p_url | p_profile | p_loc | p_company | p_repositories | p_projects | p_stars | p_followers | p_following | repo_lang | repo_star | repo_forks | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| 
-| ThreatDefence | agentic-attack-detections: Detection rules and IOCs for AI... | https://github.com/ThreatDefence/agentic-attack-detections | None | None | None | None | 0 | 0 | 0 | 0 | 0 | None | 0 | 0 | 1| 
+| RapidDNS | 海量子域名中提取出的子域名字典 | https://github.com/RapidDNS/ranked-subdomain-wordlists | https://github.com/RapidDNS?tab=followers | Bug Bounty Hunter. | New York | None | 5 | 0 | 264 | 0 | 0 | Python,Go | 0 | 0 | 1| 
+| ThreatDefence | agentic-attack-detections: Detection rules and IOCs for AI... | https://github.com/ThreatDefence/agentic-attack-detections | None | None | None | None | 0 | 0 | 0 | 0 | 0 | Python | 0 | 0 | 1| 
 | knot07 | AegisOps: AI 安全运营工作台 | https://github.com/knot07/AegisOps | https://github.com/knot07?tab=followers |  | None | None | 1 | 0 | 1 | 0 | 0 | Python | 0 | 0 | 1| 
 
 
