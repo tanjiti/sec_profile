@@ -22,9 +22,15 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-10 08:41:07 | English | Data Strategy for LLMs | unknown | https://www.wowebook.org/data-strategy-for-llms/ | unknown| 
+| 2026-12-10 08:33:42 | English | Securing the Autonomous Supply Chain | unknown | https://www.wowebook.org/securing-the-autonomous-supply-chain/ | unknown| 
+| 2026-12-10 08:08:01 | English | Mastering LLM Quantization: Architecture and Code | unknown | https://www.wowebook.org/mastering-llm-quantization-architecture-and-code/ | unknown| 
+| 2026-12-10 07:49:37 | English | Building AI Agents in Go | unknown | https://www.wowebook.org/building-ai-agents-in-go/ | unknown| 
+| 2026-12-10 07:26:16 | English | Trustworthy AI | unknown | https://www.wowebook.org/trustworthy-ai/ | unknown| 
+| 2026-12-06 00:47:31 | English | Semantic Reliability Engineering for the Agentic Enterprise | unknown | https://www.wowebook.org/semantic-reliability-engineering-for-the-agentic-enterprise/ | unknown| 
 | 2026-12-06 18:24:42 | English | Open Lakehouses for BI to AI with Apache Hudi | unknown | https://www.wowebook.org/open-lakehouses-for-bi-to-ai-with-apache-hudi/ | unknown| 
 | 2026-12-06 18:06:32 | English | Monitoring and Maintaining GenAI Systems | unknown | https://www.wowebook.org/monitoring-and-maintaining-genai-systems/ | unknown| 
-| 2026-12-06 00:47:31 | English | Semantic Reliability Engineering for the Agentic Enterprise | unknown | https://www.wowebook.org/semantic-reliability-engineering-for-the-agentic-enterprise/ | unknown| 
+| 2026-12-06 12:41:26 | English | Password Cracking & Cryptography Masterclass | unknown | https://www.wowebook.org/password-cracking-cryptography-masterclass/ | unknown| 
 | 2026-12-03 08:36:12 | English | Uncle Rat’s Ultimate Broad Scope and API Hacking Guide | unknown | https://www.wowebook.org/uncle-rats-ultimate-broad-scope-and-api-hacking-guide/ | unknown| 
 | 2026-12-03 08:18:30 | English | Agentic AI Engineering | unknown | https://www.wowebook.org/agentic-ai-engineering/ | unknown| 
 | 2026-12-03 07:30:09 | English | Securing Non-Human Identities for AI | unknown | https://www.wowebook.org/securing-non-human-identities-for-ai/ | unknown| 
