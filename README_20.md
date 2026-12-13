@@ -79,13 +79,14 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-13 09:38:53 | English | Creative AI: Generative and Agentic AI for Design Thinking and the Creative Industries | unknown | https://www.wowebook.org/creative-ai-generative-and-agentic-ai-for-design-thinking-and-the-creative-industries/ | unknown| 
+| 2026-12-12 12:30:51 | English | Prompt Engineering Frameworks | unknown | https://www.wowebook.org/prompt-engineering-frameworks/ | unknown| 
+| 2026-12-12 11:40:18 | English | Smart AI Agents | unknown | https://www.wowebook.org/smart-ai-agents/ | unknown| 
 | 2026-12-12 20:49:47 | English | Agentic Reliability Engineering | unknown | https://www.wowebook.org/agentic-reliability-engineering/ | unknown| 
 | 2026-12-12 20:35:45 | English | Scaling Search and Retrieval for Contextual AI | unknown | https://www.wowebook.org/scaling-search-and-retrieval-for-contextual-ai/ | unknown| 
 | 2026-12-12 20:16:03 | English | AI Engineering Interviews | unknown | https://www.wowebook.org/ai-engineering-interviews/ | unknown| 
 | 2026-12-12 20:03:52 | English | The Effective Red Team | unknown | https://www.wowebook.org/the-effective-red-team/ | unknown| 
 | 2026-12-12 12:40:59 | English | AI-901 Azure AI Fundamentals | unknown | https://www.wowebook.org/ai-901-azure-ai-fundamentals/ | unknown| 
-| 2026-12-12 12:30:51 | English | Prompt Engineering Frameworks | unknown | https://www.wowebook.org/prompt-engineering-frameworks/ | unknown| 
-| 2026-12-12 11:40:18 | English | Smart AI Agents | unknown | https://www.wowebook.org/smart-ai-agents/ | unknown| 
 | 2026-12-10 08:41:07 | English | Data Strategy for LLMs | unknown | https://www.wowebook.org/data-strategy-for-llms/ | unknown| 
 | 2026-12-10 08:33:42 | English | Securing the Autonomous Supply Chain | unknown | https://www.wowebook.org/securing-the-autonomous-supply-chain/ | unknown| 
 | 2026-12-10 08:08:01 | English | Mastering LLM Quantization: Architecture and Code | unknown | https://www.wowebook.org/mastering-llm-quantization-architecture-and-code/ | unknown| 
