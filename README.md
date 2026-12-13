@@ -14,6 +14,13 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-12 20:49:47 | English | Agentic Reliability Engineering | unknown | https://www.wowebook.org/agentic-reliability-engineering/ | unknown| 
+| 2026-12-12 20:35:45 | English | Scaling Search and Retrieval for Contextual AI | unknown | https://www.wowebook.org/scaling-search-and-retrieval-for-contextual-ai/ | unknown| 
+| 2026-12-12 20:16:03 | English | AI Engineering Interviews | unknown | https://www.wowebook.org/ai-engineering-interviews/ | unknown| 
+| 2026-12-12 20:03:52 | English | The Effective Red Team | unknown | https://www.wowebook.org/the-effective-red-team/ | unknown| 
+| 2026-12-12 12:40:59 | English | AI-901 Azure AI Fundamentals | unknown | https://www.wowebook.org/ai-901-azure-ai-fundamentals/ | unknown| 
+| 2026-12-12 12:30:51 | English | Prompt Engineering Frameworks | unknown | https://www.wowebook.org/prompt-engineering-frameworks/ | unknown| 
+| 2026-12-12 11:40:18 | English | Smart AI Agents | unknown | https://www.wowebook.org/smart-ai-agents/ | unknown| 
 | 2026-12-10 08:41:07 | English | Data Strategy for LLMs | unknown | https://www.wowebook.org/data-strategy-for-llms/ | unknown| 
 | 2026-12-10 08:33:42 | English | Securing the Autonomous Supply Chain | unknown | https://www.wowebook.org/securing-the-autonomous-supply-chain/ | unknown| 
 | 2026-12-10 08:08:01 | English | Mastering LLM Quantization: Architecture and Code | unknown | https://www.wowebook.org/mastering-llm-quantization-architecture-and-code/ | unknown| 
@@ -35,6 +42,8 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| 安天集团 | 安天CERT 安天CERT | HashiCorp CI 供应链攻击事件——恶意 YAML 工作流与 Go 测试文件代码分析 | https://mp.weixin.qq.com/s/h7wnrDjZsVyL_Pmmkn_Nig | 1| 
+| 网络与信息安全参考 | CrowdStrike.Inc CrowdStrike.Inc | CrowdStrike重磅发布：ARTEX 与智能体网络攻击的兴起--安全领导者当下必须采取的十个步骤 | https://mp.weixin.qq.com/s/Efrlfi5wUGCkl26D3S7QsA | 2| 
 | AI安全社 | AI安全社 AI安全社 | 解读CyberGym、ExploitGym、CyberGym-E2E、CyberBinGym等7种网络安全测评框架 | https://mp.weixin.qq.com/s/e8XB1HQkUYOnds39fk7DJw | 1| 
 | 星宇Sec | 星宇Sec 星宇Sec | 2026黑灰产技术检测与反制总决赛-通信网络黑灰产治理与检测赛道WriteUp | https://mp.weixin.qq.com/s/xnhAPgvHzs676Cc7rtNP2Q | 1| 
 | OnePanda-Sec | onepanda onepanda | 第十届强网杯网络安全大赛 WriteUp | https://mp.weixin.qq.com/s/mBugvetDOK4UPNaATsN05A | 1| 
@@ -66,7 +75,6 @@
 | 秦安战略 | 秦安战略 秦安战略 | 秦安：未来五年到十年，机器人超过汽车达到二千万台，完全可能！ | https://mp.weixin.qq.com/s/o7PQOD94EAcAY5GZS4svaw | 2| 
 | 简单读写 | Uysieot Uysieot | 尘埃落定！2026中国数学奥林匹克（CMO）结果出炉 | https://mp.weixin.qq.com/s/y9PsNBniXXmVp9qp_PtZVg | 1| 
 | 网空闲话plus | 网空闲话 网空闲话 | 供电未断，数据已泄：日本JERA电力公司遭黑客攻击 | https://mp.weixin.qq.com/s/euddiI9Db18-5yI3soB7yQ | 2| 
-| 网络与信息安全参考 | Gaojin Gaojin | OSINT聚合-关于xa0 WhiteArmor  &amp;  Foxconn  的情报 | https://mp.weixin.qq.com/s/dRw1pHNvyUFkoe_a81JP_Q | 1| 
 | 网络侦查研究院 | 子午猫 子午猫 | FATF首发诈骗窝点全链条资金报告，虚拟资产成洗钱核心通道，2分钟即可转走赃款 | https://mp.weixin.qq.com/s/kQ4UsYYMGjv2f2neTaXCow | 3| 
 | 船山信安 | 奋斗的小浪 奋斗的小浪 | 大模型版本周报：这周把「安全能力」摆上了跑分台 | https://mp.weixin.qq.com/s/2mzYcfJ-r4H_nnESMu4rWg | 1| 
 | 苏说安全 |  | 12月1日实施，新版密码应用标识国标来了 | https://mp.weixin.qq.com/s/mW1lbhuDj83lUknrG8xSVA | 1| 

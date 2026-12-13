@@ -22,6 +22,13 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-12 20:49:47 | English | Agentic Reliability Engineering | unknown | https://www.wowebook.org/agentic-reliability-engineering/ | unknown| 
+| 2026-12-12 20:35:45 | English | Scaling Search and Retrieval for Contextual AI | unknown | https://www.wowebook.org/scaling-search-and-retrieval-for-contextual-ai/ | unknown| 
+| 2026-12-12 20:16:03 | English | AI Engineering Interviews | unknown | https://www.wowebook.org/ai-engineering-interviews/ | unknown| 
+| 2026-12-12 20:03:52 | English | The Effective Red Team | unknown | https://www.wowebook.org/the-effective-red-team/ | unknown| 
+| 2026-12-12 12:40:59 | English | AI-901 Azure AI Fundamentals | unknown | https://www.wowebook.org/ai-901-azure-ai-fundamentals/ | unknown| 
+| 2026-12-12 12:30:51 | English | Prompt Engineering Frameworks | unknown | https://www.wowebook.org/prompt-engineering-frameworks/ | unknown| 
+| 2026-12-12 11:40:18 | English | Smart AI Agents | unknown | https://www.wowebook.org/smart-ai-agents/ | unknown| 
 | 2026-12-10 08:41:07 | English | Data Strategy for LLMs | unknown | https://www.wowebook.org/data-strategy-for-llms/ | unknown| 
 | 2026-12-10 08:33:42 | English | Securing the Autonomous Supply Chain | unknown | https://www.wowebook.org/securing-the-autonomous-supply-chain/ | unknown| 
 | 2026-12-10 08:08:01 | English | Mastering LLM Quantization: Architecture and Code | unknown | https://www.wowebook.org/mastering-llm-quantization-architecture-and-code/ | unknown| 
@@ -346,6 +353,8 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| 安天集团 | 安天CERT 安天CERT | HashiCorp CI 供应链攻击事件——恶意 YAML 工作流与 Go 测试文件代码分析 | https://mp.weixin.qq.com/s/h7wnrDjZsVyL_Pmmkn_Nig | 109| 
+| 网络与信息安全参考 | CrowdStrike.Inc CrowdStrike.Inc | CrowdStrike重磅发布：ARTEX 与智能体网络攻击的兴起--安全领导者当下必须采取的十个步骤 | https://mp.weixin.qq.com/s/Efrlfi5wUGCkl26D3S7QsA | 34| 
 | AI安全社 | AI安全社 AI安全社 | 解读CyberGym、ExploitGym、CyberGym-E2E、CyberBinGym等7种网络安全测评框架 | https://mp.weixin.qq.com/s/e8XB1HQkUYOnds39fk7DJw | 2| 
 | 星宇Sec | 星宇Sec 星宇Sec | 2026黑灰产技术检测与反制总决赛-通信网络黑灰产治理与检测赛道WriteUp | https://mp.weixin.qq.com/s/xnhAPgvHzs676Cc7rtNP2Q | 43| 
 | OnePanda-Sec | onepanda onepanda | 第十届强网杯网络安全大赛 WriteUp | https://mp.weixin.qq.com/s/mBugvetDOK4UPNaATsN05A | 21| 
@@ -455,7 +464,6 @@
 | 绿盟科技 | None | 绿盟科技亮相2026智能信息保密学术会议暨信息保密专委年会 | https://mp.weixin.qq.com/s/fRBUcUQS5rDO4wSAcbQOqg | 96| 
 | 网安培训 |  | 2027年信息安全保障人员认证(CISAW)线上考试安排 | https://mp.weixin.qq.com/s/jU0stV6YWWxIROT2dz6qFg | 20| 
 | 网易智企-易盾 |  | 一天上线近1800部，短剧怎样把成片质量做稳? | https://mp.weixin.qq.com/s/Os-mQDvhbgBB5npPptOdmg | 26| 
-| 网络与信息安全参考 | Kevin Joensen Kevin Joensen | ARTEX，去黑你自己吧：我们如何拿到 ARTEX 的 RCE | https://mp.weixin.qq.com/s/bmh1LCf9i9LCYroHU8jVUg | 33| 
 | 网络安全与等保测评 | 糖果 糖果 | 公安部25项公共安全行业标准获批发布 | https://mp.weixin.qq.com/s/gfx_abh6E0YwWaNtPWTddQ | 40| 
 | 网络安全和信息化 | None | 10月户均流量25.28GB创新高 | https://mp.weixin.qq.com/s/2jbQTJ-6bjyoiR0S-FgDEQ | 203| 
 | 网络空间内生安全大会 |  | 第九届“强网”拟态防御国际精英挑战赛倒计时3天 | https://mp.weixin.qq.com/s/5uMuK8nUNMKkXEiJy_wpFQ | 2| 
@@ -1031,7 +1039,6 @@
 | CrackME安全 |  | hello，Zefli。哈喽，终端。漫谈。 | https://mp.weixin.qq.com/s/q5r1EYib5kxhpdVtnWJcyw | 1| 
 | GeekCafezZ | 曲子龙 曲子龙 | 安全人员闭嘴了，你们就安全了？ | https://mp.weixin.qq.com/s/AcO0tLP20oNqwhPqGqyV4A | 1| 
 | 哪吒网络安全 | 钟智强 钟智强 | 从xa0403xa0到xa0RCExa0风险：PHP2Shellxa0漏洞全面解析与xa0PHP2ShellPOC2026xa03.0xa0实战 | https://mp.weixin.qq.com/s/Yw_E80BofrqIuE2ddRzOwg | 17| 
-| 安天集团 |  | 安天网络行为检测能力升级通告（20261025） | https://mp.weixin.qq.com/s/3nzY9Y7utGyc9Jq3hKhCnA | 108| 
 | 幽狼之影 | 0x7556 0x7556 | 顶尖红队渗透提示词 黑掉一切 | https://mp.weixin.qq.com/s/dFuZRiiv-U4AYxtZ47ziVA | 2| 
 | 长坂坡下漫谈 | None | 安全建设不是堆设备：纵深防御与暴露面治理 | https://mp.weixin.qq.com/s/HhGSdcYxUOHzut9vvWb_ug | 1| 
 | 靶机狂魔 | 曲子龙 曲子龙 | 安全人员闭嘴了，你们就安全了？ | https://mp.weixin.qq.com/s/QJThEsG_qamkxjzuFUFq8w | 2| 
