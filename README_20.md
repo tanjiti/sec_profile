@@ -79,6 +79,8 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-15 08:47:10 | English | Building Agentic Applications with MCP and .NET | unknown | https://www.wowebook.org/building-agentic-applications-with-mcp-and-net/ | unknown| 
+| 2026-12-15 08:09:01 | English | AI Infrastructure Reliability Engineering | unknown | https://www.wowebook.org/ai-infrastructure-reliability-engineering/ | unknown| 
 | 2026-12-13 11:35:53 | English | Building n8n AI Agents and Automation | unknown | https://www.wowebook.org/building-n8n-ai-agents-and-automation/ | unknown| 
 | 2026-12-13 10:38:12 | English | Building Production-Ready AI Agents | unknown | https://www.wowebook.org/building-production-ready-ai-agents/ | unknown| 
 | 2026-12-13 09:38:53 | English | Creative AI: Generative and Agentic AI for Design Thinking and the Creative Industries | unknown | https://www.wowebook.org/creative-ai-generative-and-agentic-ai-for-design-thinking-and-the-creative-industries/ | unknown| 
@@ -1734,6 +1736,7 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| AI之芯Pro |  | Anthropic Frontier Red Team：给AI智能体设“蜜罐”，能拦住93%的越狱尝试 | https://mp.weixin.qq.com/s/nicM5uPYmgyjnNzbE-xMbg | 1| 
 | 安天集团 | 安天CERT 安天CERT | HashiCorp CI 供应链攻击事件——恶意 YAML 工作流与 Go 测试文件代码分析 | https://mp.weixin.qq.com/s/h7wnrDjZsVyL_Pmmkn_Nig | 416| 
 | 网络与信息安全参考 | CrowdStrike.Inc CrowdStrike.Inc | CrowdStrike重磅发布：ARTEX 与智能体网络攻击的兴起--安全领导者当下必须采取的十个步骤 | https://mp.weixin.qq.com/s/Efrlfi5wUGCkl26D3S7QsA | 35| 
 | AI安全社 | AI安全社 AI安全社 | 解读CyberGym、ExploitGym、CyberGym-E2E、CyberBinGym等7种网络安全测评框架 | https://mp.weixin.qq.com/s/e8XB1HQkUYOnds39fk7DJw | 2| 
