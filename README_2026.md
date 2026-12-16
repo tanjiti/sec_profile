@@ -22,8 +22,12 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
-| 2026-12-15 08:47:10 | English | Building Agentic Applications with MCP and .NET | unknown | https://www.wowebook.org/building-agentic-applications-with-mcp-and-net/ | unknown| 
 | 2026-12-15 08:09:01 | English | AI Infrastructure Reliability Engineering | unknown | https://www.wowebook.org/ai-infrastructure-reliability-engineering/ | unknown| 
+| 2026-12-15 20:54:14 | English | Agentic Software Engineering | unknown | https://www.wowebook.org/agentic-software-engineering/ | unknown| 
+| 2026-12-15 20:06:26 | English | Enterprise AI Solutions with Microsoft Fabric | unknown | https://www.wowebook.org/enterprise-ai-solutions-with-microsoft-fabric/ | unknown| 
+| 2026-12-15 18:07:18 | English | Learn Calculus with Python | unknown | https://www.wowebook.org/learn-calculus-with-python/ | unknown| 
+| 2026-12-15 17:53:17 | English | Fine-Tuning Large and Small Language Models | unknown | https://www.wowebook.org/fine-tuning-large-and-small-language-models/ | unknown| 
+| 2026-12-15 08:47:10 | English | Building Agentic Applications with MCP and .NET | unknown | https://www.wowebook.org/building-agentic-applications-with-mcp-and-net/ | unknown| 
 | 2026-12-13 11:35:53 | English | Building n8n AI Agents and Automation | unknown | https://www.wowebook.org/building-n8n-ai-agents-and-automation/ | unknown| 
 | 2026-12-13 10:38:12 | English | Building Production-Ready AI Agents | unknown | https://www.wowebook.org/building-production-ready-ai-agents/ | unknown| 
 | 2026-12-13 09:38:53 | English | Creative AI: Generative and Agentic AI for Design Thinking and the Creative Industries | unknown | https://www.wowebook.org/creative-ai-generative-and-agentic-ai-for-design-thinking-and-the-creative-industries/ | unknown| 
