@@ -79,6 +79,9 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-19 21:13:03 | English | Context Engineering for AI Agents | unknown | https://www.wowebook.org/context-engineering-for-ai-agents/ | unknown| 
+| 2026-12-19 20:50:23 | English | OpenAI Codex Visual Bible | unknown | https://www.wowebook.org/openai-codex-visual-bible/ | unknown| 
+| 2026-12-19 20:16:42 | English | Microsoft Fabric Data Factory Playbook | unknown | https://www.wowebook.org/microsoft-fabric-data-factory-playbook/ | unknown| 
 | 2026-12-15 08:09:01 | English | AI Infrastructure Reliability Engineering | unknown | https://www.wowebook.org/ai-infrastructure-reliability-engineering/ | unknown| 
 | 2026-12-15 20:54:14 | English | Agentic Software Engineering | unknown | https://www.wowebook.org/agentic-software-engineering/ | unknown| 
 | 2026-12-15 20:06:26 | English | Enterprise AI Solutions with Microsoft Fabric | unknown | https://www.wowebook.org/enterprise-ai-solutions-with-microsoft-fabric/ | unknown| 
@@ -1740,6 +1743,8 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| RapidDNS | 男人老白 男人老白 | 通过RapidDNS 来查找网站真实IP地址实战 | https://mp.weixin.qq.com/s/yZDxhXPy-FLVNXSMe08z6w | 17| 
+| 安全学术圈 | 孙汉林、彭佳仁 孙汉林、彭佳仁 | 四川大学、清华大学、南洋理工大学等 , 基于大语言模型的自动化渗透测试系统化梳理与实证研究 | https://mp.weixin.qq.com/s/v0kUJ2XDlE3MoHfJfAHGpA | 553| 
 | AI之芯Pro |  | Anthropic Frontier Red Team：给AI智能体设“蜜罐”，能拦住93%的越狱尝试 | https://mp.weixin.qq.com/s/nicM5uPYmgyjnNzbE-xMbg | 1| 
 | 安天集团 | 安天CERT 安天CERT | HashiCorp CI 供应链攻击事件——恶意 YAML 工作流与 Go 测试文件代码分析 | https://mp.weixin.qq.com/s/h7wnrDjZsVyL_Pmmkn_Nig | 416| 
 | 网络与信息安全参考 | CrowdStrike.Inc CrowdStrike.Inc | CrowdStrike重磅发布：ARTEX 与智能体网络攻击的兴起--安全领导者当下必须采取的十个步骤 | https://mp.weixin.qq.com/s/Efrlfi5wUGCkl26D3S7QsA | 35| 
@@ -1925,7 +1930,6 @@
 | 土拨鼠的安全屋 |  | Real World CTF 战火重燃，带上你的智能体来「Cyber Arena」迎战真实世界！ | https://mp.weixin.qq.com/s/RxidplvlvccIQIyD-su24Q | 74| 
 | 奇安网情局 |  | 美国空军旗舰云平台Cloud One据称遭黑客入侵 | https://mp.weixin.qq.com/s/mt-oPyS19cnEF2Cw8CPJpA | 156| 
 | 安全分析与研究 | pandazhengzheng pandazhengzheng | 上下文完整性验证与隔离 | https://mp.weixin.qq.com/s/MZiFs7d10CFSdewop_xFFw | 177| 
-| 安全学术圈 | 孙德凯 孙德凯 | 丹麦技术大学 , 欺骗感知型 AI 渗透测试智能体的蜜罐利用 | https://mp.weixin.qq.com/s/-HyyTpolexIwIOgyls_XFg | 552| 
 | 安全新说 | 安全新说 安全新说 | 3672万元！51个安全项目两日集中定标 | https://mp.weixin.qq.com/s/aT5BLDzPDe8yQqNrsKAelQ | 100| 
 | 安全渗透自学笔记 |  | 绕过检测 | https://mp.weixin.qq.com/s/-5vNeUOIJM0PH8-fTxmjDg | 12| 
 | 安全诸子 | 陈看山 陈看山 | 安全能力重构 , D037篇 MITRE ATT&amp;CK的战术和技术有什么区别 | https://mp.weixin.qq.com/s/U7khjx-cB2o7gJgQYb-Tzg | 44| 
@@ -2685,7 +2689,6 @@
 | 御林安全 | 御林安全 御林安全 | 安全从业人员生存现状分析之SRC篇——Agent能力爆发后，是新人变多了，还是老人变强了？ | https://mp.weixin.qq.com/s/YMDzMPDh-ZpZpdOShCLTig | 2| 
 | 木火纪 | 木火纪 木火纪 | 又是一年网络安全周：回头看中国网络安全这些年的重要节点 | https://mp.weixin.qq.com/s/V_EYzJ2pYj-XZXpmZj6GKw | 3| 
 | 浙大网安 |  | 陈纯 任奎：生成式人工智能安全治理法治化路径 | https://mp.weixin.qq.com/s/yPYkTuJLQym-62_4QXJjgQ | 38| 
-| RapidDNS | None | RapidDNS | https://mp.weixin.qq.com/s/CIGQyxkK_RAt1PEnzI33Bg | 16| 
 | 百度安全 |  | 2025-2026年 百度反诈治理报告 | https://mp.weixin.qq.com/s/AWIQ6LQo5mtbzCpA9SkdRg | 58| 
 | 符符要努力 | ff ff | （入门）最近工具的使用体验 | https://mp.weixin.qq.com/s/Pj6Ldpel7GviUwhGRD275g | 2| 
 | 58安全应急响应中心 |  | 关于设置待审核漏洞队列的公告 | https://mp.weixin.qq.com/s/n1sK_tZMZCWglWOHv0Qjqg | 8| 

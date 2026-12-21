@@ -14,6 +14,9 @@
 # 网络安全书籍 推荐
 | date_added | language | title | author | link | size| 
 | --- | --- | --- | --- | --- | ---| 
+| 2026-12-19 21:13:03 | English | Context Engineering for AI Agents | unknown | https://www.wowebook.org/context-engineering-for-ai-agents/ | unknown| 
+| 2026-12-19 20:50:23 | English | OpenAI Codex Visual Bible | unknown | https://www.wowebook.org/openai-codex-visual-bible/ | unknown| 
+| 2026-12-19 20:16:42 | English | Microsoft Fabric Data Factory Playbook | unknown | https://www.wowebook.org/microsoft-fabric-data-factory-playbook/ | unknown| 
 | 2026-12-15 08:09:01 | English | AI Infrastructure Reliability Engineering | unknown | https://www.wowebook.org/ai-infrastructure-reliability-engineering/ | unknown| 
 | 2026-12-15 20:54:14 | English | Agentic Software Engineering | unknown | https://www.wowebook.org/agentic-software-engineering/ | unknown| 
 | 2026-12-15 20:06:26 | English | Enterprise AI Solutions with Microsoft Fabric | unknown | https://www.wowebook.org/enterprise-ai-solutions-with-microsoft-fabric/ | unknown| 
@@ -51,6 +54,8 @@
 # 微信公众号 推荐
 | nickname_english | weixin_no | title | url| 
 | --- | --- | --- | ---| 
+| RapidDNS | 男人老白 男人老白 | 通过RapidDNS 来查找网站真实IP地址实战 | https://mp.weixin.qq.com/s/yZDxhXPy-FLVNXSMe08z6w | 1| 
+| 安全学术圈 | 孙汉林、彭佳仁 孙汉林、彭佳仁 | 四川大学、清华大学、南洋理工大学等 , 基于大语言模型的自动化渗透测试系统化梳理与实证研究 | https://mp.weixin.qq.com/s/v0kUJ2XDlE3MoHfJfAHGpA | 1| 
 | AI之芯Pro |  | Anthropic Frontier Red Team：给AI智能体设“蜜罐”，能拦住93%的越狱尝试 | https://mp.weixin.qq.com/s/nicM5uPYmgyjnNzbE-xMbg | 1| 
 | 安天集团 | 安天CERT 安天CERT | HashiCorp CI 供应链攻击事件——恶意 YAML 工作流与 Go 测试文件代码分析 | https://mp.weixin.qq.com/s/h7wnrDjZsVyL_Pmmkn_Nig | 1| 
 | 网络与信息安全参考 | CrowdStrike.Inc CrowdStrike.Inc | CrowdStrike重磅发布：ARTEX 与智能体网络攻击的兴起--安全领导者当下必须采取的十个步骤 | https://mp.weixin.qq.com/s/Efrlfi5wUGCkl26D3S7QsA | 2| 
